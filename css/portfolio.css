@@ -168,14 +168,26 @@ ul, ol { margin: 0; padding: 0; }
 
 /* Secciones */
 .seccion { padding: clamp(64px, 9vw, 110px) clamp(16px, 4vw, 40px); }
-.seccion:nth-of-type(even) { background: linear-gradient(180deg, var(--fondo-2), var(--fondo)); }
 .envoltura { max-width: var(--ancho); margin: 0 auto; }
+/* Despiece (js/despiece.js): diagrama pixel art fijo a un lado de la pantalla, detrás del texto, que se abre al bajar por
+   cada sección. Va por debajo del contenido (z-index negativo) y no recibe clics; por eso el degradado de las secciones
+   pares se pinta en un ::before aún más abajo. Las tarjetas grandes dejan ver un poco el diagrama (como un cristal oscuro). */
+.seccion { position: relative; }
+.seccion :is(.marco, .ficha, .etapa, .nivel) { background: rgba(20, 28, 51, .72); }
+.seccion:nth-of-type(even) { background: none; }
+.seccion:nth-of-type(even):not(.contacto)::before { content: ""; position: absolute; inset: 0; z-index: -2; background: linear-gradient(180deg, var(--fondo-2), var(--fondo)); }
+.despiece { --despiece-max: .6; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+.despiece canvas { position: absolute; top: calc(76px + (100vh - 76px - min(68vh, 800px)) / 2); width: clamp(240px, 25vw, 520px); height: min(68vh, 800px); opacity: 0; }
+.despiece .der { right: 0; }
+.despiece .izq { left: 0; }
+@media (min-width: 1700px) { .despiece { --despiece-max: .85; } }
 .titulo { display: flex; align-items: baseline; gap: 14px; margin-bottom: 14px; font: 30px/1.2 var(--pixel); letter-spacing: 2px; text-transform: uppercase; }
 .titulo-num { color: var(--acento); font-size: 20px; }
 .intro { max-width: 72ch; color: var(--suave); margin-bottom: 30px; }
 .subtitulo { margin: 46px 0 18px; font: 20px var(--pixel); letter-spacing: 2px; text-transform: uppercase; color: var(--ambar); }
-.revelar { opacity: 0; transform: translateY(26px); transition: opacity .6s ease, transform .6s ease; }
-.revelar.visto { opacity: 1; transform: none; }
+/* Aparece el contenido, no la sección entera: si la sección tuviera opacidad o transform, su degradado taparía el despiece */
+.revelar > .envoltura { opacity: 0; transform: translateY(26px); transition: opacity .6s ease, transform .6s ease; }
+.revelar.visto > .envoltura { opacity: 1; transform: none; }
 /* Mini-yo de cada sección: animación fotograma a fotograma (tira de SpriteCook), entra al verse y habla al pulsarlo */
 .envoltura { position: relative; }
 .miniyo { position: absolute; top: calc(44px - var(--tam, 142px)); right: 0; z-index: 2; width: var(--tam, 142px); height: var(--tam, 142px); cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
@@ -528,16 +540,20 @@ li[data-pc] { outline: 2px dashed var(--ambar); outline-offset: 2px; }
   .formacion h3 a, .comunidad h3 a { display: inline-block; padding-block: 5px; }
   .marca { padding-block: 8px; }
 }
+@media (max-width: 760px) {
+  .despiece { --despiece-max: .3; }
+  .despiece canvas { top: calc(76px + (100vh - 76px - 56vh) / 2); width: 52vw; height: 56vh; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .revelar { opacity: 1; transform: none; }
+  .revelar > .envoltura { opacity: 1; transform: none; }
   .revelar .miniyo { opacity: 1 !important; }
 }
 
 /* Impresión / Guardar en PDF */
 @media print {
-  .miniyo, .etapa-escena { display: none !important; }
+  .miniyo, .etapa-escena, .despiece, .seccion::before { display: none !important; }
   @page { margin: 14mm; }
   :root { --texto: #111; --suave: #333; --tenue: #555; --acento: #0c6b45; --ambar: #8a5a00; --azul: #0b4f9c; }
   body { background: #fff; color: #111; font-size: 11pt; }
@@ -548,7 +564,7 @@ li[data-pc] { outline: 2px dashed var(--ambar); outline-offset: 2px; }
   .hero-texto { display: block; }
   .seccion { padding: 14pt 0; background: none !important; break-inside: auto; }
   .marco, .etapa, .ficha, .nivel { clip-path: none; background: #fff !important; border: 1px solid #bbb; box-shadow: none !important; }
-  .revelar { opacity: 1 !important; transform: none !important; }
+  .revelar > .envoltura { opacity: 1 !important; transform: none !important; }
   .todas { display: grid !important; }
   .cifra-num { text-shadow: none; font-size: 28pt; }
   .proyecto-imagen { display: none; }
