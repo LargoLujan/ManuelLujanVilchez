@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-03T16:50:44",
+ "generado": "2026-12-03T17:01:56",
  "borrador": false,
  "perfil": {
   "nombre": {
@@ -83,6 +83,38 @@ window.PORTFOLIO = {
   }
  ],
  "cifras": [
+  {
+   "id": "linaje-lotes",
+   "valor": 98.0,
+   "prefijo": "−",
+   "sufijo": "%",
+   "texto_es": "de tiempo de ejecución de un proceso de descubrimiento de linaje al cambiar las inserciones fila a fila por lotes (de 98 min a menos de 1,5 min)",
+   "texto_en": "runtime of a lineage discovery process after switching row-by-row inserts to batches (from 98 min to under 1.5 min)"
+  },
+  {
+   "id": "silver-completo",
+   "valor": 86.0,
+   "prefijo": "−",
+   "sufijo": "%",
+   "texto_es": "en la ejecución completa de la capa silver de un producto de datos al paralelizarla por dependencias (de 5,4 h a 44 min, en el entorno de pruebas)",
+   "texto_en": "on a data product's full silver-layer run after parallelising it by dependency (from 5.4 h to 44 min, in the test environment)"
+  },
+  {
+   "id": "silver-produccion",
+   "valor": 38.0,
+   "prefijo": "−",
+   "sufijo": "%",
+   "texto_es": "en la carga silver nocturna de otro producto de datos, ya en producción (mediana de 25 a 16 min)",
+   "texto_en": "on another data product's nightly silver load, in production (median from 25 to 16 min)"
+  },
+  {
+   "id": "reconstruccion",
+   "valor": 100.0,
+   "prefijo": "",
+   "sufijo": "%",
+   "texto_es": "de las tablas de un producto de datos migrado a la nueva arquitectura con el esquema idéntico al de producción",
+   "texto_en": "of a migrated data product's tables with a schema identical to production"
+  },
   {
    "id": "anios-ops",
    "valor": 8.0,
