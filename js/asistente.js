@@ -99,7 +99,7 @@
     preguntaIa(p);
   }
 
-  // Pregunta al Worker; si no contesta en 25 s o da error, responde con lo preparado.
+  // Pregunta al Worker; si no contesta en 34 s o da error, responde con lo preparado.
   // p: la pregunta sugerida pulsada (su enlace acompaña a la respuesta), o undefined si la ha escrito el visitante.
   async function preguntaIa(p) {
     ocupado = true;
@@ -107,7 +107,7 @@
     const el = burbuja("bot", '<p class="pensando"><span></span><span></span><span></span></p>');
     el.setAttribute("aria-label", F.t("asistPensando"));
     const reloj = new AbortController();
-    const corte = setTimeout(() => reloj.abort(), 25000);
+    const corte = setTimeout(() => reloj.abort(), 34000);
     try {
       const r = await fetch(CHAT, {
         method: "POST", signal: reloj.signal, headers: { "Content-Type": "application/json" },
@@ -120,7 +120,11 @@
     } catch (_) {
       el.remove();
       const ultima = historial[historial.length - 1];
-      responde(p || busca(ultima ? ultima.texto : ""), F.t("asistSinIa"));
+      const preparada = p || busca(ultima ? ultima.texto : "");
+      // Sin IA: la respuesta preparada si hay una que encaje; si no, se dice tal cual que la IA no responde
+      // (nada de una frase genérica que parezca una respuesta).
+      if (preparada) responde(preparada, F.t("asistSinIa"));
+      else { historial.pop(); escribe(F.t("asistCaida"), "", ""); }
     } finally {
       clearTimeout(corte);
       ocupado = false;
