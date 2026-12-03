@@ -315,7 +315,8 @@ li[data-pc] { outline: 2px dashed var(--ambar); outline-offset: 2px; }
 
 /* Habilidades */
 /* Gráfica de araña */
-.radar-zona { display: grid; grid-template-columns: minmax(0, 480px) minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: center; margin-bottom: 34px; }
+/* align-items: start: si el panel de la derecha cambia de alto al pasar el ratón, la gráfica no se mueve (si se movía, el clic se perdía) */
+.radar-zona { display: grid; grid-template-columns: minmax(0, 480px) minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: start; margin-bottom: 34px; }
 .radar { position: relative; width: 100%; aspect-ratio: 1; cursor: crosshair; }
 .radar svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .radar-anillo { fill: none; stroke: var(--borde); stroke-width: 2; stroke-dasharray: 4 4; }

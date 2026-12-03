@@ -725,9 +725,15 @@
   radar.addEventListener("pointerleave", () => actualizaRadar());
   radar.addEventListener("focusin", (ev) => { if (ev.target.dataset.radarArea) actualizaRadar(ev.target.dataset.radarArea); });
   radar.addEventListener("focusout", () => actualizaRadar());
+  // Etiqueta pulsada: si se mueve entre pulsar y soltar, el navegador manda el clic al contenedor y no a la etiqueta
+  let etiquetaPulsada = null;
+  radar.addEventListener("pointerdown", (ev) => { etiquetaPulsada = ev.target.closest(".radar-etiqueta"); });
   radar.addEventListener("click", (ev) => {
-    // clic en el gráfico (no en una etiqueta): elige el eje más cercano al punto pulsado
+    const pulsada = etiquetaPulsada;
+    etiquetaPulsada = null;
     if (ev.target.closest("button")) return;
+    if (pulsada) { eligeArea(pulsada.dataset.radarArea); return; }
+    // clic en el gráfico (no en una etiqueta): elige el eje más cercano al punto pulsado
     const svg = $("svg", radar);
     if (!svg) return;
     const r = svg.getBoundingClientRect();
