@@ -1,0 +1,5 @@
+# La web principal es https://manuellujanvilchez.onrender.com/ (la copia de GitHub Pages apunta a ella con canonical).
+User-agent: *
+Disallow: /datos/ficha-chat.txt
+
+Sitemap: https://manuellujanvilchez.onrender.com/sitemap.xml
