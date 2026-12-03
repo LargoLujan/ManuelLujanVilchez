@@ -1,7 +1,8 @@
 /* «Pregúntame»: chat con IA (Google Gemini, a través del Worker de worker/) que solo conoce la ficha pública.
    - Si datos/chat.js no trae dirección (en local, por ejemplo) o el Worker falla, usa las respuestas preparadas de la
      hoja Preguntas del Excel: busca sus palabras clave en lo que escribe el visitante y elige la que más coincide.
-   - Las preguntas sugeridas responden siempre con el texto preparado, al momento y sin gastar peticiones. */
+   - Las preguntas sugeridas también las contesta la IA; su texto preparado queda de reserva y su enlace
+     «Ver en la página» se mantiene. */
 (function () {
   "use strict";
   const P = window.PORTFOLIO;
@@ -94,12 +95,13 @@
   function pregunta(texto, p) {
     burbuja("yo", `<p>${F.esc(texto)}</p>`);
     historial.push({ rol: "user", texto });
-    if (p !== undefined || !CHAT) { responde(p === undefined ? busca(texto) : p); return; }
-    preguntaIa();
+    if (!CHAT) { responde(p === undefined ? busca(texto) : p); return; }
+    preguntaIa(p);
   }
 
-  // Pregunta al Worker; si no contesta en 25 s o da error, responde con lo preparado
-  async function preguntaIa() {
+  // Pregunta al Worker; si no contesta en 25 s o da error, responde con lo preparado.
+  // p: la pregunta sugerida pulsada (su enlace acompaña a la respuesta), o undefined si la ha escrito el visitante.
+  async function preguntaIa(p) {
     ocupado = true;
     form.classList.add("ocupado");
     const el = burbuja("bot", '<p class="pensando"><span></span><span></span><span></span></p>');
@@ -114,11 +116,11 @@
       const d = await r.json().catch(() => ({}));
       if (!r.ok || !d.respuesta) throw new Error(d.error || String(r.status));
       historial.push({ rol: "model", texto: d.respuesta });
-      escribe(d.respuesta, "", "", el);
+      escribe(d.respuesta, p ? p.enlace : "", "", el);
     } catch (_) {
       el.remove();
       const ultima = historial[historial.length - 1];
-      responde(busca(ultima ? ultima.texto : ""), F.t("asistSinIa"));
+      responde(p || busca(ultima ? ultima.texto : ""), F.t("asistSinIa"));
     } finally {
       clearTimeout(corte);
       ocupado = false;
@@ -155,7 +157,7 @@
       return;
     }
     const s = ev.target.closest("[data-pregunta]");
-    if (s) {
+    if (s && !ocupado) {
       const p = P.preguntas.find((x) => x.id === s.dataset.pregunta);
       if (p) pregunta(p[`pregunta_${F.idioma()}`], p);
     }
