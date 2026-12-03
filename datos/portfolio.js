@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-03T20:44:27",
+ "generado": "2026-12-03T20:50:07",
  "borrador": false,
  "perfil": {
   "nombre": {
@@ -1347,17 +1347,17 @@ window.PORTFOLIO = {
   },
   {
    "id": "exigencia",
-   "tema_es": "Punto débil de carácter",
-   "tema_en": "Character weakness",
+   "tema_es": "Punto débil de carácter: perfeccionismo",
+   "tema_en": "Character weak point: perfectionism",
    "texto_es": "Es muy exigente con el acabado y a veces dedica a pulir lo que se ve más tiempo del que toca. Lo sabe y trata de priorizar lo que de verdad mueve resultados.",
    "texto_en": "He is very demanding about the finish and sometimes spends more time than he should polishing what shows. He knows it and tries to prioritise what really moves results."
   },
   {
    "id": "debilidades",
-   "tema_es": "Puntos débiles profesionales",
-   "tema_en": "Professional weak points",
-   "texto_es": "Dichos sin rodeos: lleva poco tiempo en ingeniería de datos (por su cuenta desde 2023 y en plantilla desde 2025), así que tiene menos oficio que alguien con diez años; su inglés es intermedio (B1) y es su prioridad de formación; no tiene título universitario; Databricks lo ha usado en proyectos, pero lo está profundizando ahora; y aún no tiene certificación oficial de Microsoft: está preparando el DP-700.",
-   "texto_en": "Put plainly: he is fairly new to data engineering (freelance since 2023, employed since 2025), so he has less mileage than someone with ten years; his English is intermediate (B1) and it is his learning priority; he has no university degree; he has used Databricks on projects but is only now going deep on it; and he has no official Microsoft certification yet: he is preparing the DP-700."
+   "tema_es": "Puntos débiles de carácter: muchos frentes e impaciencia",
+   "tema_en": "Character weak points: too many fronts and impatience",
+   "texto_es": "Se carga de frentes a la vez (trabajo, proyectos propios, comunidad y formación) y tiende a trabajar más horas de las que debería: le cuesta parar cuando algo le engancha. Y es directo e impaciente cuando algo no sale como esperaba: lo dice sin rodeos y quiere verlo resuelto ya.",
+   "texto_en": "He takes on several fronts at once (work, his own projects, the community and learning) and tends to work more hours than he should: he finds it hard to stop when something hooks him. And he is direct and impatient when something does not turn out as expected: he says so plainly and wants it fixed straight away."
   },
   {
    "id": "cambios",
@@ -1840,9 +1840,9 @@ window.PORTFOLIO = {
     "weak points",
     "flaws"
    ],
-   "respuesta_es": "Según la evaluación de Claude, la IA con la que trabaja desde hace meses, y sin rodeos: lleva poco tiempo en ingeniería de datos (desde 2023), su inglés es intermedio (B1), no tiene título universitario y aún prepara su primera certificación de Microsoft (DP-700). De carácter, es muy exigente con el acabado y a veces pule más de la cuenta.",
-   "respuesta_en": "According to Claude, the AI he has worked with for months, and put plainly: he is fairly new to data engineering (since 2023), his English is intermediate (B1), he has no university degree and he is still preparing his first Microsoft certification (DP-700). Character-wise, he is very demanding about the finish and sometimes over-polishes.",
-   "enlace": "#formacion"
+   "respuesta_es": "Según la evaluación de Claude, la IA con la que trabaja desde hace meses, sus puntos débiles son de carácter: es muy exigente con el acabado y a veces pule más de la cuenta, se carga de frentes a la vez y tiende a trabajar más horas de las que debería, y es impaciente cuando algo no sale como esperaba.",
+   "respuesta_en": "According to Claude, the AI he has worked with for months, his weak points are about character: he is very demanding about the finish and sometimes over-polishes, he takes on several fronts at once and tends to work more hours than he should, and he gets impatient when something does not turn out as expected.",
+   "enlace": "#aporto"
   },
   {
    "id": "contacto",

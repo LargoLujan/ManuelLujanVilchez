@@ -118,8 +118,8 @@ Venta telefónica de productos de crédito para un banco.
 - Qué le mueve: El conocimiento más que la fama: quiere que se conozca su trabajo y lo que comparte, no su cara. Le motiva construir cosas útiles y aprender con cada una.
 - Forma de trabajar: Ordenado y con plan: trabaja con objetivos por semanas, prefiere lo escrito (documentación, código, diagramas y correo) a las llamadas y revisa lo que hace, también lo que le genera la IA, hasta poder defenderlo.
 - Valores: Honestidad con los datos, terminar lo que se empieza y discreción: anonimiza lo que publica de sus clientes y no saca información interna. Valora más a quien hace que a quien solo opina.
-- Punto débil de carácter: Es muy exigente con el acabado y a veces dedica a pulir lo que se ve más tiempo del que toca. Lo sabe y trata de priorizar lo que de verdad mueve resultados.
-- Puntos débiles profesionales: Dichos sin rodeos: lleva poco tiempo en ingeniería de datos (por su cuenta desde 2023 y en plantilla desde 2025), así que tiene menos oficio que alguien con diez años; su inglés es intermedio (B1) y es su prioridad de formación; no tiene título universitario; Databricks lo ha usado en proyectos, pero lo está profundizando ahora; y aún no tiene certificación oficial de Microsoft: está preparando el DP-700.
+- Punto débil de carácter: perfeccionismo: Es muy exigente con el acabado y a veces dedica a pulir lo que se ve más tiempo del que toca. Lo sabe y trata de priorizar lo que de verdad mueve resultados.
+- Puntos débiles de carácter: muchos frentes e impaciencia: Se carga de frentes a la vez (trabajo, proyectos propios, comunidad y formación) y tiende a trabajar más horas de las que debería: le cuesta parar cuando algo le engancha. Y es directo e impaciente cuando algo no sale como esperaba: lo dice sin rodeos y quiere verlo resuelto ya.
 - Cambios de empresa: Sus últimos cambios de empresa fueron pasos buscados dentro de un cambio de sector. Ahora su prioridad es consolidarse donde está.
 
 # Certificaciones y formación (en este orden)
@@ -177,6 +177,6 @@ R: Senior Data Engineer, Microsoft Fabric o Azure Data Engineer, Data Platform E
 P: ¿Cómo es como persona y como compañero?
 R: Lo evalúa Claude, la IA con la que trabaja casi a diario desde hace meses; no lo ha escrito él. Se ha hecho a sí mismo: de atención al cliente a dirigir a responsables de equipo, y de ahí a la ingeniería de datos. Es constante, trabaja con estándares claros, mide con datos y cuenta las cifras con sus matices. Pregúntame lo que quieras sobre su forma de ser y de trabajar.
 P: ¿Cuáles son sus puntos débiles?
-R: Según la evaluación de Claude, la IA con la que trabaja desde hace meses, y sin rodeos: lleva poco tiempo en ingeniería de datos (desde 2023), su inglés es intermedio (B1), no tiene título universitario y aún prepara su primera certificación de Microsoft (DP-700). De carácter, es muy exigente con el acabado y a veces pule más de la cuenta.
+R: Según la evaluación de Claude, la IA con la que trabaja desde hace meses, sus puntos débiles son de carácter: es muy exigente con el acabado y a veces pule más de la cuenta, se carga de frentes a la vez y tiende a trabajar más horas de las que debería, y es impaciente cuando algo no sale como esperaba.
 P: ¿Cómo contacto con él?
 R: Lo más rápido es un mensaje por LinkedIn.
