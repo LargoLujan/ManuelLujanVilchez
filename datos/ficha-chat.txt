@@ -1,0 +1,161 @@
+# Perfil
+Nombre: Manuel Luján Vílchez
+Titular: Senior Data Engineer · Microsoft Fabric y Azure
+Ubicación y modalidad: Zaragoza, España · En remoto
+Idiomas: Español (nativo) · Inglés (intermedio, B1)
+Resumen: Soy Senior Data Engineer en Microsoft Fabric para IE University, a través de Right Decisions. Diseño, construyo y opero soluciones lakehouse y warehouse de principio a fin: ingesta desde bases de datos, APIs REST, ficheros y AWS; transformaciones en PySpark y SQL con arquitectura medallion sobre Delta Lake; y modelos dimensionales para Power BI.
+Trayectoria: Mi camino no es el habitual. Pasé ocho años en operaciones, de agente de atención al cliente a Operations Manager, dirigiendo a los responsables de equipo de una gran cuenta de telecomunicaciones. Allí empecé a usar los datos para arreglar procesos, aprendí Python y SQL trabajando a jornada completa y di el salto a la ingeniería de datos paso a paso.
+Qué le diferencia: Esa etapa sigue marcando cómo trabajo: hablo con negocio, me importan los resultados y sé dirigir personas.
+Stack principal: Microsoft Fabric · Azure · PySpark · Python · SQL / T-SQL · Delta Lake · Power BI · Azure DevOps
+
+# Enlaces
+- LinkedIn: https://www.linkedin.com/in/manuel-lujan-vilchez
+- GitHub: https://github.com/LargoLujan
+- Kaggle: https://www.kaggle.com/manuellujanvilchez
+- Fabric Community: https://community.fabric.microsoft.com/users/largolujan/1518066
+
+# Cifras
+- −98%: de tiempo de ejecución de un proceso de descubrimiento de linaje al cambiar las inserciones fila a fila por lotes (de 98 min a menos de 1,5 min)
+- −86%: en la ejecución completa de la capa silver de un producto de datos al paralelizarla por dependencias (de 5,4 h a 44 min, en el entorno de pruebas)
+- −38%: en la carga silver nocturna de otro producto de datos, ya en producción (mediana de 25 a 16 min)
+- 100%: de las tablas de un producto de datos migrado a la nueva arquitectura con el esquema idéntico al de producción
+- 8: años en operaciones, de agente a Operations Manager, antes de pasar a datos
+- 300+: tests automatizados en mi generador de proyectos SQL Server → Fabric
+
+# Experiencia (de la más reciente a la más antigua)
+## Senior Data Engineer · Right Decisions · IE University · 2026-03 – actualidad · Zaragoza · En remoto
+Senior Data Engineer para IE University, a través de Right Decisions. Construyo y opero la plataforma de datos de la universidad en Microsoft Fabric, de principio a fin.
+- Pipelines ELT sobre un lakehouse medallion (bronze, silver, gold): cargas incrementales con marcas de agua y MERGE con pipelines de Fabric Data Factory y notebooks PySpark, y modelos gold dimensionales (hechos, dimensiones y puentes).
+- Optimización de las cargas nocturnas con procesamiento de tablas en paralelo, sesiones de Spark compartidas y caché, comprobando tabla a tabla que el resultado es idéntico.
+- Definición del patrón estándar del equipo para los productos de datos (entornos, Variable Library, identidad de workspace, seguimiento de ejecuciones y despliegue) y su despliegue en toda la plataforma.
+- Controles de calidad del dato: contratos de esquema en los ficheros de origen, con alertas que paran la carga si un origen cambia su estructura.
+- Herramienta de validación de origen a lakehouse (Python, Streamlit): esquema, hashes de filas, claves de negocio y perfiles de columnas.
+- Mapeador de linaje y gobierno de solo lectura: linaje a nivel de objeto desde notebooks, pipelines y modelos semánticos, con interfaz de grafo, API REST, servidores MCP y marcas RGPD para datos personales.
+- Contribución al marco de CI/CD del equipo en Azure DevOps y Git (workspaces de feature, sincronización con Dev y paso a Prod) con la API REST y la CLI de Fabric.
+- Generador que lee un origen SQL Server y crea el proyecto de Fabric (notebooks, repositorio y pipeline de despliegue), con modo de prueba y más de 300 tests automatizados.
+- Integración de datos desde SQL Server, ERP, APIs REST, ficheros en S3 y procesos ETL de AWS; publicación de datos curados mediante una API GraphQL; modelos semánticos e informes de Power BI.
+- Herramientas de IA para el equipo (skills, agentes especializados y servidores MCP) que documentan, revisan código y generan notebooks.
+Tecnologías: Microsoft Fabric, Azure, Data Factory, Lakehouse, Fabric Warehouse, PySpark, Spark SQL, T-SQL, Delta Lake, Power BI, Azure DevOps, Git, Python, AWS, KQL, Streamlit, GraphQL, MCP
+## Data Engineer & Analytics Architect · LANIT Consulting · 2025-02 – 2026-03 · Zaragoza · En remoto
+Ingeniería de datos y arquitectura analítica en Azure para clientes de consultoría.
+- Diseño de arquitecturas de datos en Azure (lakehouse medallion y modelos Kimball) para proyectos de clientes.
+- Pipelines ETL/ELT parametrizados e incrementales con Azure Data Factory y notebooks de Databricks, cargando datos de ERP/CRM, bases de datos operacionales, APIs y ficheros.
+- Control operativo en cada pipeline: alertas, reintentos, relanzamientos y trazabilidad de cargas con Azure Monitor y Log Analytics.
+- Ajuste del data warehouse (particionado, índices y optimización de consultas) para reducir tiempos de consulta y costes de Azure.
+- Comparativas de rendimiento y coste entre on-premises y Azure para dimensionar recursos y proponer ahorros.
+- Gobierno del dato con Microsoft Purview: catálogo, linaje y clasificación.
+- Modelos y cuadros de mando ejecutivos en Power BI con DAX avanzado.
+- Toma de requisitos con clientes y redacción de arquitecturas de referencia y hojas de ruta.
+Tecnologías: Azure Data Factory, Databricks, PySpark, SQL Server, Purview, Power BI, DAX, Azure DevOps, Azure Monitor, Log Analytics
+## Formador de Power BI y gobierno del dato · LANIT Consulting · 2025-06 – 2025-09 · Madrid · Presencial
+Seminarios presenciales en Madrid sobre Power BI, data warehousing y gobierno del dato para clientes estratégicos de la consultora (junio y septiembre de 2025).
+Tecnologías: Power BI, Data governance
+## Desarrollador de datos y backend (freelance) · Invoke App Consulting & IT Services · 2023-06 – 2024-10 · En remoto
+Proyectos de datos y backend para empresas de comercio electrónico y producto digital, mientras seguía a jornada completa en operaciones.
+- Backends en Django con autenticación segura, notificaciones e integraciones con OpenAI, Google Analytics y AWS S3.
+- Cuadros de mando en Power BI y Tableau sobre datos de BigQuery para seguir ventas y marketing.
+- Un modelo de predicción de costes, un buscador de moda por imagen y un clasificador de reseñas con Python, scikit-learn y TensorFlow.
+Tecnologías: Python, Django, SQL, BigQuery, Power BI, Tableau, scikit-learn, TensorFlow, AWS S3
+## Operations Manager · Majorel · 2020-10 – 2024-05 · Zaragoza · Presencial
+Dirigí las operaciones de una gran cuenta de atención al cliente de telecomunicaciones, liderando a los responsables de equipo y a sus equipos.
+- Responsable de los KPI del servicio (calidad y productividad) y del reporte de resultados al cliente.
+- Informes de Power BI para analizar procesos y KPI e identificar grupos; los procedimientos cambiaron a partir de esos datos.
+- Gestión directa con el cliente de escalados y cambios operativos.
+Tecnologías: Power BI, KPIs
+## Data Analyst – Reporting · Majorel · 2023-11 – 2023-11 · Zaragoza · Presencial
+Proyecto interno: análisis de procesos ETL y paquetes SSIS, modelado de los datos en SQL y documentación de datos.
+Tecnologías: SQL, SSIS
+## Team Manager · Majorel · 2019-05 – 2020-10 · Zaragoza
+Dirigí un equipo de atención al cliente en una cuenta de telecomunicaciones y cumplí los objetivos de calidad y KPI.
+## Backup Team Manager · Majorel · 2018-09 – 2019-05 · Zaragoza
+Llevaba el equipo en ausencia del Team Manager y apoyaba el seguimiento de calidad y KPI.
+## Especialista de atención al cliente · Majorel · 2016-05 – 2018-09 · Zaragoza
+Atención al cliente y back office en una cuenta de telecomunicaciones.
+## Agente de ventas (productos de crédito) · GSS (Global Sales Solutions) · 2015-11 – 2016-04 · Zaragoza
+Venta telefónica de productos de crédito para un banco.
+
+# Proyectos propios (código abierto en GitHub)
+- LineageIQ v0.2.0: Linaje y gobierno para Microsoft Fabric. Linaje a nivel de objeto (tablas, vistas, procedimientos) extraído de notebooks, pipelines y modelos semánticos de Fabric, con grafo interactivo 2D/3D, panel de gobierno, API REST y servidores MCP para asistentes de IA. Solo lectura. Trae un tenant de demostración sintético para probarlo sin acceso a Fabric. Tecnologías: Python, PowerShell, JavaScript, Fabric REST API, MCP, Docker, pytest, Playwright. repo: https://github.com/LargoLujan/lineageiq, docs: https://github.com/LargoLujan/lineageiq/wiki
+- Agent Studio v0.2.0: IDE de escritorio que orquesta agentes de IA. Planifica el trabajo como un grafo de tareas, hace que Claude Code y Codex colaboren o debatan, y solo acepta el resultado cuando un juez independiente lo confirma con evidencias capturadas por el propio sistema. En construcción. Tecnologías: C#, .NET 10, WPF, SQLite, MCP, xUnit. repo: https://github.com/LargoLujan/agent-studio, docs: https://github.com/LargoLujan/agent-studio/wiki
+- Frida.ai v1.0.0: Asistente de respuestas con IA para Microsoft Teams. Lee el chat y su contexto y propone respuestas fundamentadas, con fuentes y control de costes de la API. Aplicación de escritorio para Windows. Tecnologías: C#, .NET 10, WPF, WebView2, RAG, xUnit. repo: https://github.com/LargoLujan/frida-ai, docs: https://github.com/LargoLujan/frida-ai/wiki
+- Precio de la vivienda en Madrid: Modelo de previsión de precios. Modelo de machine learning que estima el precio de la vivienda en Madrid. Publicado también como modelo en Kaggle. Tecnologías: Python, pandas, scikit-learn, Jupyter. repo: https://github.com/LargoLujan/real-estate-price-forecast-madrid
+- Riesgo de crédito: Clasificación de solicitantes. Clasifica a los solicitantes de crédito como buen o mal riesgo con un conjunto de datos de UCI. El conjunto de datos está publicado en Kaggle. Tecnologías: Python, pandas, scikit-learn, Jupyter. repo: https://github.com/LargoLujan/credit-risk-ml-model
+- Buscador de moda por imagen: Búsqueda por similitud con deep learning. Busca prendas parecidas a partir de una foto con características de VGG16 y similitud del coseno. Tecnologías: Python, TensorFlow, Keras, VGG16, Jupyter. repo: https://github.com/LargoLujan/fashion_image_search_engine
+- Recomendador de libros: Sistema de recomendación. Recomendaciones personalizadas con scikit-surprise y una red neuronal en Keras, con limpieza de datos (ISBN no válidos y anomalías) y análisis exploratorio. Tecnologías: Python, scikit-surprise, Keras, pandas, Jupyter. repo: https://github.com/LargoLujan/book-recommender-ml-model
+- Polaridad de reseñas de Amazon: Clasificación de sentimiento con NLP. Clasifica reseñas de producto de Amazon como positivas o negativas con técnicas de NLP. Tecnologías: Python, NLP, scikit-learn, Jupyter. repo: https://github.com/LargoLujan/Amazon_Review_Polarity_Classifier
+- Aterrizaje del Falcon 9: Proyecto final del IBM Data Science. Predice si la primera etapa del Falcon 9 aterrizará para estimar el coste de un lanzamiento: recogida de datos por API y scraping, análisis exploratorio, mapas y modelos de clasificación. Tecnologías: Python, pandas, scikit-learn, Folium, Plotly Dash, Jupyter. repo: https://github.com/LargoLujan/falcon9-landing-prediction-ibm-capstone
+
+# Habilidades
+- Consolidado: Microsoft Fabric, Lakehouse / medallion, Fabric Data Factory (pipelines), Fabric Warehouse, Delta Lake, PySpark, Spark SQL, Python, SQL / T-SQL, Modelado dimensional (Kimball), Power BI, CI/CD con Azure DevOps y Git, Fabric REST API y CLI, Rendimiento de Spark (paralelismo, caché), Contratos de esquema y alertas, Conciliación origen → lakehouse, Linaje a nivel de objeto, Servidores MCP, Agentes de IA (Claude Code, Codex), Liderazgo de equipos, KPI y reporte a cliente
+- Con experiencia: Azure Data Factory, Azure Databricks, AWS (S3, Lambda), BigQuery, KQL, PowerShell, C# / .NET, JavaScript, DAX, Tableau, Docker, APIs REST y GraphQL, Azure Monitor y Log Analytics, Tests (pytest, Playwright, xUnit), Django, Microsoft Purview, RAG y asistentes, OpenAI API, scikit-learn, TensorFlow / Keras, pandas, NLP, Toma de requisitos y arquitecturas de referencia, Formación técnica
+
+# Qué aporta
+- Rendimiento: Rediseño cargas lentas con procesamiento de tablas en paralelo, sesiones de Spark compartidas y caché, sin cambiar el resultado.
+- Estándares: Patrones reutilizables que sigue todo el equipo en cada producto de datos: entornos, configuración, seguimiento de ejecuciones y despliegue.
+- CI/CD: Azure DevOps y Git entre Dev y Prod, con la API REST y la CLI de Fabric.
+- Calidad y gobierno: Contratos de esquema con alertas automáticas, conciliación de origen a lakehouse y linaje a nivel de objeto.
+- IA para ingeniería de datos: Agentes, skills y servidores MCP que documentan, revisan y generan notebooks y pipelines.
+- Negocio y personas: Ocho años dirigiendo operaciones: hablo con negocio, me importan los resultados y sé liderar equipos.
+
+# Cómo trabaja
+1. Entender: El problema y su contexto de negocio; fuentes, dependencias y restricciones.
+2. Analizar: La arquitectura que ya existe, sus riesgos y sus ineficiencias.
+3. Decidir: Comparar alternativas y elegir una solución técnicamente viable, sin deuda innecesaria.
+4. Construir: Dividir en componentes, desarrollar y validar cada pieza.
+5. Medir: Medir el resultado y optimizar con datos, no con intuiciones.
+6. Sostener: Monitorización, documentación y un diseño que otros puedan mantener y hacer crecer.
+
+# Certificaciones y formación (en este orden)
+- Certificación: IBM Data Science Professional Certificate (IBM) https://www.linkedin.com/in/manuel-lujan-vilchez/details/certifications/
+- Certificación: Google Data Analytics Professional Certificate (Google) https://www.linkedin.com/in/manuel-lujan-vilchez/details/certifications/
+- Certificación: Google AI Essentials (Google) https://www.linkedin.com/in/manuel-lujan-vilchez/details/certifications/
+- Certificación: Google IT Automation with Python (Google) https://www.linkedin.com/in/manuel-lujan-vilchez/details/certifications/
+- Certificación: PM² Essentials https://www.linkedin.com/in/manuel-lujan-vilchez/details/certifications/
+- En preparación: Microsoft Certified: Fabric Data Engineer Associate (DP-700) (Microsoft)
+- Estudios: Python y Machine Learning (cursos profesionales) (Tokio School)
+- Estudios: Ingeniería Informática (asignaturas cursadas, sin terminar) (UNED)
+
+# Comunidad (publicaciones e hilos)
+- 2026-11-30 · Hilo: La API devuelve «Succeeded» al actualizar un notebook pero guarda otro código (https://community.fabric.microsoft.com/discussions/ac_dataengineering/api-returns-succeeded-for-a-notebook-update-but-stores-different-code-notebook-c/5445531)
+- 2026-11-30 · Idea: Rechazar definiciones .py mal formadas en lugar de cambiarlas (https://community.fabric.microsoft.com/idea/fbc_ideas/notebook-py-definition-reject-malformed-files-instead-of-changing-them-and-docum/5445556)
+- 2026-11-17 · Idea: Validar las definiciones de pipeline al crearlas o actualizarlas (https://community.fabric.microsoft.com/idea/fbc_ideas/validate-pipeline-definitions-on-create-item-and-update-item-definition/5424233)
+- 2026-11-16 · Hilo: La API acepta un nombre de actividad que el editor rechaza (más de 55 caracteres) (https://community.fabric.microsoft.com/discussions/df_pipelines/api-accepts-an-activity-name-the-editor-rejects-over-55-characters-the-run-fails/5421685)
+- 2026-11-16 · LinkedIn: Cómo un nombre de actividad rompe un pipeline de Fabric (https://www.linkedin.com/feed/update/urn:li:activity:7528036065861898240/)
+
+# Puestos en los que encaja
+- Senior Data Engineer
+- Microsoft Fabric Data Engineer
+- Azure Data Engineer
+- Data Platform Engineer
+- Analytics Engineer
+- Data Engineer & Analytics Architect
+
+# Preguntas frecuentes (respuestas escritas por Manuel)
+P: ¿A qué se dedica ahora?
+R: Es Senior Data Engineer para IE University a través de Right Decisions, desde marzo de 2026. Construye y opera la plataforma de datos de la universidad en Microsoft Fabric: pipelines ELT en un lakehouse medallion, modelos dimensionales para Power BI, CI/CD y controles de calidad del dato.
+P: ¿Qué experiencia tiene con Microsoft Fabric?
+R: Trabaja con Fabric a diario: lakehouse medallion con cargas incrementales (marcas de agua y MERGE), pipelines de Data Factory y notebooks PySpark, Fabric Warehouse, la API REST y la CLI de Fabric para CI/CD. Además ha creado LineageIQ, un mapeador de linaje para Fabric, y ha reportado fallos reproducibles a la comunidad y al soporte de Microsoft.
+P: ¿Ha trabajado con Azure y Databricks?
+R: Sí. En LANIT Consulting diseñó arquitecturas de datos en Azure (lakehouse medallion y modelos Kimball) y construyó pipelines ETL/ELT incrementales con Azure Data Factory y notebooks de Databricks, con monitorización en Azure Monitor y Log Analytics y gobierno con Microsoft Purview.
+P: ¿Qué proyectos puedo ver funcionando?
+R: LineageIQ se puede probar con un solo comando de Docker y trae datos de demostración ficticios. Los cuadernos de machine learning se abren ya renderizados en nbviewer, sin instalar nada, y dos de ellos están en Kaggle. Agent Studio y Frida.ai tienen versiones publicadas en GitHub.
+P: ¿Dónde vive? ¿Trabaja en remoto?
+R: Vive en Zaragoza (España) y trabaja en remoto.
+P: ¿Qué nivel de inglés tiene?
+R: Español nativo e inglés intermedio (B1). Su perfil, su código y su documentación pública están en inglés.
+P: ¿Tiene certificaciones?
+R: Tiene cinco: IBM Data Science Professional Certificate, Google Data Analytics Professional Certificate, Google AI Essentials, Google IT Automation with Python y PM² Essentials. Además prepara la Microsoft Certified: Fabric Data Engineer Associate (DP-700).
+P: ¿Ha liderado equipos?
+R: Sí. En Majorel pasó de agente de atención al cliente a Operations Manager en ocho años, dirigiendo a los responsables de equipo de una gran cuenta de telecomunicaciones, con los KPI del servicio y el reporte al cliente a su cargo.
+P: ¿Usa IA en su trabajo?
+R: Sí, como herramienta de ingeniería: ha creado skills, agentes especializados y servidores MCP que documentan, revisan código y generan notebooks. En abierto tiene Agent Studio (orquesta agentes con un juez independiente), Frida.ai (asistente con RAG para Teams) y los servidores MCP de LineageIQ.
+P: ¿Cómo trabaja la calidad del dato?
+R: Con contratos de esquema que paran la carga y avisan cuando un origen cambia, una herramienta de conciliación de origen a lakehouse (esquema, hashes de filas, claves de negocio y perfiles de columnas) y linaje a nivel de objeto.
+P: ¿Tiene experiencia en CI/CD?
+R: Sí: contribuye al marco de CI/CD de su equipo en Azure DevOps y Git (workspaces de feature, sincronización con Dev y paso a Prod) con la API REST y la CLI de Fabric, y creó un generador de proyectos de Fabric con más de 300 tests.
+P: ¿Qué le diferencia?
+R: Une ingeniería de datos con ocho años de experiencia dirigiendo operaciones y personas. Entiende tanto la plataforma que procesa los datos como los procesos de negocio que dependen de ellos, y lo demuestra con código abierto y casos reproducibles en la comunidad de Fabric.
+P: ¿En qué puestos encaja?
+R: Senior Data Engineer, Microsoft Fabric o Azure Data Engineer, Data Platform Engineer, Analytics Engineer y Data Engineer & Analytics Architect.
+P: ¿Cómo contacto con él?
+R: Lo más rápido es un mensaje por LinkedIn.
