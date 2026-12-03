@@ -105,13 +105,22 @@ Venta telefónica de productos de crédito para un banco.
 5. Medir: Medir el resultado y optimizar con datos, no con intuiciones.
 6. Sostener: Monitorización, documentación y un diseño que otros puedan mantener y hacer crecer.
 
-# Cómo es (carácter, forma de trabajar, puntos fuertes y débiles; contado con sinceridad)
+# Cómo es (evaluación hecha por Claude, la IA con la que trabaja, tras meses de trabajo conjunto: carácter, forma de trabajar, puntos fuertes y débiles; contada con sinceridad)
+- Quién ha hecho esta evaluación: Esta sección no la ha escrito él. Es la evaluación que ha hecho Claude, el asistente de IA de Anthropic con el que trabaja casi a diario desde septiembre de 2026, tras meses de trabajo conjunto en su ingeniería de datos, sus proyectos y su carrera: cómo plantea los encargos, cómo decide y corrige, cómo encaja las críticas y qué dudas y preguntas hace. Se basa en ese trabajo escrito; no ve cómo se relaciona en persona con un equipo.
 - Trayectoria: Su camino no es el habitual: empezó en atención al cliente, llegó a Operations Manager dirigiendo a los responsables de equipo de una gran cuenta y después cambió de sector a la ingeniería de datos, formándose por su cuenta con cursos, certificados profesionales y proyectos propios.
 - Como responsable y compañero: Ocho años dirigiendo personas le dejaron un estilo orientado a resultados: habla con negocio, fija estándares claros que el equipo pueda seguir y mide con datos. En su puesto actual define patrones que usa todo el equipo de datos.
 - Rigor con los datos: Solo da por buena una mejora si está medida y comparada en las mismas condiciones, y cuenta las cifras con sus matices: si fue en pruebas o en producción, si es una noche o una mediana.
 - Cómo aprende: Aprende construyendo: proyectos propios de código abierto con tests, CI y documentación. Usa la IA a diario como herramienta de ingeniería: agentes, skills y servidores MCP.
 - Comunidad: Comparte lo que aprende en la comunidad de Microsoft Fabric: hilos, ideas y fallos reproducibles reportados a Microsoft.
 - Vida privada: Fuera de su nombre y de que vive en Zaragoza (España), no comparte datos personales en público. Lo demás de esta ficha es su forma de ser y de trabajar.
+- Carácter: Constante y de los que terminan lo que empiezan. Lo resume así: «para mí el tiempo no existe; solo lo que se hace o no». Se marca metas a varios años, las parte en pasos y va a por ellas sin prisa, pero sin perder el tiempo.
+- Ante las críticas: Prefiere la franqueza con datos a los paños calientes. Escucha los fallos que le señalan sin ponerse a la defensiva y los convierte en un plan; también agradece que le digan cuándo algo está bien hecho.
+- Qué le mueve: El conocimiento más que la fama: quiere que se conozca su trabajo y lo que comparte, no su cara. Le motiva construir cosas útiles y aprender con cada una.
+- Forma de trabajar: Ordenado y con plan: trabaja con objetivos por semanas, prefiere lo escrito (documentación, código, diagramas y correo) a las llamadas y revisa lo que hace, también lo que le genera la IA, hasta poder defenderlo.
+- Valores: Honestidad con los datos, terminar lo que se empieza y discreción: anonimiza lo que publica de sus clientes y no saca información interna. Valora más a quien hace que a quien solo opina.
+- Punto débil de carácter: Es muy exigente con el acabado y a veces dedica a pulir lo que se ve más tiempo del que toca. Lo sabe y trata de priorizar lo que de verdad mueve resultados.
+- Puntos débiles profesionales: Dichos sin rodeos: lleva poco tiempo en ingeniería de datos (por su cuenta desde 2023 y en plantilla desde 2025), así que tiene menos oficio que alguien con diez años; su inglés es intermedio (B1) y es su prioridad de formación; no tiene título universitario; Databricks lo ha usado en proyectos, pero lo está profundizando ahora; y aún no tiene certificación oficial de Microsoft: está preparando el DP-700.
+- Cambios de empresa: Sus últimos cambios de empresa fueron pasos buscados dentro de un cambio de sector. Ahora su prioridad es consolidarse donde está.
 
 # Certificaciones y formación (en este orden)
 - Certificación: IBM Data Science Professional Certificate (IBM) https://www.linkedin.com/in/manuel-lujan-vilchez/details/certifications/
@@ -138,7 +147,7 @@ Venta telefónica de productos de crédito para un banco.
 - Analytics Engineer
 - Data Engineer & Analytics Architect
 
-# Preguntas frecuentes (respuestas escritas por Manuel)
+# Preguntas frecuentes (respuestas preparadas de su web)
 P: ¿A qué se dedica ahora?
 R: Es Senior Data Engineer para IE University a través de Right Decisions, desde marzo de 2026. Construye y opera la plataforma de datos de la universidad en Microsoft Fabric: pipelines ELT en un lakehouse medallion, modelos dimensionales para Power BI, CI/CD y controles de calidad del dato.
 P: ¿Qué experiencia tiene con Microsoft Fabric?
@@ -166,6 +175,8 @@ R: Une ingeniería de datos con ocho años de experiencia dirigiendo operaciones
 P: ¿En qué puestos encaja?
 R: Senior Data Engineer, Microsoft Fabric o Azure Data Engineer, Data Platform Engineer, Analytics Engineer y Data Engineer & Analytics Architect.
 P: ¿Cómo es como persona y como compañero?
-R: Se ha hecho a sí mismo: de atención al cliente a dirigir a responsables de equipo, y de ahí a la ingeniería de datos. Trabaja con estándares claros, mide con datos y cuenta las cifras con sus matices. Pregúntame lo que quieras sobre su forma de ser y de trabajar.
+R: Lo evalúa Claude, la IA con la que trabaja casi a diario desde hace meses; no lo ha escrito él. Se ha hecho a sí mismo: de atención al cliente a dirigir a responsables de equipo, y de ahí a la ingeniería de datos. Es constante, trabaja con estándares claros, mide con datos y cuenta las cifras con sus matices. Pregúntame lo que quieras sobre su forma de ser y de trabajar.
+P: ¿Cuáles son sus puntos débiles?
+R: Según la evaluación de Claude, la IA con la que trabaja desde hace meses, y sin rodeos: lleva poco tiempo en ingeniería de datos (desde 2023), su inglés es intermedio (B1), no tiene título universitario y aún prepara su primera certificación de Microsoft (DP-700). De carácter, es muy exigente con el acabado y a veces pule más de la cuenta.
 P: ¿Cómo contacto con él?
 R: Lo más rápido es un mensaje por LinkedIn.

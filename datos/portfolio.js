@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-03T19:45:17",
+ "generado": "2026-12-03T19:49:15",
  "borrador": false,
  "perfil": {
   "nombre": {
@@ -1262,6 +1262,13 @@ window.PORTFOLIO = {
  ],
  "caracter": [
   {
+   "id": "evaluacion",
+   "tema_es": "Quién ha hecho esta evaluación",
+   "tema_en": "Who made this assessment",
+   "texto_es": "Esta sección no la ha escrito él. Es la evaluación que ha hecho Claude, el asistente de IA de Anthropic con el que trabaja casi a diario desde septiembre de 2026, tras meses de trabajo conjunto en su ingeniería de datos, sus proyectos y su carrera: cómo plantea los encargos, cómo decide y corrige, cómo encaja las críticas y qué dudas y preguntas hace. Se basa en ese trabajo escrito; no ve cómo se relaciona en persona con un equipo.",
+   "texto_en": "He did not write this section. It is the assessment made by Claude, the Anthropic AI assistant he has worked with almost daily since September 2026, after months of working together on his data engineering, his projects and his career: how he frames requests, how he decides and corrects, how he takes criticism and what doubts and questions he raises. It is based on that written work; it does not see how he interacts with a team in person."
+  },
+  {
    "id": "trayectoria",
    "tema_es": "Trayectoria",
    "tema_en": "Background",
@@ -1302,6 +1309,62 @@ window.PORTFOLIO = {
    "tema_en": "Private life",
    "texto_es": "Fuera de su nombre y de que vive en Zaragoza (España), no comparte datos personales en público. Lo demás de esta ficha es su forma de ser y de trabajar.",
    "texto_en": "Beyond his name and the fact that he lives in Zaragoza, Spain, he does not share personal details publicly. The rest of this sheet is about how he is and how he works."
+  },
+  {
+   "id": "constancia",
+   "tema_es": "Carácter",
+   "tema_en": "Character",
+   "texto_es": "Constante y de los que terminan lo que empiezan. Lo resume así: «para mí el tiempo no existe; solo lo que se hace o no». Se marca metas a varios años, las parte en pasos y va a por ellas sin prisa, pero sin perder el tiempo.",
+   "texto_en": "Persistent, and someone who finishes what he starts. In his words: «time doesn't exist for me; only what gets done or not». He sets goals years ahead, breaks them into steps and goes after them without rushing, but without wasting time."
+  },
+  {
+   "id": "criticas",
+   "tema_es": "Ante las críticas",
+   "tema_en": "Handling criticism",
+   "texto_es": "Prefiere la franqueza con datos a los paños calientes. Escucha los fallos que le señalan sin ponerse a la defensiva y los convierte en un plan; también agradece que le digan cuándo algo está bien hecho.",
+   "texto_en": "He prefers frank, evidence-based feedback to sugar-coating. He listens to criticism without getting defensive and turns it into a plan; he also appreciates hearing when something is done well."
+  },
+  {
+   "id": "motivacion",
+   "tema_es": "Qué le mueve",
+   "tema_en": "What drives him",
+   "texto_es": "El conocimiento más que la fama: quiere que se conozca su trabajo y lo que comparte, no su cara. Le motiva construir cosas útiles y aprender con cada una.",
+   "texto_en": "Knowledge over fame: he wants his work and what he shares to be known, not his face. He is driven by building useful things and learning from each one."
+  },
+  {
+   "id": "estilo",
+   "tema_es": "Forma de trabajar",
+   "tema_en": "Working style",
+   "texto_es": "Ordenado y con plan: trabaja con objetivos por semanas, prefiere lo escrito (documentación, código, diagramas y correo) a las llamadas y revisa lo que hace, también lo que le genera la IA, hasta poder defenderlo.",
+   "texto_en": "Organised and plan-driven: he works with weekly goals, prefers writing (documentation, code, diagrams and email) to calls, and reviews his work, including what AI generates for him, until he can defend it."
+  },
+  {
+   "id": "valores",
+   "tema_es": "Valores",
+   "tema_en": "Values",
+   "texto_es": "Honestidad con los datos, terminar lo que se empieza y discreción: anonimiza lo que publica de sus clientes y no saca información interna. Valora más a quien hace que a quien solo opina.",
+   "texto_en": "Honesty with data, finishing what he starts, and discretion: he anonymises what he publishes about clients and never shares internal information. He values doers over people who only give opinions."
+  },
+  {
+   "id": "exigencia",
+   "tema_es": "Punto débil de carácter",
+   "tema_en": "Character weakness",
+   "texto_es": "Es muy exigente con el acabado y a veces dedica a pulir lo que se ve más tiempo del que toca. Lo sabe y trata de priorizar lo que de verdad mueve resultados.",
+   "texto_en": "He is very demanding about the finish and sometimes spends more time than he should polishing what shows. He knows it and tries to prioritise what really moves results."
+  },
+  {
+   "id": "debilidades",
+   "tema_es": "Puntos débiles profesionales",
+   "tema_en": "Professional weak points",
+   "texto_es": "Dichos sin rodeos: lleva poco tiempo en ingeniería de datos (por su cuenta desde 2023 y en plantilla desde 2025), así que tiene menos oficio que alguien con diez años; su inglés es intermedio (B1) y es su prioridad de formación; no tiene título universitario; Databricks lo ha usado en proyectos, pero lo está profundizando ahora; y aún no tiene certificación oficial de Microsoft: está preparando el DP-700.",
+   "texto_en": "Put plainly: he is fairly new to data engineering (freelance since 2023, employed since 2025), so he has less mileage than someone with ten years; his English is intermediate (B1) and it is his learning priority; he has no university degree; he has used Databricks on projects but is only now going deep on it; and he has no official Microsoft certification yet: he is preparing the DP-700."
+  },
+  {
+   "id": "cambios",
+   "tema_es": "Cambios de empresa",
+   "tema_en": "Job changes",
+   "texto_es": "Sus últimos cambios de empresa fueron pasos buscados dentro de un cambio de sector. Ahora su prioridad es consolidarse donde está.",
+   "texto_en": "His recent job changes were deliberate steps within a career switch. His priority now is to consolidate where he is."
   }
  ],
  "comunidad": [
@@ -1752,9 +1815,34 @@ window.PORTFOLIO = {
     "attitude",
     "soft skills"
    ],
-   "respuesta_es": "Se ha hecho a sí mismo: de atención al cliente a dirigir a responsables de equipo, y de ahí a la ingeniería de datos. Trabaja con estándares claros, mide con datos y cuenta las cifras con sus matices. Pregúntame lo que quieras sobre su forma de ser y de trabajar.",
-   "respuesta_en": "Self-made: from customer service to leading team leads, and from there to data engineering. He works with clear standards, measures with data and reports figures with their caveats. Ask me anything about how he is and how he works.",
+   "respuesta_es": "Lo evalúa Claude, la IA con la que trabaja casi a diario desde hace meses; no lo ha escrito él. Se ha hecho a sí mismo: de atención al cliente a dirigir a responsables de equipo, y de ahí a la ingeniería de datos. Es constante, trabaja con estándares claros, mide con datos y cuenta las cifras con sus matices. Pregúntame lo que quieras sobre su forma de ser y de trabajar.",
+   "respuesta_en": "Assessed by Claude, the AI he has worked with almost daily for months; he did not write it. Self-made: from customer service to leading team leads, and from there to data engineering. He is persistent, works with clear standards, measures with data and reports figures with their caveats. Ask me anything about how he is and how he works.",
    "enlace": "#aporto"
+  },
+  {
+   "id": "debil",
+   "pregunta_es": "¿Cuáles son sus puntos débiles?",
+   "pregunta_en": "What are his weak points?",
+   "palabras": [
+    "débil",
+    "debil",
+    "débiles",
+    "debiles",
+    "punto débil",
+    "puntos débiles",
+    "defecto",
+    "defectos",
+    "carencia",
+    "carencias",
+    "weakness",
+    "weaknesses",
+    "weak point",
+    "weak points",
+    "flaws"
+   ],
+   "respuesta_es": "Según la evaluación de Claude, la IA con la que trabaja desde hace meses, y sin rodeos: lleva poco tiempo en ingeniería de datos (desde 2023), su inglés es intermedio (B1), no tiene título universitario y aún prepara su primera certificación de Microsoft (DP-700). De carácter, es muy exigente con el acabado y a veces pule más de la cuenta.",
+   "respuesta_en": "According to Claude, the AI he has worked with for months, and put plainly: he is fairly new to data engineering (since 2023), his English is intermediate (B1), he has no university degree and he is still preparing his first Microsoft certification (DP-700). Character-wise, he is very demanding about the finish and sometimes over-polishes.",
+   "enlace": "#formacion"
   },
   {
    "id": "contacto",
