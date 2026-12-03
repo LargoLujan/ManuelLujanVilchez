@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuel Luján Vílchez · Senior Data Engineer (Microsoft Fabric &amp; Azure)</title>
+<meta name="description" content="Senior Data Engineer en Microsoft Fabric y Azure: lakehouse, pipelines ETL/ELT, CI/CD, calidad del dato e IA para ingeniería de datos. Proyectos open source, experiencia y contacto.">
+<meta name="author" content="Manuel Luján Vílchez">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Manuel Luján Vílchez · Senior Data Engineer">
+<meta property="og:description" content="Microsoft Fabric · Azure · PySpark · SQL · Power BI · CI/CD · AI agents & MCP">
+<meta property="og:url" content="https://largolujan.github.io/ManuelLujanVilchez/">
+<meta property="og:image" content="https://largolujan.github.io/ManuelLujanVilchez/assets/retrato/og-portfolio.png">
+<link rel="canonical" href="https://largolujan.github.io/ManuelLujanVilchez/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" type="image/png" href="assets/retrato/favicon.png">
+<link rel="stylesheet" href="css/fuente.css">
+<link rel="stylesheet" href="css/portfolio.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Manuel Luján Vílchez",
+  "jobTitle": "Senior Data Engineer",
+  "address": {"@type": "PostalAddress", "addressLocality": "Zaragoza", "addressCountry": "ES"},
+  "knowsAbout": ["Microsoft Fabric", "Azure", "PySpark", "SQL", "Power BI", "Data engineering", "CI/CD", "MCP"],
+  "sameAs": [
+    "https://www.linkedin.com/in/manuel-lujan-vilchez",
+    "https://github.com/LargoLujan",
+    "https://community.fabric.microsoft.com/users/largolujan/1518066",
+    "https://www.kaggle.com/manuellujanvilchez"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="saltar" href="#contenido" data-t="saltar">Saltar al contenido</a>
+<div class="progreso" aria-hidden="true"><span></span></div>
+<div id="aviso-borrador" class="aviso-borrador" hidden></div>
+
+<header class="barra">
+  <a class="marca" href="#inicio" aria-label="Inicio">
+    <img src="assets/retrato/favicon.png" alt="" width="28" height="28">
+    <span>MLV</span>
+  </a>
+  <nav class="menu" aria-label="Secciones">
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-lista" data-t-aria="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="menu-lista">
+      <li><a href="#impacto" data-t="navImpacto">En cifras</a></li>
+      <li><a href="#sobre-mi" data-t="navSobreMi">Sobre mí</a></li>
+      <li><a href="#experiencia" data-t="navExperiencia">Recorrido</a></li>
+      <li><a href="#proyectos" data-t="navProyectos">Proyectos</a></li>
+      <li><a href="#habilidades" data-t="navHabilidades">Habilidades</a></li>
+      <li><a href="#comunidad" data-t="navComunidad">Comunidad</a></li>
+      <li><a href="#contacto" data-t="navContacto">Contacto</a></li>
+    </ul>
+  </nav>
+  <div class="idioma" role="group" aria-label="Idioma / Language">
+    <button type="button" data-idioma="es" aria-pressed="true">ES</button>
+    <button type="button" data-idioma="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<main id="contenido">
+  <section id="inicio" class="hero">
+    <canvas id="escena" class="hero-escena" width="480" height="270" aria-hidden="true"></canvas>
+    <div class="hero-velo" aria-hidden="true"></div>
+    <div class="hero-contenido">
+      <div class="retrato-zona">
+        <button type="button" class="retrato-marco" id="retrato-boton" data-t-aria="saludar">
+          <canvas id="retrato" width="192" height="192"></canvas>
+          <img class="retrato-estatico" src="assets/retrato/retrato.png" alt="" width="192" height="192">
+        </button>
+        <div class="bocadillo" id="bocadillo" aria-hidden="true"></div>
+        <p class="retrato-pie" data-t="retratoPie">Pixel art a partir de mi foto</p>
+      </div>
+      <div class="hero-texto">
+        <p class="hero-hola" data-t="heroHola">Hola, soy</p>
+        <h1 id="nombre"></h1>
+        <p class="titular" id="titular"></p>
+        <p class="maquina" aria-hidden="true"><span class="prompt">&gt;</span> <span id="maquina"></span><span class="cursor">_</span></p>
+        <p class="frase" id="frase"></p>
+        <p class="ubicacion"><span class="pin" aria-hidden="true"></span><span id="ubicacion"></span></p>
+        <div class="acciones" id="acciones-principales"></div>
+        <div class="acciones secundarias">
+          <a class="boton boton-fantasma" href="#proyectos" data-t="verProyectos">Ver proyectos</a>
+          <button class="boton boton-fantasma" type="button" data-abrir-asistente data-t="preguntame">Pregúntame</button>
+        </div>
+      </div>
+    </div>
+    <a class="bajar" href="#impacto" data-t-aria="bajar"><span aria-hidden="true"></span></a>
+  </section>
+
+  <section id="impacto" class="seccion">
+    <div class="envoltura">
+      <h2 class="titulo"><span class="titulo-num">01</span> <span data-t="tImpacto">En cifras</span></h2>
+      <p class="intro" data-t="iImpacto"></p>
+      <div class="cifras" id="cifras"></div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="seccion">
+    <div class="envoltura">
+      <h2 class="titulo"><span class="titulo-num">02</span> <span data-t="tSobreMi">Sobre mí</span></h2>
+      <div class="sobre">
+        <div class="sobre-texto">
+          <p id="resumen"></p>
+          <p id="recorrido"></p>
+          <p id="diferencial" class="destacado-texto"></p>
+        </div>
+        <aside class="ficha" aria-labelledby="ficha-titulo">
+          <h3 id="ficha-titulo" class="ficha-titulo" data-t="tFicha">Ficha rápida</h3>
+          <dl id="ficha"></dl>
+        </aside>
+      </div>
+      <h3 class="subtitulo" id="aporto-titulo" data-t="tAporto">Qué aporto</h3>
+      <div class="aporto" id="aporto"></div>
+    </div>
+  </section>
+
+  <section id="experiencia" class="seccion">
+    <div class="envoltura">
+      <h2 class="titulo"><span class="titulo-num">03</span> <span data-t="tExperiencia">Mi recorrido</span></h2>
+      <p class="intro" data-t="iExperiencia"></p>
+      <div class="mapa-scroll"><div class="mapa" id="mapa" role="tablist" data-t-aria="mapaEtapas"></div></div>
+      <div class="etapa" id="etapa" role="tabpanel" tabindex="0"></div>
+      <button type="button" class="boton boton-fantasma ver-todo" id="ver-todo" aria-expanded="false" data-t="verTodo">Ver todas las etapas</button>
+      <div class="todas" id="todas" hidden></div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="seccion">
+    <div class="envoltura">
+      <h2 class="titulo"><span class="titulo-num">04</span> <span data-t="tProyectos">Proyectos</span></h2>
+      <p class="intro" data-t="iProyectos"></p>
+      <div class="filtros" id="filtros-proyectos" role="group" data-t-aria="filtrarProyectos"></div>
+      <div class="proyectos" id="lista-proyectos" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="habilidades" class="seccion">
+    <div class="envoltura">
+      <h2 class="titulo"><span class="titulo-num">05</span> <span data-t="tHabilidades">Habilidades</span></h2>
+      <p class="intro" data-t="iHabilidades"></p>
+      <div class="radar-zona">
+        <div class="radar" id="radar"></div>
+        <div class="radar-info marco" id="radar-info" aria-live="polite"></div>
+      </div>
+      <div class="hab-controles">
+        <div class="filtros" id="filtros-areas" role="group" data-t-aria="filtrarAreas"></div>
+        <label class="buscador"><span class="sr" data-t="buscar">Buscar habilidad</span>
+          <input type="search" id="buscar-hab" autocomplete="off" data-t-placeholder="buscarPh">
+        </label>
+      </div>
+      <div class="niveles" id="niveles"></div>
+      <p class="sin-resultados" id="hab-vacio" hidden data-t="sinResultados"></p>
+      <div class="donde" id="donde" aria-live="polite" hidden></div>
+    </div>
+  </section>
+
+  <section id="metodo" class="seccion">
+    <div class="envoltura">
+      <h2 class="titulo"><span class="titulo-num">06</span> <span data-t="tMetodo">Cómo trabajo</span></h2>
+      <ol class="tuberia" id="tuberia"></ol>
+    </div>
+  </section>
+
+  <section id="comunidad" class="seccion">
+    <div class="envoltura">
+      <h2 class="titulo"><span class="titulo-num">07</span> <span data-t="tComunidad">Comunidad</span></h2>
+      <p class="intro" data-t="iComunidad"></p>
+      <ol class="comunidad" id="lista-comunidad"></ol>
+      <button type="button" class="boton boton-fantasma ver-todo" id="ver-mas-comunidad" aria-controls="lista-comunidad" hidden></button>
+    </div>
+  </section>
+
+  <section id="formacion" class="seccion">
+    <div class="envoltura">
+      <h2 class="titulo"><span class="titulo-num">08</span> <span data-t="tFormacion">Formación y certificaciones</span></h2>
+      <div class="formacion" id="lista-formacion"></div>
+      <div class="roles" id="roles">
+        <h3 class="subtitulo" data-t="tRoles">Puestos en los que encajo</h3>
+        <ul class="chips" id="lista-roles"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="seccion contacto">
+    <div class="envoltura">
+      <h2 class="titulo"><span class="titulo-num">09</span> <span data-t="tContacto">¿Hablamos?</span></h2>
+      <p class="intro" id="contacto-texto"></p>
+      <div class="acciones" id="acciones-contacto"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <p class="pie-acciones"><a href="#inicio" data-t="arriba">Volver arriba</a></p>
+</footer>
+
+<button type="button" class="asistente-boton" id="asistente-boton" aria-expanded="false" aria-controls="asistente" data-abrir-asistente>
+  <canvas id="asistente-cara" width="192" height="192" aria-hidden="true"></canvas>
+  <span data-t="preguntame">Pregúntame</span>
+</button>
+<section class="asistente" id="asistente" role="dialog" aria-modal="false" aria-labelledby="asistente-titulo" hidden>
+  <header class="asistente-cabecera">
+    <div>
+      <h2 id="asistente-titulo" data-t="asistTitulo">Pregúntame</h2>
+      <p data-t="asistSub"></p>
+    </div>
+    <button type="button" class="asistente-cerrar" id="asistente-cerrar" data-t-aria="cerrar">×</button>
+  </header>
+  <div class="asistente-mensajes" id="asistente-mensajes" aria-live="polite"></div>
+  <div class="asistente-sugerencias" id="asistente-sugerencias"></div>
+  <form class="asistente-form" id="asistente-form">
+    <label class="sr" for="asistente-texto" data-t="asistPh">Escribe tu pregunta</label>
+    <input id="asistente-texto" type="text" autocomplete="off" maxlength="500" data-t-placeholder="asistPh">
+    <button type="submit" class="boton" data-t="enviar">Enviar</button>
+  </form>
+</section>
+
+<noscript>
+  <p class="sin-js">Esta página necesita JavaScript para mostrar los datos. / This page needs JavaScript.
+  <a href="https://www.linkedin.com/in/manuel-lujan-vilchez">LinkedIn</a> ·
+  <a href="https://github.com/LargoLujan">GitHub</a> ·
+  <a href="https://community.fabric.microsoft.com/users/largolujan/1518066">Fabric Community</a></p>
+</noscript>
+
+<script src="datos/portfolio.js"></script>
+<script src="datos/chat.js"></script>
+<script src="js/textos.js"></script>
+<script src="js/iconos.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/escena-datos.js"></script>
+<script src="js/escena.js"></script>
+<script src="js/portfolio.js"></script>
+<script src="js/asistente.js"></script>
+</body>
+</html>
