@@ -2,6 +2,9 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<!-- Seguridad: solo recursos propios. preparar_publicacion.py añade el Worker del chat a connect-src. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self' data:; img-src 'self'; connect-src 'self' https://manuellujanvilchez-chat.manuellujanvilchez.workers.dev; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuel Luján Vílchez · Senior Data Engineer (Microsoft Fabric &amp; Azure)</title>
 <meta name="description" content="Senior Data Engineer en Microsoft Fabric y Azure: lakehouse, pipelines ETL/ELT, CI/CD, calidad del dato e IA para ingeniería de datos. Proyectos open source, experiencia y contacto.">

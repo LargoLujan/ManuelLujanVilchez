@@ -105,6 +105,14 @@ Venta telefónica de productos de crédito para un banco.
 5. Medir: Medir el resultado y optimizar con datos, no con intuiciones.
 6. Sostener: Monitorización, documentación y un diseño que otros puedan mantener y hacer crecer.
 
+# Cómo es (carácter, forma de trabajar, puntos fuertes y débiles; contado con sinceridad)
+- Trayectoria: Su camino no es el habitual: empezó en atención al cliente, llegó a Operations Manager dirigiendo a los responsables de equipo de una gran cuenta y después cambió de sector a la ingeniería de datos, formándose por su cuenta con cursos, certificados profesionales y proyectos propios.
+- Como responsable y compañero: Ocho años dirigiendo personas le dejaron un estilo orientado a resultados: habla con negocio, fija estándares claros que el equipo pueda seguir y mide con datos. En su puesto actual define patrones que usa todo el equipo de datos.
+- Rigor con los datos: Solo da por buena una mejora si está medida y comparada en las mismas condiciones, y cuenta las cifras con sus matices: si fue en pruebas o en producción, si es una noche o una mediana.
+- Cómo aprende: Aprende construyendo: proyectos propios de código abierto con tests, CI y documentación. Usa la IA a diario como herramienta de ingeniería: agentes, skills y servidores MCP.
+- Comunidad: Comparte lo que aprende en la comunidad de Microsoft Fabric: hilos, ideas y fallos reproducibles reportados a Microsoft.
+- Vida privada: Fuera de su nombre y de que vive en Zaragoza (España), no comparte datos personales en público. Lo demás de esta ficha es su forma de ser y de trabajar.
+
 # Certificaciones y formación (en este orden)
 - Certificación: IBM Data Science Professional Certificate (IBM) https://www.linkedin.com/in/manuel-lujan-vilchez/details/certifications/
 - Certificación: Google Data Analytics Professional Certificate (Google) https://www.linkedin.com/in/manuel-lujan-vilchez/details/certifications/
@@ -157,5 +165,7 @@ P: ¿Qué le diferencia?
 R: Une ingeniería de datos con ocho años de experiencia dirigiendo operaciones y personas. Entiende tanto la plataforma que procesa los datos como los procesos de negocio que dependen de ellos, y lo demuestra con código abierto y casos reproducibles en la comunidad de Fabric.
 P: ¿En qué puestos encaja?
 R: Senior Data Engineer, Microsoft Fabric o Azure Data Engineer, Data Platform Engineer, Analytics Engineer y Data Engineer & Analytics Architect.
+P: ¿Cómo es como persona y como compañero?
+R: Se ha hecho a sí mismo: de atención al cliente a dirigir a responsables de equipo, y de ahí a la ingeniería de datos. Trabaja con estándares claros, mide con datos y cuenta las cifras con sus matices. Pregúntame lo que quieras sobre su forma de ser y de trabajar.
 P: ¿Cómo contacto con él?
 R: Lo más rápido es un mensaje por LinkedIn.

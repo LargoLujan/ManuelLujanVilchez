@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-03T18:17:54",
+ "generado": "2026-12-03T18:36:31",
  "borrador": false,
  "perfil": {
   "nombre": {
@@ -1260,6 +1260,50 @@ window.PORTFOLIO = {
    "texto_en": "Monitoring, documentation and a design others can maintain and grow."
   }
  ],
+ "caracter": [
+  {
+   "id": "trayectoria",
+   "tema_es": "Trayectoria",
+   "tema_en": "Background",
+   "texto_es": "Su camino no es el habitual: empezó en atención al cliente, llegó a Operations Manager dirigiendo a los responsables de equipo de una gran cuenta y después cambió de sector a la ingeniería de datos, formándose por su cuenta con cursos, certificados profesionales y proyectos propios.",
+   "texto_en": "His path is not the usual one: he started in customer service, rose to Operations Manager leading the team leads of a large account, and then switched careers to data engineering, training himself through courses, professional certificates and his own projects."
+  },
+  {
+   "id": "liderazgo",
+   "tema_es": "Como responsable y compañero",
+   "tema_en": "As a lead and teammate",
+   "texto_es": "Ocho años dirigiendo personas le dejaron un estilo orientado a resultados: habla con negocio, fija estándares claros que el equipo pueda seguir y mide con datos. En su puesto actual define patrones que usa todo el equipo de datos.",
+   "texto_en": "Eight years leading people gave him a results-oriented style: he talks to the business, sets clear standards the team can follow and measures with data. In his current role he defines patterns the whole data team uses."
+  },
+  {
+   "id": "rigor",
+   "tema_es": "Rigor con los datos",
+   "tema_en": "Rigour with data",
+   "texto_es": "Solo da por buena una mejora si está medida y comparada en las mismas condiciones, y cuenta las cifras con sus matices: si fue en pruebas o en producción, si es una noche o una mediana.",
+   "texto_en": "He only counts an improvement once it is measured and compared under the same conditions, and he reports figures with their caveats: test or production, a single night or a median."
+  },
+  {
+   "id": "aprendizaje",
+   "tema_es": "Cómo aprende",
+   "tema_en": "How he learns",
+   "texto_es": "Aprende construyendo: proyectos propios de código abierto con tests, CI y documentación. Usa la IA a diario como herramienta de ingeniería: agentes, skills y servidores MCP.",
+   "texto_en": "He learns by building: his own open-source projects with tests, CI and documentation. He uses AI every day as an engineering tool: agents, skills and MCP servers."
+  },
+  {
+   "id": "comunidad",
+   "tema_es": "Comunidad",
+   "tema_en": "Community",
+   "texto_es": "Comparte lo que aprende en la comunidad de Microsoft Fabric: hilos, ideas y fallos reproducibles reportados a Microsoft.",
+   "texto_en": "He shares what he learns in the Microsoft Fabric community: threads, ideas and reproducible bugs reported to Microsoft."
+  },
+  {
+   "id": "privada",
+   "tema_es": "Vida privada",
+   "tema_en": "Private life",
+   "texto_es": "Fuera de su nombre y de que vive en Zaragoza (España), no comparte datos personales en público. Lo demás de esta ficha es su forma de ser y de trabajar.",
+   "texto_en": "Beyond his name and the fact that he lives in Zaragoza, Spain, he does not share personal details publicly. The rest of this sheet is about how he is and how he works."
+  }
+ ],
  "comunidad": [
   {
    "fecha": "2026-11-30",
@@ -1685,6 +1729,32 @@ window.PORTFOLIO = {
    "respuesta_es": "Senior Data Engineer, Microsoft Fabric o Azure Data Engineer, Data Platform Engineer, Analytics Engineer y Data Engineer & Analytics Architect.",
    "respuesta_en": "Senior Data Engineer, Microsoft Fabric or Azure Data Engineer, Data Platform Engineer, Analytics Engineer and Data Engineer & Analytics Architect.",
    "enlace": "#roles"
+  },
+  {
+   "id": "caracter",
+   "pregunta_es": "¿Cómo es como persona y como compañero?",
+   "pregunta_en": "What is he like as a person and teammate?",
+   "palabras": [
+    "cómo es",
+    "como es",
+    "persona",
+    "personalidad",
+    "carácter",
+    "caracter",
+    "compañero",
+    "jefe",
+    "valores",
+    "actitud",
+    "personality",
+    "character",
+    "teammate",
+    "values",
+    "attitude",
+    "soft skills"
+   ],
+   "respuesta_es": "Se ha hecho a sí mismo: de atención al cliente a dirigir a responsables de equipo, y de ahí a la ingeniería de datos. Trabaja con estándares claros, mide con datos y cuenta las cifras con sus matices. Pregúntame lo que quieras sobre su forma de ser y de trabajar.",
+   "respuesta_en": "Self-made: from customer service to leading team leads, and from there to data engineering. He works with clear standards, measures with data and reports figures with their caveats. Ask me anything about how he is and how he works.",
+   "enlace": "#aporto"
   },
   {
    "id": "contacto",

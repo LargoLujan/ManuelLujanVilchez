@@ -1,6 +1,13 @@
 /* Pinta el portfolio a partir de window.PORTFOLIO (generado desde el Excel) y window.TEXTOS. */
 (function () {
   "use strict";
+  // Contra el clickjacking: GitHub Pages no deja poner la cabecera X-Frame-Options, así que si alguien mete la web
+  // en un marco de otro sitio, no se muestra (e intenta abrirse fuera del marco, si el navegador lo deja).
+  if (window.top !== window.self) {
+    document.documentElement.style.display = "none";
+    try { window.top.location.href = window.location.href; } catch { /* el navegador lo impide: queda oculta */ }
+    return;
+  }
   const P = window.PORTFOLIO;
   const T = window.TEXTOS;
   const $ = (s, r = document) => r.querySelector(s);
