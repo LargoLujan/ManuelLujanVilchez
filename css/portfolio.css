@@ -449,6 +449,7 @@ li[data-pc] { outline: 2px dashed var(--ambar); outline-offset: 2px; }
 .asistente-mensajes { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
 .msj { max-width: 88%; padding: 10px 13px; font-size: 15px; line-height: 1.5; }
 .msj p { margin: 0; }
+.msj-texto { white-space: pre-line; } /* respeta los saltos de línea y las listas con guiones de las respuestas de la IA */
 .msj-bot { align-self: flex-start; background: var(--panel-2); border: 2px solid var(--borde); }
 .msj-yo { align-self: flex-end; background: var(--acento); color: #06281a; font-weight: 600; }
 .msj-enlace { display: inline-block; margin-top: 8px; font-weight: 700; }
