@@ -176,11 +176,12 @@ ul, ol { margin: 0; padding: 0; }
 .seccion :is(.marco, .ficha, .etapa, .nivel) { background: rgba(20, 28, 51, .72); }
 .seccion:nth-of-type(even) { background: none; }
 .seccion:nth-of-type(even):not(.contacto)::before { content: ""; position: absolute; inset: 0; z-index: -2; background: linear-gradient(180deg, var(--fondo-2), var(--fondo)); }
-.despiece { --despiece-max: .6; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+.despiece { --despiece-max: .32; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
 .despiece canvas { position: absolute; top: calc(76px + (100vh - 76px - min(68vh, 800px)) / 2); width: clamp(240px, 25vw, 520px); height: min(68vh, 800px); opacity: 0; }
 .despiece .der { right: 0; }
 .despiece .izq { left: 0; }
-@media (min-width: 1700px) { .despiece { --despiece-max: .85; } }
+/* En pantallas anchas se ve más; el lienzo de la izquierda pisa el borde de la columna de texto (números y títulos), así que va algo más tenue */
+@media (min-width: 1700px) { .despiece { --despiece-max: .5; } .despiece .izq { --despiece-max: .38; } }
 .titulo { display: flex; align-items: baseline; gap: 14px; margin-bottom: 14px; font: 30px/1.2 var(--pixel); letter-spacing: 2px; text-transform: uppercase; }
 .titulo-num { color: var(--acento); font-size: 20px; }
 .intro { max-width: 72ch; color: var(--suave); margin-bottom: 30px; }
@@ -541,7 +542,7 @@ li[data-pc] { outline: 2px dashed var(--ambar); outline-offset: 2px; }
   .marca { padding-block: 8px; }
 }
 @media (max-width: 760px) {
-  .despiece { --despiece-max: .3; }
+  .despiece { --despiece-max: .22; }
   .despiece canvas { top: calc(76px + (100vh - 76px - 56vh) / 2); width: 52vw; height: 56vh; }
 }
 @media (prefers-reduced-motion: reduce) {
