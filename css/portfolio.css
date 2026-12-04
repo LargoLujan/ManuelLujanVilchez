@@ -180,9 +180,10 @@ ul, ol { margin: 0; padding: 0; }
 .despiece canvas { position: absolute; top: calc(76px + (100vh - 76px - min(68vh, 800px)) / 2); width: clamp(240px, 25vw, 520px); height: min(68vh, 800px); opacity: 0; }
 .despiece .der { right: 0; }
 .despiece .izq { left: 0; }
-/* En pantallas anchas se ve más; el lienzo de la izquierda pisa el borde de la columna de texto (números y títulos), así que va algo más tenue */
-@media (min-width: 1700px) { .despiece { --despiece-max: .5; } .despiece .izq { --despiece-max: .38; } }
+@media (min-width: 1900px) { .despiece { --despiece-max: .5; } }
 .titulo { display: flex; align-items: baseline; gap: 14px; margin-bottom: 14px; font: 30px/1.2 var(--pixel); letter-spacing: 2px; text-transform: uppercase; }
+/* Halo del color del fondo: el número y el título se leen aunque debajo pase una máquina del despiece */
+.titulo, .subtitulo { text-shadow: 0 0 2px var(--fondo), 0 0 5px var(--fondo), 0 0 9px var(--fondo); }
 .titulo-num { color: var(--acento); font-size: 20px; }
 .intro { max-width: 72ch; color: var(--suave); margin-bottom: 30px; }
 .subtitulo { margin: 46px 0 18px; font: 20px var(--pixel); letter-spacing: 2px; text-transform: uppercase; color: var(--ambar); }
