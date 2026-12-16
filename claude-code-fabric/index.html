@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code for Microsoft Fabric, step by step</title>
+<meta name="description" content="Set up VS Code so Claude can build, test and clean up Fabric items in your development workspace, with production protected against accidents. For data engineers and data analysts.">
+<meta name="author" content="Manuel Luján Vílchez">
+<link rel="canonical" href="https://manuellujanvilchez.onrender.com/claude-code-fabric/">
+<link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/claude-code-fabric/">
+<link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/claude-code-fabric/es/">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:title" content="Claude Code for Microsoft Fabric, step by step">
+<meta property="og:description" content="Set up VS Code so Claude can build, test and clean up Fabric items in your development workspace, with production protected against accidents. For data engineers and data analysts.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://manuellujanvilchez.onrender.com/claude-code-fabric/">
+<meta property="og:image" content="https://manuellujanvilchez.onrender.com/claude-code-fabric/art/cover-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="art/icon.png" type="image/png">
+<link rel="preload" href="fonts/pixel.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top" data-copy="Copy" data-copied="Copied">
+<div class="progress" aria-hidden="true"><span></span></div>
+<header class="bar"><a class="brand" href="https://manuellujanvilchez.onrender.com/" aria-label="Website of Manuel Luján Vílchez"><img src="art/icon.png" alt="" width="28" height="28">MLV</a>
+<nav aria-label="Steps"><a href="#part-0">Before you start</a><a href="#step-1">1 · Install the tools</a><a href="#step-2">2 · Create your project</a><a href="#step-3">3 · Sign in and check everything</a><a href="#step-4">4 · Know your three locks</a><a href="#step-5">5 · First run for engineers</a><a href="#step-6">6 · First measure for analysts</a><a href="#step-7">7 · Your daily commands</a><a href="#step-8">8 · Mistakes Fabric does not warn you about</a><a href="#step-9">9 · Clean up and spend less</a><a href="#step-10">10 · Review and deploy</a><a href="#part-11">When something fails</a><a href="#part-12">What has been tested</a></nav>
+<div class="lang" role="group" aria-label="Language"><a lang="es" href="es/index.html">ES</a><a lang="en" href="#top" aria-current="true">EN</a></div></header>
+<div class="band hero"><canvas id="scene" width="480" height="270" aria-hidden="true"></canvas><div class="row">
+<div><h1>Claude Code for Microsoft Fabric, step by step</h1><p class="intro">Set up VS Code so Claude can build, test and clean up Fabric items in your development workspace, with production protected against accidents. For data engineers and data analysts.</p>
+<p class="go"><a class="main" href="#step-1">Start with step 1</a><a href="https://github.com/LargoLujan/claude-code-for-fabric">See the code</a></p>
+<div class="desk" aria-hidden="true"><img src="art/desk.webp" alt=""></div></div>
+<figure><svg viewBox="0 0 480 500" role="img" aria-label="Claude changes the development workspace, asking first. Three locks, rules, permissions and a guard, keep it out of production, which only changes after a person reviews the work.">
+<rect x="16" y="16" width="196" height="92" fill="#3ddc97"/><text x="34" y="56" class="b">Claude</text><text x="34" y="86" class="g">asks you first</text>
+<rect x="212" y="60" width="44" height="4" fill="#b8c3dc"/><rect x="256" y="49.5" width="5" height="5" fill="#b8c3dc"/><rect x="256" y="54.5" width="5" height="5" fill="#b8c3dc"/><rect x="261" y="54.5" width="5" height="5" fill="#b8c3dc"/><rect x="256" y="59.5" width="5" height="5" fill="#b8c3dc"/><rect x="261" y="59.5" width="5" height="5" fill="#b8c3dc"/><rect x="266" y="59.5" width="5" height="5" fill="#b8c3dc"/><rect x="256" y="64.5" width="5" height="5" fill="#b8c3dc"/><rect x="261" y="64.5" width="5" height="5" fill="#b8c3dc"/><rect x="256" y="69.5" width="5" height="5" fill="#b8c3dc"/><rect x="112" y="108" width="4" height="34" fill="#b8c3dc"/>
+<path d="M281 16H459V21H464V187H459V192H281V187H276V21H281Z" fill="#3ddc97"/><path d="M283.5 18.5H456.5V23.5H461.5V184.5H456.5V189.5H283.5V184.5H278.5V23.5H283.5Z" fill="#141c33"/><text x="292" y="47">Development</text><rect x="292" y="114" width="156" height="4" fill="#4a5f96"/><rect x="296" y="74" width="12" height="40" fill="#3ddc97"/><rect x="311" y="80" width="17" height="34" fill="#ffcc4d"/><rect x="331" y="70" width="10" height="44" fill="#7cb8ff"/><rect x="344" y="84" width="14" height="30" fill="#3ddc97"/><rect x="361" y="76" width="20" height="38" fill="#ffcc4d"/><rect x="384" y="72" width="12" height="42" fill="#7cb8ff"/><rect x="399" y="74" width="17" height="40" fill="#3ddc97"/><rect x="419" y="80" width="10" height="34" fill="#ffcc4d"/><rect x="432" y="70" width="14" height="44" fill="#7cb8ff"/><rect x="292" y="174" width="156" height="4" fill="#4a5f96"/><rect x="296" y="134" width="12" height="40" fill="#3ddc97"/><rect x="311" y="140" width="17" height="34" fill="#ffcc4d"/><rect x="331" y="130" width="10" height="44" fill="#7cb8ff"/><rect x="344" y="144" width="14" height="30" fill="#3ddc97"/><rect x="361" y="136" width="20" height="38" fill="#ffcc4d"/>
+<path d="M21 142H207V147H212V183H207V188H21V183H16V147H21Z" fill="#4a5f96"/><path d="M23.5 144.5H204.5V149.5H209.5V180.5H204.5V185.5H23.5V180.5H18.5V149.5H23.5Z" fill="#1b2542"/><rect x="38" y="154" width="3" height="3" fill="#ffcc4d"/><rect x="41" y="154" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="154" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="157" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="157" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="160" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="160" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="163" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="163" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="163" width="3" height="3" fill="#ffcc4d"/><rect x="41" y="163" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="163" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="163" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="163" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="166" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="166" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="166" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="166" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="166" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="166" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="169" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="169" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="169" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="169" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="169" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="169" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="172" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="172" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="172" width="3" height="3" fill="#ffcc4d"/><rect x="41" y="172" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="172" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="172" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="172" width="3" height="3" fill="#ffcc4d"/><text x="66" y="172">Rules</text><path d="M21 198H207V203H212V239H207V244H21V239H16V203H21Z" fill="#4a5f96"/><path d="M23.5 200.5H204.5V205.5H209.5V236.5H204.5V241.5H23.5V236.5H18.5V205.5H23.5Z" fill="#1b2542"/><rect x="38" y="210" width="3" height="3" fill="#ffcc4d"/><rect x="41" y="210" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="210" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="213" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="213" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="216" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="216" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="219" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="219" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="219" width="3" height="3" fill="#ffcc4d"/><rect x="41" y="219" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="219" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="219" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="219" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="222" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="222" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="222" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="222" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="222" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="222" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="225" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="225" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="225" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="225" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="225" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="225" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="228" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="228" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="228" width="3" height="3" fill="#ffcc4d"/><rect x="41" y="228" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="228" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="228" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="228" width="3" height="3" fill="#ffcc4d"/><text x="66" y="228">Permissions</text><path d="M21 254H207V259H212V295H207V300H21V295H16V259H21Z" fill="#4a5f96"/><path d="M23.5 256.5H204.5V261.5H209.5V292.5H204.5V297.5H23.5V292.5H18.5V261.5H23.5Z" fill="#1b2542"/><rect x="38" y="266" width="3" height="3" fill="#ffcc4d"/><rect x="41" y="266" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="266" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="269" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="269" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="272" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="272" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="275" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="275" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="275" width="3" height="3" fill="#ffcc4d"/><rect x="41" y="275" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="275" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="275" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="275" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="278" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="278" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="278" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="278" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="278" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="278" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="281" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="281" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="281" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="281" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="281" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="281" width="3" height="3" fill="#ffcc4d"/><rect x="32" y="284" width="3" height="3" fill="#ffcc4d"/><rect x="35" y="284" width="3" height="3" fill="#ffcc4d"/><rect x="38" y="284" width="3" height="3" fill="#ffcc4d"/><rect x="41" y="284" width="3" height="3" fill="#ffcc4d"/><rect x="44" y="284" width="3" height="3" fill="#ffcc4d"/><rect x="47" y="284" width="3" height="3" fill="#ffcc4d"/><rect x="50" y="284" width="3" height="3" fill="#ffcc4d"/><text x="66" y="284">Guard</text>
+<rect x="112" y="306" width="4" height="4" fill="#ff8fa3"/><rect x="112" y="319" width="4" height="4" fill="#ff8fa3"/><rect x="112" y="332" width="4" height="4" fill="#ff8fa3"/><rect x="112" y="345" width="4" height="4" fill="#ff8fa3"/><rect x="112" y="358" width="4" height="4" fill="#ff8fa3"/><rect x="112" y="371" width="4" height="4" fill="#ff8fa3"/><rect x="112" y="384" width="4" height="4" fill="#ff8fa3"/><rect x="127" y="394" width="4" height="4" fill="#ff8fa3"/><rect x="140" y="394" width="4" height="4" fill="#ff8fa3"/><rect x="153" y="394" width="4" height="4" fill="#ff8fa3"/><rect x="166" y="394" width="4" height="4" fill="#ff8fa3"/><rect x="179" y="394" width="4" height="4" fill="#ff8fa3"/><rect x="192" y="394" width="4" height="4" fill="#ff8fa3"/><rect x="205" y="394" width="4" height="4" fill="#ff8fa3"/><rect x="222" y="383.5" width="5" height="5" fill="#ff8fa3"/><rect x="242" y="383.5" width="5" height="5" fill="#ff8fa3"/><rect x="227" y="388.5" width="5" height="5" fill="#ff8fa3"/><rect x="237" y="388.5" width="5" height="5" fill="#ff8fa3"/><rect x="232" y="393.5" width="5" height="5" fill="#ff8fa3"/><rect x="227" y="398.5" width="5" height="5" fill="#ff8fa3"/><rect x="237" y="398.5" width="5" height="5" fill="#ff8fa3"/><rect x="222" y="403.5" width="5" height="5" fill="#ff8fa3"/><rect x="242" y="403.5" width="5" height="5" fill="#ff8fa3"/>
+<rect x="368" y="192" width="4" height="98" fill="#b8c3dc"/><rect x="357.5" y="290" width="5" height="5" fill="#b8c3dc"/><rect x="362.5" y="290" width="5" height="5" fill="#b8c3dc"/><rect x="367.5" y="290" width="5" height="5" fill="#b8c3dc"/><rect x="372.5" y="290" width="5" height="5" fill="#b8c3dc"/><rect x="377.5" y="290" width="5" height="5" fill="#b8c3dc"/><rect x="362.5" y="295" width="5" height="5" fill="#b8c3dc"/><rect x="367.5" y="295" width="5" height="5" fill="#b8c3dc"/><rect x="372.5" y="295" width="5" height="5" fill="#b8c3dc"/><rect x="367.5" y="300" width="5" height="5" fill="#b8c3dc"/><rect x="310" y="224" width="120" height="38" fill="#ffcc4d"/><text x="370" y="249" text-anchor="middle" class="a">Review</text>
+<path d="M281 308H459V313H464V479H459V484H281V479H276V313H281Z" fill="#ffcc4d"/><path d="M283.5 310.5H456.5V315.5H461.5V476.5H456.5V481.5H283.5V476.5H278.5V315.5H283.5Z" fill="#141c33"/><text x="292" y="339">Production</text><rect x="292" y="406" width="156" height="4" fill="#4a5f96"/><rect x="296" y="366" width="12" height="40" fill="#3ddc97"/><rect x="311" y="372" width="17" height="34" fill="#ffcc4d"/><rect x="331" y="362" width="10" height="44" fill="#7cb8ff"/><rect x="344" y="376" width="14" height="30" fill="#3ddc97"/><rect x="361" y="368" width="20" height="38" fill="#ffcc4d"/><rect x="384" y="364" width="12" height="42" fill="#7cb8ff"/><rect x="399" y="366" width="17" height="40" fill="#3ddc97"/><rect x="419" y="372" width="10" height="34" fill="#ffcc4d"/><rect x="432" y="362" width="14" height="44" fill="#7cb8ff"/><rect x="292" y="466" width="156" height="4" fill="#4a5f96"/><rect x="296" y="426" width="12" height="40" fill="#3ddc97"/><rect x="311" y="432" width="17" height="34" fill="#ffcc4d"/><rect x="331" y="422" width="10" height="44" fill="#7cb8ff"/><rect x="344" y="436" width="14" height="30" fill="#3ddc97"/><rect x="361" y="428" width="20" height="38" fill="#ffcc4d"/><rect x="384" y="424" width="12" height="42" fill="#7cb8ff"/><rect x="399" y="426" width="17" height="40" fill="#3ddc97"/><rect x="419" y="432" width="10" height="34" fill="#ffcc4d"/><rect x="432" y="422" width="14" height="44" fill="#7cb8ff"/>
+</svg></figure></div></div>
+<main><section id="part-0" class="band"><div class="row"><h2><span>Before you start</span></h2><div class="text"><p>You need:</p>
+<ul>
+<li>A Fabric workspace <strong>for development</strong>, on a capacity, where you are Contributor or higher.</li>
+<li>A paid Claude plan or a Claude Console account. The free plan does not include Claude Code.</li>
+<li>Permission from your company. Claude sends the files it reads and the output of its commands to the model. Check your <a href="https://code.claude.com/docs/en/data-usage">data terms</a> first, and work with test data until you have a clear yes.</li>
+</ul>
+<p>One more thing, and it is the most important one on this page: <strong>ask for the Viewer role in production</strong>. A Viewer can read items but cannot change or run them. Everything else here is an extra lock on top of that one.</p></div></div></section><section id="step-1" class="band"><div class="row"><h2><b>1</b><span>Install the tools</span></h2><div class="text"><p>In PowerShell on Windows:</p>
+<pre><code class="language-powershell">winget install Microsoft.VisualStudioCode
+winget install Git.Git
+winget install Python.Python.3.12
+winget install Microsoft.AzureCLI
+irm https://claude.ai/install.ps1 | iex
+</code></pre>
+<p>Close the terminal, open a new one, and add the Python packages and the two extensions:</p>
+<pre><code class="language-powershell">pip install ms-fabric-cli fabric-cicd azure-identity
+code --install-extension anthropic.claude-code
+code --install-extension fabric.vscode-fabric
+</code></pre>
+<table class="stack">
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Code</td>
+<td>Reads your project, edits files and runs commands</td>
+</tr>
+<tr>
+<td>Fabric CLI (<code>fab</code>)</td>
+<td>Lists, imports, exports, runs and deletes Fabric items</td>
+</tr>
+<tr>
+<td>Azure CLI (<code>az</code>)</td>
+<td>Gives the deployment script its sign-in</td>
+</tr>
+<tr>
+<td><code>fabric-cicd</code></td>
+<td>Publishes a folder of items to a workspace</td>
+</tr>
+<tr>
+<td>Fabric extension</td>
+<td>Lets you browse workspaces inside VS Code</td>
+</tr>
+</tbody>
+</table></div></div></section><section id="step-2" class="band"><div class="row"><h2><b>2</b><span>Create your project</span></h2><div class="text"><p>Download this repository and copy its <code>template</code> folder. That copy is your project.</p>
+<pre><code class="language-powershell">git clone https://github.com/LargoLujan/claude-code-for-fabric
+Copy-Item -Recurse claude-code-for-fabric/template my-fabric-project
+cd my-fabric-project
+git init -b main
+git add .
+git commit -m &quot;Start from the template&quot;
+code .
+</code></pre>
+<p>That first commit matters: <code>/check</code> and <code>/ship</code> compare your work with <code>main</code>.</p>
+<p>Open <code>fabric.config.json</code> and write your own workspaces. The id is in the address bar of Fabric, after <code>/groups/</code>. If you have no production workspace yet, write the name it will have and leave the id empty.</p>
+<pre><code class="language-json">{
+  &quot;development&quot;: { &quot;workspace&quot;: &quot;Library_Dev&quot;, &quot;id&quot;: &quot;&quot; },
+  &quot;production&quot;: { &quot;workspace&quot;: &quot;Library_Prod&quot;, &quot;id&quot;: &quot;paste the id here&quot; },
+  &quot;test_prefix&quot;: &quot;tmp_&quot;
+}
+</code></pre>
+<p>What you copied:</p>
+<pre><code class="language-text">my-fabric-project
+├─ CLAUDE.md              rules Claude reads in every session
+├─ fabric.config.json     your two workspaces
+├─ fabric/                your items, in Fabric's Git format
+├─ scripts/               doctor, check, new notebook, dax, cleanup, deploy
+├─ .claude/settings.json  what Claude may run, must ask for, or cannot run
+├─ .claude/hooks/         the guard for production
+├─ .claude/skills/        the commands of step 7
+└─ .github/workflows/     check on every pull request, and deployment
+</code></pre></div></div></section><section id="step-3" class="band"><div class="row"><h2><b>3</b><span>Sign in and check everything</span></h2><div class="text"><p>Sign in to both tools. Each one opens your browser.</p>
+<pre><code class="language-powershell">fab auth login
+az login --allow-no-subscriptions
+</code></pre>
+<p>Then run the doctor. It changes nothing. It tells you what is missing and the command that fixes it.</p>
+<pre><code class="language-powershell">python scripts/doctor.py
+</code></pre>
+<p>Do not go on until the last line says <code>Ready</code>.</p>
+<p>Now open the Claude panel in VS Code, sign in, and accept the question about trusting this folder. Until you accept, Claude ignores the list of allowed commands and asks about everything.</p></div></div></section><section id="step-4" class="band"><div class="row"><h2><b>4</b><span>Know your three locks</span></h2><div class="text"><p>Claude can start in a mode that does not ask before each action, so the project brings its own limits.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Lock</th>
+<th>Where</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rules</td>
+<td><code>CLAUDE.md</code></td>
+<td>Claude knows it must not change production. It is guidance, not a barrier</td>
+</tr>
+<tr>
+<td>Permissions</td>
+<td><code>.claude/settings.json</code></td>
+<td>Reading runs freely. Importing, running, deleting and pushing always ask you</td>
+</tr>
+<tr>
+<td>Guard</td>
+<td><code>.claude/hooks/guard.py</code></td>
+<td>Stops any command that names production and is not a plain read</td>
+</tr>
+</tbody>
+</table>
+<p>Try it. Ask Claude:</p>
+<pre><code class="language-text">Run: fab set Library_Prod.Workspace/demo.Notebook -q description -i test
+</code></pre>
+<p>Use your own production name. It should refuse, or show <code>Blocked: this call names the production workspace</code>.</p>
+<p>The guard reads the text of the command. It cannot see a name hidden inside another script, so it does not replace the Viewer role.</p></div></div></section><section id="step-5" class="band"><div class="row"><h2><b>5</b><span>First run for engineers</span></h2><div class="text"><p>The repository includes an example with invented data from a library: a lakehouse, a notebook, a pipeline and a semantic model. Copy it into your project:</p>
+<pre><code class="language-powershell">Copy-Item -Recurse ../claude-code-for-fabric/examples/library/* fabric/
+python scripts/fabric_check.py fabric
+python scripts/deploy.py development
+</code></pre>
+<p>Run the pipeline and pass it a day:</p>
+<pre><code class="language-powershell">fab job run Library_Dev.Workspace/tmp_run_loans.DataPipeline -P day:string=2026-12-01
+</code></pre>
+<p>The notebook starts with five rows, one of them repeated, and writes four loans, two of them late. Run it again: there are still four. A load that can run twice without harm is the first thing to ask Claude for.</p>
+<p>Now break it on purpose. In <code>fabric/tmp_run_loans.DataPipeline/pipeline-content.json</code>, change <code>"Skipped"</code> to <code>"Succeeded"</code> and type this in Claude:</p>
+<pre><code class="language-text">/check
+</code></pre>
+<p>It should find that the pipeline would not start, and wait for you to choose what to fix.</p></div></div></section><section id="step-6" class="band"><div class="row"><h2><b>6</b><span>First measure for analysts</span></h2><div class="text"><p>The example model is already in your workspace if you did step 5. Ask it a question:</p>
+<pre><code class="language-powershell">python scripts/dax.py &quot;tmp_library_model&quot; &quot;EVALUATE { [Total Loans] }&quot; --refresh
+</code></pre>
+<p>It answers <code>Value: 4</code>, the same four loans as in step 5. Now ask Claude for a new measure:</p>
+<pre><code class="language-text">/new-measure Late rate: share of loans returned after the due date, in the library model
+</code></pre>
+<p>Claude shows you the name, the DAX, the format and one sentence saying what the measure counts and what it leaves out. Nothing is written until you say yes. Then it offers to test the measure in development and compare it with the same number worked out another way.</p>
+<p>That last part matters more than the DAX. A measure that runs is not yet a measure that is right.</p></div></div></section><section id="step-7" class="band"><div class="row"><h2><b>7</b><span>Your daily commands</span></h2><div class="text"><table class="stack">
+<thead>
+<tr>
+<th>Type this</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/new-notebook</code> + what you need</td>
+<td>Asks what is missing, writes the notebook, checks it, offers to test it</td>
+</tr>
+<tr>
+<td><code>/new-measure</code> + what you need</td>
+<td>Proposes the measure, waits for your yes, checks the result</td>
+</tr>
+<tr>
+<td><code>/check</code></td>
+<td>Reviews what changed before a pull request. Fixes nothing on its own</td>
+</tr>
+<tr>
+<td><code>/ship</code></td>
+<td>Commits on a branch and prepares the pull request. Asks before pushing</td>
+</tr>
+<tr>
+<td><code>/cleanup</code></td>
+<td>Lists temporary items and deletes them when you say yes</td>
+</tr>
+</tbody>
+</table>
+<p>For everything else, a good request has three parts: what you want, where it is, and how you will know it worked.</p>
+<pre><code class="language-text">In fabric/load_sales.Notebook, stop loading cancelled orders.
+Before you change anything, tell me which tables this affects.
+It is done when the test run gives the same total as the source without cancelled orders.
+</code></pre></div></div></section><section id="step-8" class="band"><div class="row"><h2><b>8</b><span>Mistakes Fabric does not warn you about</span></h2><div class="text"><p>I tried each of these in a real workspace. Fabric accepted all of them when they were imported. The damage shows up later, or nobody notices it.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>What is written</th>
+<th>What Fabric does</th>
+<th>Write this instead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>An empty markdown line as a lone <code>#</code></td>
+<td>Turns the next line into a heading</td>
+<td><code>#</code> with a space</td>
+</tr>
+<tr>
+<td>No blank line after <code># CELL ****</code></td>
+<td>Turns the code into text and cuts letters</td>
+<td>One blank line</td>
+</tr>
+<tr>
+<td>No blank line before <code># CELL ****</code></td>
+<td>Cuts the last letter of the cell above</td>
+<td>One blank line</td>
+</tr>
+<tr>
+<td>Two blank lines after the first <code># METADATA ****</code></td>
+<td>Drops the block: the notebook loses its settings</td>
+<td>Exactly one</td>
+</tr>
+<tr>
+<td>A pipeline passes a value and the notebook has no parameters cell</td>
+<td>Ignores the value and finishes as <code>Completed</code></td>
+<td>A <code># PARAMETERS CELL</code> that defines it</td>
+</tr>
+<tr>
+<td><code>Succeeded</code> and <code>Completed</code> together in a dependency</td>
+<td>The pipeline fails before its first activity</td>
+<td><code>Completed</code> and <code>Skipped</code></td>
+</tr>
+<tr>
+<td>Only <code>Completed</code>, after an activity that was skipped</td>
+<td>The closing step never runs</td>
+<td><code>Completed</code> and <code>Skipped</code></td>
+</tr>
+<tr>
+<td><code>CREATE TABLE IF NOT EXISTS delta.`path`</code> without a default lakehouse</td>
+<td>Works the first time and fails the second</td>
+<td>Check <code>DeltaTable.isDeltaTable</code> first</td>
+</tr>
+</tbody>
+</table>
+<p>You do not need to remember them. <code>scripts/fabric_check.py</code> finds all eight, works without a connection, and runs on every pull request.</p>
+<p>The seventh one is shown as advice and does not fail the pull request, because sometimes it is what you want.</p>
+<p>The first one can be fixed for you. A space at the end of a line is easy to lose: in one of my tests Claude edited the notebook several times and it was still missing. This command adds it, and <code>/new-notebook</code> already runs it:</p>
+<pre><code class="language-powershell">python scripts/fabric_check.py fabric --fix
+</code></pre></div></div></section><section id="step-9" class="band"><div class="row"><h2><b>9</b><span>Clean up and spend less</span></h2><div class="text"><p><strong>In Fabric.</strong> Everything temporary starts with <code>tmp_</code>. At the end of the day, type <code>/cleanup</code>, or run it yourself. The first command only lists.</p>
+<pre><code class="language-powershell">python scripts/cleanup.py
+python scripts/cleanup.py --delete
+</code></pre>
+<p><strong>In Claude.</strong> Every step reads the whole conversation again. In my own use, that was two thirds of the cost, far more than what Claude writes.</p>
+<ul>
+<li>One subject, one conversation. Type <code>/clear</code> when you change subject.</li>
+<li>Ask for counts and column names before asking for rows.</li>
+<li>Keep <code>CLAUDE.md</code> short. It is read in every step.</li>
+<li>Do not install large sets of skills just in case. I measured it with my own index of 78 skills over 144 runs: 36% more consumption and no better results. Other collections may behave differently, so measure yours.</li>
+</ul>
+<p><strong>Connections (MCP).</strong> The template starts with none, because <code>fab</code> already covers this guide. Add one when you miss something specific. Microsoft publishes <a href="https://github.com/microsoft/skills-for-fabric">skills and connections for Fabric</a>.</p></div></div></section><section id="step-10" class="band"><div class="row"><h2><b>10</b><span>Review and deploy</span></h2><div class="text"><ol>
+<li>Work on a branch. <code>/ship</code> takes care of it.</li>
+<li>The pull request runs <code>fabric_check.py</code>. If it finds a problem, it does not pass.</li>
+<li>A person reviews and merges.</li>
+<li>Production is published from GitHub, with the <strong>Deploy to production</strong> workflow. <code>deploy.py</code> refuses to publish to production from your computer. It also stops if an item in <code>fabric/</code> still starts with <code>tmp_</code>: rename the ones that stay and delete the rest.</li>
+</ol>
+<p>Values that change between workspaces, such as a lakehouse id, go in <code>fabric/parameter.yml</code>. They are replaced while publishing, and the files in Git stay the same.</p>
+<blockquote>
+<p>The deployment script and the value replacement are tested against a development workspace. The production workflow still has to be run from start to finish: it needs an app registration with access to your workspace, and an administrator who allows it. Try it first against a test workspace.</p>
+</blockquote></div></div></section><section id="part-11" class="band"><div class="row"><h2><span>When something fails</span></h2><div class="text"><table class="stack">
+<thead>
+<tr>
+<th>You see</th>
+<th>Do this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Failed to cast json string to type: IPythonNotebook</code></td>
+<td>Add <code>--format .py</code> to <code>fab import</code>. Without it, <code>fab</code> expects an <code>.ipynb</code></td>
+</tr>
+<tr>
+<td><code>fab</code> says you are not signed in, although you were</td>
+<td><code>fab auth login</code> again. An old sign-in with an app may still be stored</td>
+</tr>
+<tr>
+<td><code>Failed to decode JWT token</code> with <code>FAB_TOKEN</code></td>
+<td>Request the token for <code>https://analysis.windows.net/powerbi/api</code></td>
+</tr>
+<tr>
+<td>Claude asks about every command</td>
+<td>Accept the trust question for this folder</td>
+</tr>
+<tr>
+<td><code>Blocked: the production guard could not run</code></td>
+<td>Read the reason in the message. It is usually <code>fabric.config.json</code></td>
+</tr>
+<tr>
+<td>The doctor says <code>'python'</code> does not work</td>
+<td>On macOS or Linux, change <code>python</code> to <code>python3</code> in <code>.claude/settings.json</code></td>
+</tr>
+</tbody>
+</table></div></div></section><section id="part-12" class="band"><div class="row"><h2><span>What has been tested</span></h2><div class="text"><p>I followed steps 2 to 9 in December 2026 in a real Fabric workspace, on Windows 11, with Fabric CLI 1.6.1 and <code>fabric-cicd</code> 1.3.0. The Claude commands were tested in terminal sessions.</p>
+<p>In the VS Code panel I have tested <code>/check</code>, which found a mistake placed on purpose and asked before fixing it.</p>
+<p>Not tested yet: the other commands inside the panel, installing everything on an empty computer (step 1 follows the official instructions), macOS, Linux, the push at the end of <code>/ship</code>, and the production workflow of step 10.</p>
+<p>If something fails for you, open an issue with the command and the message, without company data.</p>
+<p>This is an independent project. It is not affiliated with Microsoft or Anthropic.</p></div></div></section></main>
+<footer class="band"><p>Made by <a href="https://manuellujanvilchez.onrender.com/">Manuel Luján Vílchez</a>. MIT license, except the pixel art and the pixel font. Not affiliated with Microsoft or Anthropic.</p></footer>
+<script src="art/scene-data.js"></script>
+<script src="art/scene.js"></script>
+<script src="guide.js"></script>
+</body>
+</html>

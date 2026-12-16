@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-16T02:22:03",
+ "generado": "2026-12-16T10:03:54",
  "borrador": false,
  "perfil": {
   "nombre": {
@@ -411,6 +411,40 @@ window.PORTFOLIO = {
  ],
  "proyectos": [
   {
+   "id": "claude-code-fabric",
+   "nombre": "Claude Code for Microsoft Fabric",
+   "subtitulo_es": "Guía paso a paso y proyecto listo para copiar",
+   "subtitulo_en": "Step-by-step guide and a project ready to copy",
+   "descripcion_es": "Cómo trabajar en Fabric con Claude Code desde VS Code: qué instalar, cómo proteger producción y cómo probar cada notebook y cada medida. Incluye un comprobador de ocho fallos que Fabric acepta sin avisar y un ejemplo con datos inventados. Para ingenieros y analistas de datos.",
+   "descripcion_en": "How to work on Fabric with Claude Code from VS Code: what to install, how to protect production and how to test every notebook and every measure. Includes a checker for eight mistakes Fabric accepts without a warning, and an example with invented data. For data engineers and analysts.",
+   "categoria": "datos",
+   "tecnologias": [
+    "Claude Code",
+    "VS Code",
+    "Fabric CLI",
+    "fabric-cicd",
+    "Python",
+    "PySpark",
+    "DAX",
+    "GitHub Actions"
+   ],
+   "imagen": "assets/proyectos/claude-code-fabric-cover.webp",
+   "repo": "https://github.com/LargoLujan/claude-code-for-fabric",
+   "docs": "",
+   "demo": "",
+   "demo_nota_es": "",
+   "demo_nota_en": "",
+   "comando": "",
+   "version": "",
+   "version_url": "",
+   "cuaderno": "",
+   "kaggle": "",
+   "destacado": true,
+   "orden": 0.0,
+   "guia_es": "claude-code-fabric/es/index.html",
+   "guia_en": "claude-code-fabric/index.html"
+  },
+  {
    "id": "lineageiq",
    "nombre": "LineageIQ",
    "subtitulo_es": "Linaje y gobierno para Microsoft Fabric",
@@ -440,7 +474,9 @@ window.PORTFOLIO = {
    "cuaderno": "",
    "kaggle": "",
    "destacado": true,
-   "orden": 1.0
+   "orden": 1.0,
+   "guia_es": "",
+   "guia_en": ""
   },
   {
    "id": "agent-studio",
@@ -470,7 +506,9 @@ window.PORTFOLIO = {
    "cuaderno": "",
    "kaggle": "",
    "destacado": true,
-   "orden": 2.0
+   "orden": 2.0,
+   "guia_es": "",
+   "guia_en": ""
   },
   {
    "id": "frida-ai",
@@ -500,7 +538,9 @@ window.PORTFOLIO = {
    "cuaderno": "",
    "kaggle": "",
    "destacado": true,
-   "orden": 3.0
+   "orden": 3.0,
+   "guia_es": "",
+   "guia_en": ""
   },
   {
    "id": "real-estate",
@@ -528,7 +568,9 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/real-estate-price-forecast-madrid/blob/main/forecast_price_model.ipynb",
    "kaggle": "https://www.kaggle.com/models/manuellujanvilchez/real-estate-price-forecast-madrid",
    "destacado": false,
-   "orden": 4.0
+   "orden": 4.0,
+   "guia_es": "",
+   "guia_en": ""
   },
   {
    "id": "credit-risk",
@@ -556,7 +598,9 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/credit-risk-ml-model/blob/main/ml_credit_g.ipynb",
    "kaggle": "https://www.kaggle.com/datasets/manuellujanvilchez/modelo-de-riesgo-crediticio",
    "destacado": false,
-   "orden": 5.0
+   "orden": 5.0,
+   "guia_es": "",
+   "guia_en": ""
   },
   {
    "id": "fashion-search",
@@ -585,7 +629,9 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/fashion_image_search_engine/blob/main/image_recognition.ipynb",
    "kaggle": "",
    "destacado": false,
-   "orden": 6.0
+   "orden": 6.0,
+   "guia_es": "",
+   "guia_en": ""
   },
   {
    "id": "book-recommender",
@@ -614,7 +660,9 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/book-recommender-ml-model/blob/main/001-book-recommender-test-preparation.ipynb",
    "kaggle": "",
    "destacado": false,
-   "orden": 7.0
+   "orden": 7.0,
+   "guia_es": "",
+   "guia_en": ""
   },
   {
    "id": "amazon-reviews",
@@ -642,7 +690,9 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/Amazon_Review_Polarity_Classifier/blob/main/review_system.ipynb",
    "kaggle": "",
    "destacado": false,
-   "orden": 8.0
+   "orden": 8.0,
+   "guia_es": "",
+   "guia_en": ""
   },
   {
    "id": "falcon9",
@@ -672,7 +722,9 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/falcon9-landing-prediction-ibm-capstone/blob/main/SpaceX_Machine%20Learning%20Prediction_Part_5.ipynb",
    "kaggle": "",
    "destacado": false,
-   "orden": 9.0
+   "orden": 9.0,
+   "guia_es": "",
+   "guia_en": ""
   }
  ],
  "habilidades": [

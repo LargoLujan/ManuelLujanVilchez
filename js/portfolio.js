@@ -352,6 +352,7 @@
           <p class="proyecto-desc">${esc(tx(p, "descripcion"))}</p>
           ${p.tecnologias.length ? `<ul class="chips chips-mini">${p.tecnologias.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}
           <div class="proyecto-acciones">
+            ${accion(tx(p, "guia"), t("guia"), "libro", "principal")}
             ${p.demo ? `<a class="mini-boton principal" href="${esc(p.demo)}"${externo(p.demo)}>${icono("play")}<span>${esc(t("demo"))}</span></a>` : ""}
             ${accion(p.repo, t("codigo"), "codigo")}
             ${accion(p.docs, t("docs"), "libro")}
