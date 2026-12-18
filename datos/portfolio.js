@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-17T13:09:45",
+ "generado": "2026-12-18T12:30:04",
  "borrador": false,
  "perfil": {
   "nombre": {
@@ -445,6 +445,39 @@ window.PORTFOLIO = {
    "guia_en": "claude-code-fabric/index.html"
   },
   {
+   "id": "fabric-starter",
+   "nombre": "Fabric Starter",
+   "subtitulo_es": "Tu primer proyecto en Fabric, guiado paso a paso",
+   "subtitulo_en": "Your first project in Fabric, guided step by step",
+   "descripcion_es": "Plugin de Claude Code que monta contigo un proyecto pequeño en Microsoft Fabric: unas preguntas, un plan con todos los nombres y después bronze, silver, gold, modelo, informe y pipeline, cada paso con su comprobación y tu sí. Lee ficheros, webs, tablas de Fabric y conexiones, y nunca pide contraseñas. Para quien empieza con Fabric.",
+   "descripcion_en": "A Claude Code plugin that builds a small Microsoft Fabric project with you: a few questions, a plan with every name, then bronze, silver, gold, model, report and pipeline, each step with its own check and your yes. It reads files, web addresses, Fabric tables and connections, and never asks for passwords. For people starting with Fabric.",
+   "categoria": "datos",
+   "tecnologias": [
+    "Claude Code",
+    "Fabric CLI",
+    "Python",
+    "PySpark",
+    "Power Query",
+    "Power BI",
+    "GitHub Actions"
+   ],
+   "imagen": "assets/proyectos/fabric-starter-cover.webp",
+   "repo": "https://github.com/LargoLujan/fabric-starter",
+   "docs": "",
+   "demo": "",
+   "demo_nota_es": "",
+   "demo_nota_en": "",
+   "comando": "",
+   "version": "v0.1.0",
+   "version_url": "https://github.com/LargoLujan/fabric-starter/releases/tag/v0.1.0",
+   "cuaderno": "",
+   "kaggle": "",
+   "destacado": true,
+   "orden": 1.0,
+   "guia_es": "fabric-starter/es/index.html",
+   "guia_en": "fabric-starter/index.html"
+  },
+  {
    "id": "lineageiq",
    "nombre": "LineageIQ",
    "subtitulo_es": "Linaje y gobierno para Microsoft Fabric",
@@ -474,7 +507,7 @@ window.PORTFOLIO = {
    "cuaderno": "",
    "kaggle": "",
    "destacado": true,
-   "orden": 1.0,
+   "orden": 2.0,
    "guia_es": "",
    "guia_en": ""
   },
@@ -506,7 +539,7 @@ window.PORTFOLIO = {
    "cuaderno": "",
    "kaggle": "",
    "destacado": true,
-   "orden": 2.0,
+   "orden": 3.0,
    "guia_es": "",
    "guia_en": ""
   },
@@ -538,7 +571,7 @@ window.PORTFOLIO = {
    "cuaderno": "",
    "kaggle": "",
    "destacado": true,
-   "orden": 3.0,
+   "orden": 4.0,
    "guia_es": "",
    "guia_en": ""
   },
@@ -568,7 +601,7 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/real-estate-price-forecast-madrid/blob/main/forecast_price_model.ipynb",
    "kaggle": "https://www.kaggle.com/models/manuellujanvilchez/real-estate-price-forecast-madrid",
    "destacado": false,
-   "orden": 4.0,
+   "orden": 5.0,
    "guia_es": "",
    "guia_en": ""
   },
@@ -598,7 +631,7 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/credit-risk-ml-model/blob/main/ml_credit_g.ipynb",
    "kaggle": "https://www.kaggle.com/datasets/manuellujanvilchez/modelo-de-riesgo-crediticio",
    "destacado": false,
-   "orden": 5.0,
+   "orden": 6.0,
    "guia_es": "",
    "guia_en": ""
   },
@@ -629,7 +662,7 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/fashion_image_search_engine/blob/main/image_recognition.ipynb",
    "kaggle": "",
    "destacado": false,
-   "orden": 6.0,
+   "orden": 7.0,
    "guia_es": "",
    "guia_en": ""
   },
@@ -660,7 +693,7 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/book-recommender-ml-model/blob/main/001-book-recommender-test-preparation.ipynb",
    "kaggle": "",
    "destacado": false,
-   "orden": 7.0,
+   "orden": 8.0,
    "guia_es": "",
    "guia_en": ""
   },
@@ -690,7 +723,7 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/Amazon_Review_Polarity_Classifier/blob/main/review_system.ipynb",
    "kaggle": "",
    "destacado": false,
-   "orden": 8.0,
+   "orden": 9.0,
    "guia_es": "",
    "guia_en": ""
   },
@@ -722,7 +755,7 @@ window.PORTFOLIO = {
    "cuaderno": "https://nbviewer.org/github/LargoLujan/falcon9-landing-prediction-ibm-capstone/blob/main/SpaceX_Machine%20Learning%20Prediction_Part_5.ipynb",
    "kaggle": "",
    "destacado": false,
-   "orden": 9.0,
+   "orden": 10.0,
    "guia_es": "",
    "guia_en": ""
   }
