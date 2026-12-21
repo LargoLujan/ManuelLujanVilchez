@@ -1,213 +1,213 @@
 WEBVTT
 
 1
-00:00:00.500 --> 00:00:03.120
+00:00:00.500 --> 00:00:02.840
 Do you trust what Claude does in Fabric?
 
 2
-00:00:03.630 --> 00:00:04.810
+00:00:03.170 --> 00:00:04.690
 Let me show you how I work.
 
 3
-00:00:08.000 --> 00:00:09.090
+00:00:08.000 --> 00:00:09.170
 The idea is simple.
 
 4
-00:00:09.390 --> 00:00:13.650
+00:00:09.180 --> 00:00:14.190
 You ask Claude in VS Code, it writes the
 files, you test them in development,
 
 5
-00:00:13.710 --> 00:00:16.260
+00:00:14.300 --> 00:00:17.030
 and you review them before
 anything reaches production.
 
 6
-00:00:22.000 --> 00:00:25.180
+00:00:22.000 --> 00:00:25.440
 You need a development
 workspace, a paid Claude plan,
 
 7
-00:00:25.440 --> 00:00:27.160
+00:00:25.640 --> 00:00:27.630
 and permission from your company.
 
 8
-00:00:32.500 --> 00:00:33.600
+00:00:32.500 --> 00:00:34.730
 First, the tools.
 
 9
-00:00:34.030 --> 00:00:37.980
+00:00:34.790 --> 00:00:39.490
 Copy these commands into PowerShell,
 close the terminal and open a new one.
 
 10
-00:00:38.530 --> 00:00:43.260
+00:00:39.720 --> 00:00:44.490
 That gives you VS Code, Git, Python,
 Claude and the Fabric extensions.
 
 11
-00:00:43.630 --> 00:00:45.620
+00:00:44.570 --> 00:00:46.960
 The guide explains what each one is for.
 
 12
-00:00:50.500 --> 00:00:52.400
+00:00:50.500 --> 00:00:52.750
 Then copy the project and open it.
 
 13
-00:00:52.480 --> 00:00:55.270
+00:00:53.030 --> 00:00:56.390
 It already has the rules
 Claude reads, the permissions,
 
 14
-00:00:55.280 --> 00:00:57.990
+00:00:56.400 --> 00:00:59.230
 a script that protects
 production, and the checkers.
 
 15
-00:00:58.500 --> 00:01:00.300
+00:00:59.390 --> 00:01:01.470
 You don't have to build it from scratch.
 
 16
-00:01:06.500 --> 00:01:08.840
+00:01:06.500 --> 00:01:09.100
 In this file you write
 your two workspaces.
 
 17
-00:01:09.160 --> 00:01:12.430
+00:01:09.500 --> 00:01:12.560
 The ID is in the Fabric
 address, right after groups.
 
 18
-00:01:12.670 --> 00:01:15.130
+00:01:12.830 --> 00:01:15.300
 That's how the project knows
 which one is production.
 
 19
-00:01:21.000 --> 00:01:22.760
+00:01:21.000 --> 00:01:22.860
 Sign in and run the doctor.
 
 20
-00:01:23.110 --> 00:01:24.110
+00:01:23.100 --> 00:01:24.360
 It changes nothing.
 
 21
-00:01:24.420 --> 00:01:28.420
+00:01:24.370 --> 00:01:28.400
 It only tells you whether everything is
 in place and production is protected.
 
 22
-00:01:34.000 --> 00:01:35.500
+00:01:34.000 --> 00:01:36.120
 Now you ask in your own words.
 
 23
-00:01:35.560 --> 00:01:38.770
+00:01:36.280 --> 00:01:38.940
 Claude asks for what's
 missing, writes the notebook,
 
 24
-00:01:38.780 --> 00:01:41.570
+00:01:39.260 --> 00:01:42.480
 runs the checker on it and,
 before testing it in development,
 
 25
-00:01:41.580 --> 00:01:42.930
+00:01:42.620 --> 00:01:44.010
 asks for your permission.
 
 26
-00:01:51.500 --> 00:01:55.210
+00:01:51.500 --> 00:01:55.630
 Production sits behind three
 locks: the rules, the permissions,
 
 27
-00:01:55.400 --> 00:01:57.380
+00:01:55.640 --> 00:01:57.880
 and a script that stops the command.
 
 28
-00:01:57.670 --> 00:02:01.370
+00:01:58.310 --> 00:02:01.680
 And the one that really counts: having
 read-only access in production.
 
 29
-00:02:06.500 --> 00:02:08.440
+00:02:06.500 --> 00:02:08.790
 You should be able to run a load twice.
 
 30
-00:02:08.620 --> 00:02:10.370
+00:02:09.090 --> 00:02:10.930
 The first run gives four loans.
 
 31
-00:02:10.440 --> 00:02:11.870
+00:02:11.120 --> 00:02:12.660
 The second one, still four.
 
 32
-00:02:12.220 --> 00:02:13.940
+00:02:12.880 --> 00:02:15.250
 If you got eight, you'd have duplicates.
 
 33
-00:02:14.020 --> 00:02:15.800
+00:02:15.580 --> 00:02:17.840
 It's the first thing I ask Claude for.
 
 34
-00:02:22.700 --> 00:02:23.910
+00:02:22.700 --> 00:02:23.940
 Same with measures.
 
 35
-00:02:24.240 --> 00:02:26.700
+00:02:24.150 --> 00:02:26.980
 The model says zero point five, so half.
 
 36
-00:02:27.020 --> 00:02:30.200
+00:02:27.060 --> 00:02:30.430
 I count by hand: two
 late loans out of four.
 
 37
-00:02:30.620 --> 00:02:32.340
+00:02:30.650 --> 00:02:32.400
 It matches, and then I trust it.
 
 38
-00:02:36.700 --> 00:02:40.670
+00:02:36.700 --> 00:02:41.430
 For every day there are five commands:
 new notebook, new measure, check,
 
 39
-00:02:40.740 --> 00:02:41.780
+00:02:41.560 --> 00:02:42.730
 ship and clean up.
 
 40
-00:02:47.700 --> 00:02:49.450
+00:02:47.700 --> 00:02:49.990
 And this is why I built all this.
 
 41
-00:02:50.260 --> 00:02:54.700
+00:02:50.000 --> 00:02:54.800
 One blank line is missing, Fabric
 accepts the notebook without a warning,
 
 42
-00:02:55.050 --> 00:02:56.530
+00:02:54.830 --> 00:02:56.630
 and the function turns into text.
 
 43
-00:02:56.840 --> 00:02:57.690
+00:02:57.050 --> 00:02:58.100
 Nobody tells you.
 
 44
-00:03:04.200 --> 00:03:06.560
+00:03:04.200 --> 00:03:06.660
 The checker catches it
 before you upload it.
 
 45
-00:03:06.640 --> 00:03:08.490
+00:03:06.770 --> 00:03:08.570
 It tells you the line and the reason.
 
 46
-00:03:08.650 --> 00:03:11.450
+00:03:08.770 --> 00:03:11.910
 And there are seven more mistakes
 that Fabric also accepts.
 
 47
-00:03:17.200 --> 00:03:19.130
+00:03:17.200 --> 00:03:19.500
 The guide is free, in English and Spanish.
 
 48
-00:03:19.140 --> 00:03:20.320
+00:03:19.630 --> 00:03:20.820
 Start with step one.
