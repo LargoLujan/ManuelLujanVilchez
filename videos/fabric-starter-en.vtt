@@ -1,0 +1,176 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.070
+New to Microsoft Fabric?
+
+2
+00:00:02.330 --> 00:00:05.210
+Let me show you how to build your
+first project, step by step.
+
+3
+00:00:09.000 --> 00:00:12.790
+Claude asks you a few questions and
+shows you a plan with every name.
+
+4
+00:00:13.200 --> 00:00:15.670
+Then it builds each
+piece in your workspace.
+
+5
+00:00:15.870 --> 00:00:18.870
+You say yes to each step,
+and you check its numbers.
+
+6
+00:00:25.000 --> 00:00:28.360
+You need a Fabric workspace,
+and the free trial works.
+
+7
+00:00:28.540 --> 00:00:29.930
+A paid Claude plan.
+
+8
+00:00:30.080 --> 00:00:33.480
+And permission from your company,
+if the data is from work.
+
+9
+00:00:38.000 --> 00:00:39.070
+First, the tools.
+
+10
+00:00:39.470 --> 00:00:43.490
+Copy these commands into PowerShell
+to install Python and Claude Code.
+
+11
+00:00:43.780 --> 00:00:48.140
+Then open a new terminal, install the
+Fabric command line, and sign in.
+
+12
+00:00:54.000 --> 00:00:59.170
+Now open Claude Code in any folder, and
+add the guide with these two commands.
+
+13
+00:00:59.360 --> 00:01:01.160
+Then start it with the third one.
+
+14
+00:01:07.000 --> 00:01:09.280
+First it asks which language you want.
+
+15
+00:01:09.520 --> 00:01:13.690
+Then six questions, one at a time: where
+the data is, what you want to know,
+
+16
+00:01:13.700 --> 00:01:16.040
+where to build it, and
+where the result goes.
+
+17
+00:01:16.080 --> 00:01:16.790
+No data?
+
+18
+00:01:16.960 --> 00:01:19.410
+Choose the example: the
+sales of a small café.
+
+19
+00:01:27.000 --> 00:01:30.740
+Before anything exists, you
+see the plan, with every name.
+
+20
+00:01:30.890 --> 00:01:34.750
+You can change any of them, and
+nothing is created until you say yes.
+
+21
+00:01:42.000 --> 00:01:46.480
+Bronze brings the data as it came,
+and checks that no row is lost.
+
+22
+00:01:46.800 --> 00:01:51.120
+Silver cleans it: repeated rows, empty
+rows, and the type of each column.
+
+23
+00:01:51.440 --> 00:01:55.390
+Gold adds it up, and checks that
+the total is the same as in silver.
+
+24
+00:02:04.000 --> 00:02:08.100
+Then the semantic model, with the
+same total, the Power BI report,
+
+25
+00:02:08.110 --> 00:02:11.190
+and a pipeline that runs it
+all again with one button.
+
+26
+00:02:11.690 --> 00:02:14.310
+It has no schedule: it
+runs when you press it.
+
+27
+00:02:22.000 --> 00:02:24.550
+With your own data, you use a connection.
+
+28
+00:02:24.800 --> 00:02:28.120
+To practise, Claude creates
+one to a public source.
+
+29
+00:02:28.130 --> 00:02:31.460
+And it never asks for a password:
+if the source needs one,
+
+30
+00:02:31.730 --> 00:02:32.860
+you type it in Fabric.
+
+31
+00:02:41.000 --> 00:02:43.550
+When you are done, ask
+it to delete everything.
+
+32
+00:02:43.830 --> 00:02:47.560
+It shows you the list first, and
+it only deletes what it created.
+
+33
+00:02:53.000 --> 00:02:53.590
+And that's it.
+
+34
+00:02:53.960 --> 00:02:59.190
+This skill and its slash command are here to help
+you build your first Fabric projects with AI.
+
+35
+00:02:59.410 --> 00:03:01.930
+You call the shots, and Claude
+does the heavy lifting.
+
+36
+00:03:01.940 --> 00:03:05.210
+Play with it in a test workspace,
+and tell me how it goes.
+
+37
+00:03:05.450 --> 00:03:06.447
+I hope it helps!

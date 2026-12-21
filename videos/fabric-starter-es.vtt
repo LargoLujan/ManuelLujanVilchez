@@ -1,0 +1,178 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.110
+¿Empiezas con Microsoft Fabric?
+
+2
+00:00:02.380 --> 00:00:05.160
+Te enseño a montar tu primer
+proyecto, paso a paso.
+
+3
+00:00:09.000 --> 00:00:12.770
+Claude te hace unas preguntas y te
+enseña un plan con todos los nombres.
+
+4
+00:00:13.110 --> 00:00:15.420
+Después monta cada pieza
+en tu área de trabajo.
+
+5
+00:00:15.740 --> 00:00:18.430
+Tú das el sí a cada paso
+y compruebas sus números.
+
+6
+00:00:25.000 --> 00:00:28.640
+Necesitas un área de trabajo de
+Fabric, y vale la prueba gratuita.
+
+7
+00:00:28.970 --> 00:00:30.250
+Un plan de pago de Claude.
+
+8
+00:00:30.560 --> 00:00:33.260
+Y permiso de tu empresa, si
+los datos son del trabajo.
+
+9
+00:00:38.000 --> 00:00:39.610
+Primero, las herramientas.
+
+10
+00:00:39.760 --> 00:00:43.570
+Copia estas órdenes en PowerShell
+para instalar Python y Claude Code.
+
+11
+00:00:44.000 --> 00:00:48.440
+Después abre otro terminal, instala la
+herramienta de Fabric e inicia sesión.
+
+12
+00:00:54.000 --> 00:00:58.390
+Ahora abre Claude Code en cualquier carpeta
+y añade la guía con estas dos órdenes.
+
+13
+00:00:58.640 --> 00:01:00.340
+Después la arrancas con la tercera.
+
+14
+00:01:07.000 --> 00:01:08.400
+Primero te pregunta el idioma.
+
+15
+00:01:08.480 --> 00:01:12.510
+Después, seis preguntas, de una
+en una: dónde están los datos,
+
+16
+00:01:12.530 --> 00:01:16.200
+qué quieres saber, dónde lo montamos
+y dónde dejamos el resultado.
+
+17
+00:01:16.580 --> 00:01:17.300
+¿No tienes datos?
+
+18
+00:01:17.810 --> 00:01:20.620
+Elige el ejemplo: las ventas
+de una cafetería pequeña.
+
+19
+00:01:27.000 --> 00:01:30.480
+Antes de que exista nada, ves
+el plan con todos los nombres.
+
+20
+00:01:30.780 --> 00:01:34.260
+Puedes cambiar cualquiera, y no se
+crea nada hasta que dices que sí.
+
+21
+00:01:42.000 --> 00:01:44.000
+Bronze trae los datos tal como llegan,
+
+22
+00:01:44.240 --> 00:01:46.330
+y comprueba que no se pierde ninguna fila.
+
+23
+00:01:46.700 --> 00:01:51.470
+Silver los limpia: filas repetidas,
+filas vacías y el tipo de cada columna.
+
+24
+00:01:51.890 --> 00:01:55.530
+Gold los suma, y comprueba que el
+total es el mismo que en silver.
+
+25
+00:02:04.000 --> 00:02:06.970
+Después, el modelo semántico,
+con el mismo total,
+
+26
+00:02:07.220 --> 00:02:11.370
+el informe de Power BI y un pipeline
+que lo repite todo con un botón.
+
+27
+00:02:11.580 --> 00:02:14.280
+No tiene horario: corre
+cuando tú lo pulsas.
+
+28
+00:02:22.000 --> 00:02:24.290
+Con tus propios datos, usas una conexión.
+
+29
+00:02:24.640 --> 00:02:27.560
+Para practicar, Claude crea
+una a una fuente pública.
+
+30
+00:02:27.740 --> 00:02:30.960
+Y nunca te pide una contraseña:
+si la fuente la necesita,
+
+31
+00:02:31.040 --> 00:02:32.410
+la escribes tú en Fabric.
+
+32
+00:02:41.000 --> 00:02:42.900
+Cuando acabes, pídele que lo borre todo.
+
+33
+00:02:43.100 --> 00:02:45.700
+Primero te enseña la lista, y
+solo borra lo que ha creado.
+
+34
+00:02:53.000 --> 00:02:53.660
+Y ya está.
+
+35
+00:02:53.880 --> 00:02:59.400
+Esta skill y su comando están hechos para ayudarte a montar
+tus primeros proyectos en Fabric con inteligencia artificial.
+
+36
+00:02:59.860 --> 00:03:02.230
+Tú mandas, y Claude
+hace el trabajo pesado.
+
+37
+00:03:02.410 --> 00:03:05.550
+Trastea sin miedo en un área de
+pruebas, y cuéntame qué tal.
+
+38
+00:03:06.060 --> 00:03:07.120
+¡Espero que os ayude!
