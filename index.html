@@ -1,21 +1,28 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-idioma="es" data-raiz="" data-otra="en/">
 <head>
 <meta charset="utf-8">
 <!-- Seguridad: solo recursos propios. preparar_publicacion.py añade el Worker del chat a connect-src. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self' data:; img-src 'self'; connect-src 'self' https://manuellujanvilchez-chat.manuellujanvilchez.workers.dev; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manuel Luján Vílchez · Senior Data Engineer (Microsoft Fabric &amp; Azure)</title>
-<meta name="description" content="Manuel Luján Vílchez (Manuel Lujan Vilchez), Senior Data Engineer en Microsoft Fabric y Azure: lakehouse, pipelines ETL/ELT, CI/CD, calidad del dato e IA para ingeniería de datos. Proyectos open source, experiencia y contacto.">
+<!-- La cabecera es la de la página en castellano; herramientas/seo.py hace la inglesa (/en/) cambiando estas líneas. -->
+<title>Manuel Luján Vílchez · Senior Data Engineer, Fabric y Azure</title>
+<meta name="description" content="Senior Data Engineer en Microsoft Fabric y Azure: lakehouse, pipelines, CI/CD y calidad del dato. Proyectos abiertos, guías y aportaciones a la comunidad.">
 <meta name="author" content="Manuel Luján Vílchez">
 <meta name="msvalidate.01" content="7F3AAB61EAA817DDC4ECD19D896C4036">
 <meta property="og:type" content="profile">
+<meta property="og:site_name" content="Manuel Luján Vílchez">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
 <meta property="og:title" content="Manuel Luján Vílchez · Senior Data Engineer">
 <meta property="og:description" content="Microsoft Fabric · Azure · PySpark · SQL · Power BI · CI/CD · AI agents & MCP">
 <meta property="og:url" content="https://manuellujanvilchez.onrender.com/">
 <meta property="og:image" content="https://manuellujanvilchez.onrender.com/assets/retrato/og-portfolio.png">
 <link rel="canonical" href="https://manuellujanvilchez.onrender.com/">
+<link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/">
+<link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b1020">
 <link rel="icon" type="image/png" href="assets/retrato/favicon.png">
@@ -24,22 +31,46 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Manuel Luján Vílchez",
-  "alternateName": ["Manuel Lujan Vilchez", "Manuel Luján"],
-  "url": "https://manuellujanvilchez.onrender.com/",
-  "image": [
-    "https://manuellujanvilchez.onrender.com/assets/foto/manuel-lujan-vilchez.jpg",
-    "https://manuellujanvilchez.onrender.com/assets/retrato/retrato.png"
-  ],
-  "jobTitle": "Senior Data Engineer",
-  "address": {"@type": "PostalAddress", "addressLocality": "Zaragoza", "addressCountry": "ES"},
-  "knowsAbout": ["Microsoft Fabric", "Azure", "PySpark", "SQL", "Power BI", "Data engineering", "CI/CD", "MCP"],
-  "sameAs": [
-    "https://www.linkedin.com/in/manuel-lujan-vilchez",
-    "https://github.com/LargoLujan",
-    "https://community.fabric.microsoft.com/users/largolujan/1518066",
-    "https://www.kaggle.com/manuellujanvilchez"
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://manuellujanvilchez.onrender.com/#person",
+      "name": "Manuel Luján Vílchez",
+      "alternateName": ["Manuel Lujan Vilchez", "Manuel Luján"],
+      "url": "https://manuellujanvilchez.onrender.com/",
+      "image": [
+        "https://manuellujanvilchez.onrender.com/assets/foto/manuel-lujan-vilchez.jpg",
+        "https://manuellujanvilchez.onrender.com/assets/retrato/retrato.png"
+      ],
+      "jobTitle": "Senior Data Engineer",
+      "address": {"@type": "PostalAddress", "addressLocality": "Zaragoza", "addressCountry": "ES"},
+      "knowsAbout": ["Microsoft Fabric", "Azure", "PySpark", "SQL", "Power BI", "Data engineering", "CI/CD", "MCP"],
+      "knowsLanguage": ["es", "en"],
+      "sameAs": [
+        "https://www.linkedin.com/in/manuel-lujan-vilchez",
+        "https://github.com/LargoLujan",
+        "https://community.fabric.microsoft.com/users/largolujan/1518066",
+        "https://www.youtube.com/@ManuelLujanVilchez",
+        "https://www.kaggle.com/manuellujanvilchez"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://manuellujanvilchez.onrender.com/#website",
+      "url": "https://manuellujanvilchez.onrender.com/",
+      "name": "Manuel Luján Vílchez",
+      "inLanguage": ["es", "en"],
+      "publisher": {"@id": "https://manuellujanvilchez.onrender.com/#person"}
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://manuellujanvilchez.onrender.com/#profilepage",
+      "url": "https://manuellujanvilchez.onrender.com/",
+      "name": "Manuel Luján Vílchez · Senior Data Engineer, Fabric y Azure",
+      "inLanguage": "es",
+      "isPartOf": {"@id": "https://manuellujanvilchez.onrender.com/#website"},
+      "mainEntity": {"@id": "https://manuellujanvilchez.onrender.com/#person"}
+    }
   ]
 }
 </script>
@@ -48,6 +79,10 @@
 <a class="saltar" href="#contenido" data-t="saltar">Saltar al contenido</a>
 <div class="progreso" aria-hidden="true"><span></span></div>
 <div id="aviso-borrador" class="aviso-borrador" hidden></div>
+<div id="aviso-idioma" class="aviso-idioma" lang="en" hidden>
+  <a href="en/">This page is also available in English →</a>
+  <button type="button" id="aviso-idioma-cerrar" aria-label="Stay in Spanish">×</button>
+</div>
 
 <header class="barra">
   <a class="marca" href="#inicio" aria-label="Inicio">
@@ -55,7 +90,7 @@
     <span>MLV</span>
   </a>
   <nav class="menu" aria-label="Secciones">
-    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-lista" data-t-aria="menu">
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-lista" data-t-aria="menu" aria-label="Abrir el menú">
       <span></span><span></span><span></span>
     </button>
     <ul id="menu-lista">
@@ -65,6 +100,7 @@
       <li><a href="#proyectos" data-t="navProyectos">Proyectos</a></li>
       <li><a href="#habilidades" data-t="navHabilidades">Habilidades</a></li>
       <li><a href="#comunidad" data-t="navComunidad">Comunidad</a></li>
+      <li><a href="#aportaciones" data-t="navAportaciones">Aportaciones</a></li>
       <li><a href="#contacto" data-t="navContacto">Contacto</a></li>
     </ul>
   </nav>
@@ -80,20 +116,20 @@
     <div class="hero-velo" aria-hidden="true"></div>
     <div class="hero-contenido">
       <div class="retrato-zona">
-        <button type="button" class="retrato-marco" id="retrato-boton" data-t-aria="saludar">
+        <button type="button" class="retrato-marco" id="retrato-boton" data-t-aria="saludar" aria-label="Saludar (retrato en pixel art de Manuel)">
           <canvas id="retrato" width="192" height="192"></canvas>
           <img class="retrato-estatico" src="assets/retrato/retrato.png" alt="Manuel Luján Vílchez en pixel art" width="192" height="192">
         </button>
         <div class="bocadillo" id="bocadillo" aria-hidden="true"></div>
-        <p class="retrato-pie" data-t="retratoPie">Pixel art a partir de mi foto</p>
+        <p class="retrato-pie" data-t="retratoPie">Pixel art a partir de mi foto · púlsame</p>
       </div>
       <div class="hero-texto">
         <p class="hero-hola" data-t="heroHola">Hola, soy</p>
         <h1 id="nombre">Manuel Luján Vílchez</h1>
         <p class="titular" id="titular">Senior Data Engineer · Microsoft Fabric y Azure</p>
         <p class="maquina" aria-hidden="true"><span class="prompt">&gt;</span> <span id="maquina"></span><span class="cursor">_</span></p>
-        <p class="frase" id="frase"></p>
-        <p class="ubicacion"><span class="pin" aria-hidden="true"></span><span id="ubicacion"></span></p>
+        <p class="frase" id="frase">Construyo plataformas de datos en las que los equipos pueden confiar: pipelines fiables, modelos limpios y estándares claros.</p>
+        <p class="ubicacion"><span class="pin" aria-hidden="true"></span><span id="ubicacion">Zaragoza, España · En remoto</span></p>
         <div class="acciones" id="acciones-principales"></div>
         <div class="acciones secundarias">
           <a class="boton boton-fantasma" href="#proyectos" data-t="verProyectos">Ver proyectos</a>
@@ -101,14 +137,14 @@
         </div>
       </div>
     </div>
-    <a class="bajar" href="#impacto" data-t-aria="bajar"><span aria-hidden="true"></span></a>
+    <a class="bajar" href="#impacto" data-t-aria="bajar" aria-label="Bajar a las cifras"><span aria-hidden="true"></span></a>
   </section>
 
   <section id="impacto" class="seccion">
     <div class="envoltura">
       <h2 class="titulo"><span class="titulo-num">01</span> <span data-t="tImpacto">En cifras</span></h2>
-      <p class="intro" data-t="iImpacto"></p>
-      <div class="cifras" id="cifras"></div>
+      <p class="intro" data-t="iImpacto">Resultados medidos en proyectos reales: los de clientes, sin nombres ni tamaños, y los de mis proyectos abiertos.</p>
+      <div class="cifras" id="cifras"><div class="cifra marco"><p class="cifra-num"><span class="cifra-valor">−98%</span></p><p class="cifra-texto">de tiempo de ejecución de un proceso de descubrimiento de linaje al cambiar las inserciones fila a fila por lotes (de 98 min a menos de 1,5 min)</p></div><div class="cifra marco"><p class="cifra-num"><span class="cifra-valor">−86%</span></p><p class="cifra-texto">en la ejecución completa de la capa silver de un producto de datos al paralelizarla por dependencias (de 5,4 h a 44 min, en el entorno de pruebas)</p></div><div class="cifra marco"><p class="cifra-num"><span class="cifra-valor">−38%</span></p><p class="cifra-texto">en la carga silver nocturna de otro producto de datos, ya en producción (mediana de 25 a 16 min)</p></div><div class="cifra marco"><p class="cifra-num"><span class="cifra-valor">100%</span></p><p class="cifra-texto">de las tablas de un producto de datos migrado a la nueva arquitectura con el esquema idéntico al de producción</p></div><div class="cifra marco"><p class="cifra-num"><span class="cifra-valor">8</span></p><p class="cifra-texto">años en operaciones, de agente a Operations Manager, antes de pasar a datos</p></div><div class="cifra marco"><p class="cifra-num"><span class="cifra-valor">300+</span></p><p class="cifra-texto">tests automatizados en mi generador de proyectos SQL Server → Fabric</p></div></div>
     </div>
   </section>
 
@@ -117,9 +153,9 @@
       <h2 class="titulo"><span class="titulo-num">02</span> <span data-t="tSobreMi">Sobre mí</span></h2>
       <div class="sobre">
         <div class="sobre-texto">
-          <p id="resumen"></p>
-          <p id="recorrido"></p>
-          <p id="diferencial" class="destacado-texto"></p>
+          <p id="resumen">Soy Senior Data Engineer en Microsoft Fabric para IE University, a través de Right Decisions. Diseño, construyo y opero soluciones lakehouse y warehouse de principio a fin: ingesta desde bases de datos, APIs REST, ficheros y AWS; transformaciones en PySpark y SQL con arquitectura medallion sobre Delta Lake; y modelos dimensionales para Power BI.</p>
+          <p id="recorrido">Mi camino no es el habitual. Pasé ocho años en operaciones, de agente de atención al cliente a Operations Manager, dirigiendo a los responsables de equipo de una gran cuenta de telecomunicaciones. Allí empecé a usar los datos para arreglar procesos, aprendí Python y SQL trabajando a jornada completa y di el salto a la ingeniería de datos paso a paso.</p>
+          <p id="diferencial" class="destacado-texto">Esa etapa sigue marcando cómo trabajo: hablo con negocio, me importan los resultados y sé dirigir personas.</p>
         </div>
         <aside class="ficha" aria-labelledby="ficha-titulo">
           <figure class="foto-real">
@@ -131,16 +167,16 @@
         </aside>
       </div>
       <h3 class="subtitulo" id="aporto-titulo" data-t="tAporto">Qué aporto</h3>
-      <div class="aporto" id="aporto"></div>
+      <div class="aporto" id="aporto"><article class="aporte marco"><h4>Rendimiento</h4><p>Rediseño cargas lentas con procesamiento de tablas en paralelo, sesiones de Spark compartidas y caché, sin cambiar el resultado.</p></article><article class="aporte marco"><h4>Estándares</h4><p>Patrones reutilizables que sigue todo el equipo en cada producto de datos: entornos, configuración, seguimiento de ejecuciones y despliegue.</p></article><article class="aporte marco"><h4>CI/CD</h4><p>Azure DevOps y Git entre Dev y Prod, con la API REST y la CLI de Fabric.</p></article><article class="aporte marco"><h4>Calidad y gobierno</h4><p>Contratos de esquema con alertas automáticas, conciliación de origen a lakehouse y linaje a nivel de objeto.</p></article><article class="aporte marco"><h4>IA para ingeniería de datos</h4><p>Agentes, skills y servidores MCP que documentan, revisan y generan notebooks y pipelines.</p></article><article class="aporte marco"><h4>Negocio y personas</h4><p>Ocho años dirigiendo operaciones: hablo con negocio, me importan los resultados y sé liderar equipos.</p></article></div>
     </div>
   </section>
 
   <section id="experiencia" class="seccion">
     <div class="envoltura">
       <h2 class="titulo"><span class="titulo-num">03</span> <span data-t="tExperiencia">Mi recorrido</span></h2>
-      <p class="intro" data-t="iExperiencia"></p>
-      <div class="mapa-scroll"><div class="mapa" id="mapa" role="tablist" data-t-aria="mapaEtapas"></div></div>
-      <div class="etapa" id="etapa" role="tabpanel" tabindex="0"></div>
+      <p class="intro" data-t="iExperiencia">De las operaciones a la ingeniería de datos. Pulsa cada etapa (o usa las flechas) para ver qué hice.</p>
+      <div class="mapa-scroll"><div class="mapa" id="mapa" role="tablist" data-t-aria="mapaEtapas" aria-label="Etapas del recorrido"></div></div>
+      <div class="etapa" id="etapa" role="tabpanel" tabindex="0"><h3>Senior Data Engineer · Right Decisions · IE University</h3><p>2026-03 – actualidad · Zaragoza · En remoto</p><p>Senior Data Engineer para IE University, a través de Right Decisions. Construyo y opero la plataforma de datos de la universidad en Microsoft Fabric, de principio a fin.</p><ul><li>Pipelines ELT sobre un lakehouse medallion (bronze, silver, gold): cargas incrementales con marcas de agua y MERGE con pipelines de Fabric Data Factory y notebooks PySpark, y modelos gold dimensionales (hechos, dimensiones y puentes).</li><li>Optimización de las cargas nocturnas con procesamiento de tablas en paralelo, sesiones de Spark compartidas y caché, comprobando tabla a tabla que el resultado es idéntico.</li><li>Definición del patrón estándar del equipo para los productos de datos (entornos, Variable Library, identidad de workspace, seguimiento de ejecuciones y despliegue) y su despliegue en toda la plataforma.</li><li>Controles de calidad del dato: contratos de esquema en los ficheros de origen, con alertas que paran la carga si un origen cambia su estructura.</li><li>Herramienta de validación de origen a lakehouse (Python, Streamlit): esquema, hashes de filas, claves de negocio y perfiles de columnas.</li><li>Mapeador de linaje y gobierno de solo lectura: linaje a nivel de objeto desde notebooks, pipelines y modelos semánticos, con interfaz de grafo, API REST, servidores MCP y marcas RGPD para datos personales.</li><li>Contribución al marco de CI/CD del equipo en Azure DevOps y Git (workspaces de feature, sincronización con Dev y paso a Prod) con la API REST y la CLI de Fabric.</li><li>Generador que lee un origen SQL Server y crea el proyecto de Fabric (notebooks, repositorio y pipeline de despliegue), con modo de prueba y más de 300 tests automatizados.</li><li>Integración de datos desde SQL Server, ERP, APIs REST, ficheros en S3 y procesos ETL de AWS; publicación de datos curados mediante una API GraphQL; modelos semánticos e informes de Power BI.</li><li>Herramientas de IA para el equipo (skills, agentes especializados y servidores MCP) que documentan, revisan código y generan notebooks.</li></ul><h3>Data Engineer &amp; Analytics Architect · LANIT Consulting</h3><p>2025-02 – 2026-03 · Zaragoza · En remoto</p><p>Ingeniería de datos y arquitectura analítica en Azure para clientes de consultoría.</p><ul><li>Diseño de arquitecturas de datos en Azure (lakehouse medallion y modelos Kimball) para proyectos de clientes.</li><li>Pipelines ETL/ELT parametrizados e incrementales con Azure Data Factory y notebooks de Databricks, cargando datos de ERP/CRM, bases de datos operacionales, APIs y ficheros.</li><li>Control operativo en cada pipeline: alertas, reintentos, relanzamientos y trazabilidad de cargas con Azure Monitor y Log Analytics.</li><li>Ajuste del data warehouse (particionado, índices y optimización de consultas) para reducir tiempos de consulta y costes de Azure.</li><li>Comparativas de rendimiento y coste entre on-premises y Azure para dimensionar recursos y proponer ahorros.</li><li>Gobierno del dato con Microsoft Purview: catálogo, linaje y clasificación.</li><li>Modelos y cuadros de mando ejecutivos en Power BI con DAX avanzado.</li><li>Toma de requisitos con clientes y redacción de arquitecturas de referencia y hojas de ruta.</li></ul><h3>Formador de Power BI y gobierno del dato · LANIT Consulting</h3><p>2025-06 – 2025-09 · Madrid · Presencial</p><p>Seminarios presenciales en Madrid sobre Power BI, data warehousing y gobierno del dato para clientes estratégicos de la consultora (junio y septiembre de 2025).</p><h3>Desarrollador de datos y backend (freelance) · Invoke App Consulting &amp; IT Services</h3><p>2023-06 – 2024-10 · En remoto</p><p>Proyectos de datos y backend para empresas de comercio electrónico y producto digital, mientras seguía a jornada completa en operaciones.</p><ul><li>Backends en Django con autenticación segura, notificaciones e integraciones con OpenAI, Google Analytics y AWS S3.</li><li>Cuadros de mando en Power BI y Tableau sobre datos de BigQuery para seguir ventas y marketing.</li><li>Un modelo de predicción de costes, un buscador de moda por imagen y un clasificador de reseñas con Python, scikit-learn y TensorFlow.</li></ul><h3>Operations Manager · Majorel</h3><p>2020-10 – 2024-05 · Zaragoza · Presencial</p><p>Dirigí las operaciones de una gran cuenta de atención al cliente de telecomunicaciones, liderando a los responsables de equipo y a sus equipos.</p><ul><li>Responsable de los KPI del servicio (calidad y productividad) y del reporte de resultados al cliente.</li><li>Informes de Power BI para analizar procesos y KPI e identificar grupos; los procedimientos cambiaron a partir de esos datos.</li><li>Gestión directa con el cliente de escalados y cambios operativos.</li></ul><h3>Data Analyst – Reporting · Majorel</h3><p>2023-11 – 2023-11 · Zaragoza · Presencial</p><p>Proyecto interno: análisis de procesos ETL y paquetes SSIS, modelado de los datos en SQL y documentación de datos.</p><h3>Team Manager · Majorel</h3><p>2019-05 – 2020-10 · Zaragoza</p><p>Dirigí un equipo de atención al cliente en una cuenta de telecomunicaciones y cumplí los objetivos de calidad y KPI.</p><h3>Backup Team Manager · Majorel</h3><p>2018-09 – 2019-05 · Zaragoza</p><p>Llevaba el equipo en ausencia del Team Manager y apoyaba el seguimiento de calidad y KPI.</p><h3>Especialista de atención al cliente · Majorel</h3><p>2016-05 – 2018-09 · Zaragoza</p><p>Atención al cliente y back office en una cuenta de telecomunicaciones.</p><h3>Agente de ventas (productos de crédito) · GSS (Global Sales Solutions)</h3><p>2015-11 – 2016-04 · Zaragoza</p><p>Venta telefónica de productos de crédito para un banco.</p></div>
       <button type="button" class="boton boton-fantasma ver-todo" id="ver-todo" aria-expanded="false" data-t="verTodo">Ver todas las etapas</button>
       <div class="todas" id="todas" hidden></div>
     </div>
@@ -149,28 +185,28 @@
   <section id="proyectos" class="seccion">
     <div class="envoltura">
       <h2 class="titulo"><span class="titulo-num">04</span> <span data-t="tProyectos">Proyectos</span></h2>
-      <p class="intro" data-t="iProyectos"></p>
-      <div class="filtros" id="filtros-proyectos" role="group" data-t-aria="filtrarProyectos"></div>
-      <div class="proyectos" id="lista-proyectos" aria-live="polite"></div>
+      <p class="intro" data-t="iProyectos">Código abierto en GitHub: se puede leer, probar y ejecutar. Los cuadernos se abren ya renderizados, sin instalar nada.</p>
+      <div class="filtros" id="filtros-proyectos" role="group" data-t-aria="filtrarProyectos" aria-label="Filtrar proyectos"></div>
+      <div class="proyectos" id="lista-proyectos" aria-live="polite"><article class="proyecto marco" id="p-claude-code-fabric"><div class="proyecto-cuerpo"><h3>Claude Code for Microsoft Fabric</h3><p class="proyecto-sub">Guía paso a paso y proyecto listo para copiar</p><p class="proyecto-desc">Cómo trabajar en Fabric con Claude Code desde VS Code: qué instalar, cómo proteger producción y cómo probar cada notebook y cada medida. Incluye un comprobador de ocho fallos que Fabric acepta sin avisar y un ejemplo con datos inventados. Para ingenieros y analistas de datos.</p><ul class="chips chips-mini"><li>Claude Code</li><li>VS Code</li><li>Fabric CLI</li><li>fabric-cicd</li><li>Python</li><li>PySpark</li><li>DAX</li><li>GitHub Actions</li></ul><div class="proyecto-acciones"><a class="mini-boton" href="claude-code-fabric/es/index.html"><span>Guía</span></a><a class="mini-boton" href="https://github.com/LargoLujan/claude-code-for-fabric" target="_blank" rel="noopener"><span>GitHub</span></a></div></div></article><article class="proyecto marco" id="p-fabric-starter"><div class="proyecto-cuerpo"><h3>Fabric Starter</h3><p class="proyecto-sub">Tu primer proyecto en Fabric, guiado paso a paso</p><p class="proyecto-desc">Plugin de Claude Code que monta contigo un proyecto pequeño en Microsoft Fabric: unas preguntas, un plan con todos los nombres y después bronze, silver, gold, modelo, informe y pipeline, cada paso con su comprobación y tu sí. Lee ficheros, webs, tablas de Fabric y conexiones, y nunca pide contraseñas. Para quien empieza con Fabric.</p><ul class="chips chips-mini"><li>Claude Code</li><li>Fabric CLI</li><li>Python</li><li>PySpark</li><li>Power Query</li><li>Power BI</li><li>GitHub Actions</li></ul><div class="proyecto-acciones"><a class="mini-boton" href="fabric-starter/es/index.html"><span>Guía</span></a><a class="mini-boton" href="https://github.com/LargoLujan/fabric-starter" target="_blank" rel="noopener"><span>GitHub</span></a></div></div></article><article class="proyecto marco" id="p-lineageiq"><div class="proyecto-cuerpo"><h3>LineageIQ</h3><p class="proyecto-sub">Linaje y gobierno para Microsoft Fabric</p><p class="proyecto-desc">Linaje a nivel de objeto (tablas, vistas, procedimientos) extraído de notebooks, pipelines y modelos semánticos de Fabric, con grafo interactivo 2D/3D, panel de gobierno, API REST y servidores MCP para asistentes de IA. Solo lectura. Trae un tenant de demostración sintético para probarlo sin acceso a Fabric.</p><ul class="chips chips-mini"><li>Python</li><li>PowerShell</li><li>JavaScript</li><li>Fabric REST API</li><li>MCP</li><li>Docker</li><li>pytest</li><li>Playwright</li></ul><div class="proyecto-acciones"><a class="mini-boton" href="https://github.com/LargoLujan/lineageiq" target="_blank" rel="noopener"><span>GitHub</span></a><a class="mini-boton" href="https://github.com/LargoLujan/lineageiq/wiki" target="_blank" rel="noopener"><span>Documentación</span></a></div></div></article><article class="proyecto marco" id="p-agent-studio"><div class="proyecto-cuerpo"><h3>Agent Studio</h3><p class="proyecto-sub">IDE de escritorio que orquesta agentes de IA</p><p class="proyecto-desc">Planifica el trabajo como un grafo de tareas, hace que Claude Code y Codex colaboren o debatan, y solo acepta el resultado cuando un juez independiente lo confirma con evidencias capturadas por el propio sistema. En construcción.</p><ul class="chips chips-mini"><li>C#</li><li>.NET 10</li><li>WPF</li><li>SQLite</li><li>MCP</li><li>xUnit</li></ul><div class="proyecto-acciones"><a class="mini-boton" href="https://github.com/LargoLujan/agent-studio" target="_blank" rel="noopener"><span>GitHub</span></a><a class="mini-boton" href="https://github.com/LargoLujan/agent-studio/wiki" target="_blank" rel="noopener"><span>Documentación</span></a></div></div></article><article class="proyecto marco" id="p-frida-ai"><div class="proyecto-cuerpo"><h3>Frida.ai</h3><p class="proyecto-sub">Asistente de respuestas con IA para Microsoft Teams</p><p class="proyecto-desc">Lee el chat y su contexto y propone respuestas fundamentadas, con fuentes y control de costes de la API. Aplicación de escritorio para Windows.</p><ul class="chips chips-mini"><li>C#</li><li>.NET 10</li><li>WPF</li><li>WebView2</li><li>RAG</li><li>xUnit</li></ul><div class="proyecto-acciones"><a class="mini-boton" href="https://github.com/LargoLujan/frida-ai" target="_blank" rel="noopener"><span>GitHub</span></a><a class="mini-boton" href="https://github.com/LargoLujan/frida-ai/wiki" target="_blank" rel="noopener"><span>Documentación</span></a></div></div></article><article class="proyecto marco" id="p-real-estate"><div class="proyecto-cuerpo"><h3>Precio de la vivienda en Madrid</h3><p class="proyecto-sub">Modelo de previsión de precios</p><p class="proyecto-desc">Modelo de machine learning que estima el precio de la vivienda en Madrid. Publicado también como modelo en Kaggle.</p><ul class="chips chips-mini"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>Jupyter</li></ul><div class="proyecto-acciones"><a class="mini-boton" href="https://github.com/LargoLujan/real-estate-price-forecast-madrid" target="_blank" rel="noopener"><span>GitHub</span></a></div></div></article><article class="proyecto marco" id="p-credit-risk"><div class="proyecto-cuerpo"><h3>Riesgo de crédito</h3><p class="proyecto-sub">Clasificación de solicitantes</p><p class="proyecto-desc">Clasifica a los solicitantes de crédito como buen o mal riesgo con un conjunto de datos de UCI. El conjunto de datos está publicado en Kaggle.</p><ul class="chips chips-mini"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>Jupyter</li></ul><div class="proyecto-acciones"><a class="mini-boton" href="https://github.com/LargoLujan/credit-risk-ml-model" target="_blank" rel="noopener"><span>GitHub</span></a></div></div></article><article class="proyecto marco" id="p-fashion-search"><div class="proyecto-cuerpo"><h3>Buscador de moda por imagen</h3><p class="proyecto-sub">Búsqueda por similitud con deep learning</p><p class="proyecto-desc">Busca prendas parecidas a partir de una foto con características de VGG16 y similitud del coseno.</p><ul class="chips chips-mini"><li>Python</li><li>TensorFlow</li><li>Keras</li><li>VGG16</li><li>Jupyter</li></ul><div class="proyecto-acciones"><a class="mini-boton" href="https://github.com/LargoLujan/fashion_image_search_engine" target="_blank" rel="noopener"><span>GitHub</span></a></div></div></article><article class="proyecto marco" id="p-book-recommender"><div class="proyecto-cuerpo"><h3>Recomendador de libros</h3><p class="proyecto-sub">Sistema de recomendación</p><p class="proyecto-desc">Recomendaciones personalizadas con scikit-surprise y una red neuronal en Keras, con limpieza de datos (ISBN no válidos y anomalías) y análisis exploratorio.</p><ul class="chips chips-mini"><li>Python</li><li>scikit-surprise</li><li>Keras</li><li>pandas</li><li>Jupyter</li></ul><div class="proyecto-acciones"><a class="mini-boton" href="https://github.com/LargoLujan/book-recommender-ml-model" target="_blank" rel="noopener"><span>GitHub</span></a></div></div></article><article class="proyecto marco" id="p-amazon-reviews"><div class="proyecto-cuerpo"><h3>Polaridad de reseñas de Amazon</h3><p class="proyecto-sub">Clasificación de sentimiento con NLP</p><p class="proyecto-desc">Clasifica reseñas de producto de Amazon como positivas o negativas con técnicas de NLP.</p><ul class="chips chips-mini"><li>Python</li><li>NLP</li><li>scikit-learn</li><li>Jupyter</li></ul><div class="proyecto-acciones"><a class="mini-boton" href="https://github.com/LargoLujan/Amazon_Review_Polarity_Classifier" target="_blank" rel="noopener"><span>GitHub</span></a></div></div></article><article class="proyecto marco" id="p-falcon9"><div class="proyecto-cuerpo"><h3>Aterrizaje del Falcon 9</h3><p class="proyecto-sub">Proyecto final del IBM Data Science</p><p class="proyecto-desc">Predice si la primera etapa del Falcon 9 aterrizará para estimar el coste de un lanzamiento: recogida de datos por API y scraping, análisis exploratorio, mapas y modelos de clasificación.</p><ul class="chips chips-mini"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>Folium</li><li>Plotly Dash</li><li>Jupyter</li></ul><div class="proyecto-acciones"><a class="mini-boton" href="https://github.com/LargoLujan/falcon9-landing-prediction-ibm-capstone" target="_blank" rel="noopener"><span>GitHub</span></a></div></div></article></div>
     </div>
   </section>
 
   <section id="habilidades" class="seccion">
     <div class="envoltura">
       <h2 class="titulo"><span class="titulo-num">05</span> <span data-t="tHabilidades">Habilidades</span></h2>
-      <p class="intro" data-t="iHabilidades"></p>
+      <p class="intro" data-t="iHabilidades">Separo lo que uso a diario de lo que ya he usado y de lo que estoy aprendiendo. Pulsa un área del gráfico o una habilidad para ver dónde la he aplicado.</p>
       <div class="radar-zona">
         <div class="radar" id="radar"></div>
         <div class="radar-info marco" id="radar-info" aria-live="polite"></div>
       </div>
       <div class="hab-controles">
-        <div class="filtros" id="filtros-areas" role="group" data-t-aria="filtrarAreas"></div>
+        <div class="filtros" id="filtros-areas" role="group" data-t-aria="filtrarAreas" aria-label="Filtrar por área"></div>
         <label class="buscador"><span class="sr" data-t="buscar">Buscar habilidad</span>
-          <input type="search" id="buscar-hab" autocomplete="off" data-t-placeholder="buscarPh">
+          <input type="search" id="buscar-hab" autocomplete="off" data-t-placeholder="buscarPh" placeholder="Buscar habilidad…">
         </label>
       </div>
-      <div class="niveles" id="niveles"></div>
-      <p class="sin-resultados" id="hab-vacio" hidden data-t="sinResultados"></p>
+      <div class="niveles" id="niveles"><ul class="chips"><li>Microsoft Fabric</li><li>Lakehouse / medallion</li><li>Fabric Data Factory (pipelines)</li><li>Fabric Warehouse</li><li>Delta Lake</li><li>PySpark</li><li>Spark SQL</li><li>Python</li><li>SQL / T-SQL</li><li>Modelado dimensional (Kimball)</li><li>Power BI</li><li>CI/CD con Azure DevOps y Git</li><li>Fabric REST API y CLI</li><li>Rendimiento de Spark (paralelismo, caché)</li><li>Contratos de esquema y alertas</li><li>Conciliación origen → lakehouse</li><li>Linaje a nivel de objeto</li><li>Servidores MCP</li><li>Agentes de IA (Claude Code, Codex)</li><li>Liderazgo de equipos</li><li>KPI y reporte a cliente</li></ul></div>
+      <p class="sin-resultados" id="hab-vacio" hidden data-t="sinResultados">Ninguna habilidad coincide con la búsqueda.</p>
       <div class="donde" id="donde" aria-live="polite" hidden></div>
     </div>
   </section>
@@ -178,33 +214,43 @@
   <section id="metodo" class="seccion">
     <div class="envoltura">
       <h2 class="titulo"><span class="titulo-num">06</span> <span data-t="tMetodo">Cómo trabajo</span></h2>
-      <ol class="tuberia" id="tuberia"></ol>
+      <ol class="tuberia" id="tuberia"><li class="paso marco"><span class="paso-num">1</span><h3>Entender</h3><p>El problema y su contexto de negocio; fuentes, dependencias y restricciones.</p></li><li class="paso marco"><span class="paso-num">2</span><h3>Analizar</h3><p>La arquitectura que ya existe, sus riesgos y sus ineficiencias.</p></li><li class="paso marco"><span class="paso-num">3</span><h3>Decidir</h3><p>Comparar alternativas y elegir una solución técnicamente viable, sin deuda innecesaria.</p></li><li class="paso marco"><span class="paso-num">4</span><h3>Construir</h3><p>Dividir en componentes, desarrollar y validar cada pieza.</p></li><li class="paso marco"><span class="paso-num">5</span><h3>Medir</h3><p>Medir el resultado y optimizar con datos, no con intuiciones.</p></li><li class="paso marco"><span class="paso-num">6</span><h3>Sostener</h3><p>Monitorización, documentación y un diseño que otros puedan mantener y hacer crecer.</p></li></ol>
     </div>
   </section>
 
   <section id="comunidad" class="seccion">
     <div class="envoltura">
       <h2 class="titulo"><span class="titulo-num">07</span> <span data-t="tComunidad">Comunidad</span></h2>
-      <p class="intro" data-t="iComunidad"></p>
-      <ol class="comunidad" id="lista-comunidad"></ol>
+      <p class="intro" data-t="iComunidad">Lo que comparto en LinkedIn y en comunidades técnicas. Cuando encuentro un fallo, lo reduzco a un caso mínimo que cualquiera pueda ejecutar y lo comparto.</p>
+      <ol class="comunidad" id="lista-comunidad"><li class="aporte-comunidad marco"><p class="comunidad-meta"><span class="tipo-c"><span>Hilo</span></span> <time datetime="2026-11-30">30 de noviembre de 2026</time></p><h3><a href="https://community.fabric.microsoft.com/discussions/ac_dataengineering/api-returns-succeeded-for-a-notebook-update-but-stores-different-code-notebook-c/5445531" target="_blank" rel="noopener">La API devuelve «Succeeded» al actualizar un notebook pero guarda otro código</a></h3><p>Caso reproducible con la API REST de Fabric y pruebas posteriores en formato ipynb.</p></li><li class="aporte-comunidad marco"><p class="comunidad-meta"><span class="tipo-c"><span>Idea</span></span> <time datetime="2026-11-30">30 de noviembre de 2026</time></p><h3><a href="https://community.fabric.microsoft.com/idea/fbc_ideas/notebook-py-definition-reject-malformed-files-instead-of-changing-them-and-docum/5445556" target="_blank" rel="noopener">Rechazar definiciones .py mal formadas en lugar de cambiarlas</a></h3><p>Propuesta para que el despliegue falle de forma visible en vez de guardar otro código.</p></li><li class="aporte-comunidad marco"><p class="comunidad-meta"><span class="tipo-c"><span>Idea</span></span> <time datetime="2026-11-17">17 de noviembre de 2026</time></p><h3><a href="https://community.fabric.microsoft.com/idea/fbc_ideas/validate-pipeline-definitions-on-create-item-and-update-item-definition/5424233" target="_blank" rel="noopener">Validar las definiciones de pipeline al crearlas o actualizarlas</a></h3><p>Propuesta a Microsoft para que la API rechace lo que el editor no permite.</p></li><li class="aporte-comunidad marco"><p class="comunidad-meta"><span class="tipo-c"><span>Hilo</span></span> <time datetime="2026-11-16">16 de noviembre de 2026</time></p><h3><a href="https://community.fabric.microsoft.com/discussions/df_pipelines/api-accepts-an-activity-name-the-editor-rejects-over-55-characters-the-run-fails/5421685" target="_blank" rel="noopener">La API acepta un nombre de actividad que el editor rechaza (más de 55 caracteres)</a></h3><p>Reproducción mínima, ticket de soporte y respuesta de Microsoft: un work item para añadir la validación a la API.</p></li><li class="aporte-comunidad marco"><p class="comunidad-meta"><span class="tipo-c"><span>LinkedIn</span></span> <time datetime="2026-11-16">16 de noviembre de 2026</time></p><h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528036065861898240/" target="_blank" rel="noopener">Cómo un nombre de actividad rompe un pipeline de Fabric</a></h3><p>El editor limita a 55 caracteres, la API no, y la ejecución falla con un BadRequest sin detalle.</p></li></ol>
       <button type="button" class="boton boton-fantasma ver-todo" id="ver-mas-comunidad" aria-controls="lista-comunidad" hidden></button>
+    </div>
+  </section>
+
+  <section id="aportaciones" class="seccion">
+    <div class="envoltura">
+      <h2 class="titulo"><span class="titulo-num">08</span> <span data-t="tAportaciones">Aportaciones</span></h2>
+      <p class="intro" data-t="iAportaciones">El registro público de lo que aporto a la comunidad de Microsoft Fabric: respuestas en hilos de otras personas, hilos propios con un caso que se puede ejecutar, ideas de producto, incidencias en GitHub y guías. Cada línea lleva su enlace para comprobarla.</p>
+      <ul class="aportes-cifras" id="aportes-cifras"><li class="marco"><strong>11</strong> <span>respuestas en hilos de otros</span></li><li class="marco"><strong>2</strong> <span>soluciones aceptadas</span></li><li class="marco"><strong>6</strong> <span>hilos propios</span></li><li class="marco"><strong>2</strong> <span>ideas de producto</span></li><li class="marco"><strong>2</strong> <span>aportaciones en GitHub</span></li><li class="marco"><strong>2</strong> <span>guías</span></li></ul>
+      <ol class="comunidad" id="lista-aportaciones"><li class="aporte-comunidad marco"><p class="comunidad-meta"><span class="tipo-c"><span>Respuesta</span></span> <time datetime="2026-12-22">22 de diciembre de 2026</time></p><h3><a href="https://community.fabric.microsoft.com/discussions/ac_generaldiscussion/re-direct-lake-relationship-filters-include-rows-deleted-by-warehouse-merge-dele/5469946/replies/5470069" target="_blank" rel="noopener">Direct Lake: los filtros de una relación incluyen filas borradas por un MERGE del Warehouse</a></h3><p>Foro de Fabric · General</p></li><li class="aporte-comunidad marco"><p class="comunidad-meta"><span class="tipo-c"><span>Hilo propio</span></span> <time datetime="2026-12-21">21 de diciembre de 2026</time></p><h3><a href="https://community.fabric.microsoft.com/discussions/ac_dataengineering/runtime-2-0-a-column-called-path-breaks-update-delete-and-merge-on-new-delta-tab/5469639" target="_blank" rel="noopener">Runtime 2.0: una columna llamada «path» rompe UPDATE, DELETE y MERGE en las tablas Delta nuevas</a></h3><p>Foro de Fabric · Data Engineering · <strong class=aporte-resultado>69 visitas (24-12-2026)</strong></p></li><li class="aporte-comunidad marco"><p class="comunidad-meta"><span class="tipo-c"><span>GitHub</span></span> <time datetime="2026-12-21">21 de diciembre de 2026</time></p><h3><a href="https://github.com/weaverstack/weaverstack/issues/342" target="_blank" rel="noopener">14 casos grabados de lo que Fabric guarda al leer de vuelta un notebook, como datos de prueba</a></h3><p>GitHub · weaverstack/weaverstack</p></li><li class="aporte-comunidad marco"><p class="comunidad-meta"><span class="tipo-c"><span>Respuesta</span></span> <time datetime="2026-12-20">20 de diciembre de 2026</time></p><h3><a href="https://community.fabric.microsoft.com/discussions/ac_dataengineering/re-one-pipeline-per-table-doesnt-scale-a-metadata-driven-ingestion-pattern-in-fa/5469087/replies/5469531" target="_blank" rel="noopener">Una tubería por tabla no escala: un patrón de ingesta guiado por metadatos en Fabric</a></h3><p>Foro de Fabric · Data Engineering</p></li><li class="aporte-comunidad marco"><p class="comunidad-meta"><span class="tipo-c"><span>Guía</span></span> <time datetime="2026-12-18">18 de diciembre de 2026</time></p><h3><a href="https://manuellujanvilchez.onrender.com/fabric-starter/es/" target="_blank" rel="noopener">Tu primer proyecto en Microsoft Fabric, paso a paso (fabric-starter)</a></h3><p>Esta web · <strong class=aporte-resultado>Guía en español e inglés, con vídeo y código abierto</strong></p></li><li class="aporte-comunidad marco"><p class="comunidad-meta"><span class="tipo-c"><span>Vídeo</span></span> <time datetime="2026-12-18">18 de diciembre de 2026</time></p><h3><a href="https://youtu.be/d8v23h_BSXk" target="_blank" rel="noopener">Vídeo: fabric-starter, qué es y cómo va un proyecto paso a paso</a></h3><p>YouTube</p></li></ol>
+      <p class="ver-aportaciones"><a class="boton boton-fantasma" id="ver-aportaciones" href="aportaciones/">Ver las 27 aportaciones</a></p>
     </div>
   </section>
 
   <section id="formacion" class="seccion">
     <div class="envoltura">
-      <h2 class="titulo"><span class="titulo-num">08</span> <span data-t="tFormacion">Formación y certificaciones</span></h2>
-      <div class="formacion" id="lista-formacion"></div>
+      <h2 class="titulo"><span class="titulo-num">09</span> <span data-t="tFormacion">Formación y certificaciones</span></h2>
+      <div class="formacion" id="lista-formacion"><article class="titulo-formacion marco"><div><p class="formacion-tipo">Certificación</p><h3>IBM Data Science Professional Certificate</h3><p class=formacion-emisor>IBM</p></div></article><article class="titulo-formacion marco"><div><p class="formacion-tipo">Certificación</p><h3>Google Data Analytics Professional Certificate</h3><p class=formacion-emisor>Google</p></div></article><article class="titulo-formacion marco"><div><p class="formacion-tipo">Certificación</p><h3>Google AI Essentials</h3><p class=formacion-emisor>Google</p></div></article><article class="titulo-formacion marco"><div><p class="formacion-tipo">Certificación</p><h3>Google IT Automation with Python</h3><p class=formacion-emisor>Google</p></div></article><article class="titulo-formacion marco"><div><p class="formacion-tipo">Certificación</p><h3>PM² Essentials</h3></div></article><article class="titulo-formacion marco"><div><p class="formacion-tipo">En preparación</p><h3>Microsoft Certified: Fabric Data Engineer Associate (DP-700)</h3><p class=formacion-emisor>Microsoft</p></div></article><article class="titulo-formacion marco"><div><p class="formacion-tipo">Estudios</p><h3>Python y Machine Learning (cursos profesionales)</h3><p class=formacion-emisor>Tokio School</p></div></article><article class="titulo-formacion marco"><div><p class="formacion-tipo">Estudios</p><h3>Ingeniería Informática (asignaturas cursadas, sin terminar)</h3><p class=formacion-emisor>UNED</p></div></article></div>
       <div class="roles" id="roles">
         <h3 class="subtitulo" data-t="tRoles">Puestos en los que encajo</h3>
-        <ul class="chips" id="lista-roles"></ul>
+        <ul class="chips" id="lista-roles"><li>Senior Data Engineer</li><li>Microsoft Fabric Data Engineer</li><li>Azure Data Engineer</li><li>Data Platform Engineer</li><li>Analytics Engineer</li><li>Data Engineer &amp; Analytics Architect</li></ul>
       </div>
     </div>
   </section>
 
   <section id="contacto" class="seccion contacto">
     <div class="envoltura">
-      <h2 class="titulo"><span class="titulo-num">09</span> <span data-t="tContacto">¿Hablamos?</span></h2>
+      <h2 class="titulo"><span class="titulo-num">10</span> <span data-t="tContacto">¿Hablamos?</span></h2>
       <p class="intro" id="contacto-texto"></p>
       <div class="acciones" id="acciones-contacto"></div>
     </div>
@@ -215,7 +261,7 @@
   <p class="pie-acciones"><a href="#inicio" data-t="arriba">Volver arriba</a></p>
 </footer>
 
-<button type="button" class="asistente-boton" id="asistente-boton" aria-expanded="false" aria-controls="asistente" data-abrir-asistente>
+<button type="button" class="asistente-boton" id="asistente-boton" aria-expanded="false" aria-controls="asistente" data-abrir-asistente data-t-aria="preguntame" aria-label="Pregúntame">
   <canvas id="asistente-cara" width="192" height="192" aria-hidden="true"></canvas>
   <span data-t="preguntame">Pregúntame</span>
 </button>
@@ -223,21 +269,21 @@
   <header class="asistente-cabecera">
     <div>
       <h2 id="asistente-titulo" data-t="asistTitulo">Pregúntame</h2>
-      <p data-t="asistSub"></p>
+      <p data-t="asistSub">Respuestas preparadas a partir de su perfil público. No es una IA generativa.</p>
     </div>
-    <button type="button" class="asistente-cerrar" id="asistente-cerrar" data-t-aria="cerrar">×</button>
+    <button type="button" class="asistente-cerrar" id="asistente-cerrar" data-t-aria="cerrar" aria-label="Cerrar">×</button>
   </header>
   <div class="asistente-mensajes" id="asistente-mensajes" aria-live="polite"></div>
   <div class="asistente-sugerencias" id="asistente-sugerencias"></div>
   <form class="asistente-form" id="asistente-form">
-    <label class="sr" for="asistente-texto" data-t="asistPh">Escribe tu pregunta</label>
-    <input id="asistente-texto" type="text" autocomplete="off" maxlength="500" data-t-placeholder="asistPh">
+    <label class="sr" for="asistente-texto" data-t="asistPh">Escribe tu pregunta…</label>
+    <input id="asistente-texto" type="text" autocomplete="off" maxlength="500" data-t-placeholder="asistPh" placeholder="Escribe tu pregunta…">
     <button type="submit" class="boton" data-t="enviar">Enviar</button>
   </form>
 </section>
 
 <noscript>
-  <p class="sin-js">Manuel Luján Vílchez (Manuel Lujan Vilchez), Senior Data Engineer en Microsoft Fabric y Azure (Zaragoza, España). Esta página necesita JavaScript para mostrar los datos. / This page needs JavaScript.
+  <p class="sin-js">Manuel Luján Vílchez (Manuel Lujan Vilchez), Senior Data Engineer en Microsoft Fabric y Azure (Zaragoza, España). Sin JavaScript no se ven el mapa, las animaciones ni el chat. / Without JavaScript the map, the animations and the chat are not shown.
   <a href="https://www.linkedin.com/in/manuel-lujan-vilchez">LinkedIn</a> ·
   <a href="https://github.com/LargoLujan">GitHub</a> ·
   <a href="https://community.fabric.microsoft.com/users/largolujan/1518066">Fabric Community</a></p>

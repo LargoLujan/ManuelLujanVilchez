@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-23T22:12:36",
+ "generado": "2026-12-24T12:13:27",
  "borrador": false,
  "perfil": {
   "nombre": {
@@ -1502,6 +1502,277 @@ window.PORTFOLIO = {
    "resumen_es": "El editor limita a 55 caracteres, la API no, y la ejecución falla con un BadRequest sin detalle.",
    "resumen_en": "The editor enforces 55 characters, the API does not, and the run fails with a bare BadRequest.",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528036065861898240/"
+  }
+ ],
+ "aportaciones": [
+  {
+   "fecha": "2026-12-22",
+   "tipo": "respuesta",
+   "donde_es": "Foro de Fabric · General",
+   "donde_en": "Fabric forum · General discussion",
+   "titulo_es": "Direct Lake: los filtros de una relación incluyen filas borradas por un MERGE del Warehouse",
+   "titulo_en": "Direct Lake: relationship filters include rows deleted by Warehouse MERGE (deletion vectors)",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_generaldiscussion/re-direct-lake-relationship-filters-include-rows-deleted-by-warehouse-merge-dele/5469946/replies/5470069"
+  },
+  {
+   "fecha": "2026-12-21",
+   "tipo": "hilo",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "Runtime 2.0: una columna llamada «path» rompe UPDATE, DELETE y MERGE en las tablas Delta nuevas",
+   "titulo_en": "Runtime 2.0: a column called \"path\" breaks UPDATE, DELETE and MERGE on new Delta tables",
+   "resultado_es": "69 visitas (24-12-2026)",
+   "resultado_en": "69 views (24 Dec 2026)",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/runtime-2-0-a-column-called-path-breaks-update-delete-and-merge-on-new-delta-tab/5469639"
+  },
+  {
+   "fecha": "2026-12-21",
+   "tipo": "codigo",
+   "donde_es": "GitHub · weaverstack/weaverstack",
+   "donde_en": "GitHub · weaverstack/weaverstack",
+   "titulo_es": "14 casos grabados de lo que Fabric guarda al leer de vuelta un notebook, como datos de prueba",
+   "titulo_en": "Notebook readback: 14 recorded cases of what Fabric stored, as test data",
+   "url": "https://github.com/weaverstack/weaverstack/issues/342"
+  },
+  {
+   "fecha": "2026-12-20",
+   "tipo": "respuesta",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "Una tubería por tabla no escala: un patrón de ingesta guiado por metadatos en Fabric",
+   "titulo_en": "One pipeline per table doesn't scale: a metadata-driven ingestion pattern in Fabric",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/re-one-pipeline-per-table-doesnt-scale-a-metadata-driven-ingestion-pattern-in-fa/5469087/replies/5469531"
+  },
+  {
+   "fecha": "2026-12-18",
+   "tipo": "guia",
+   "donde_es": "Esta web",
+   "donde_en": "This site",
+   "titulo_es": "Tu primer proyecto en Microsoft Fabric, paso a paso (fabric-starter)",
+   "titulo_en": "Your first project in Microsoft Fabric, step by step (fabric-starter)",
+   "resultado_es": "Guía en español e inglés, con vídeo y código abierto",
+   "resultado_en": "Guide in Spanish and English, with a video and open-source code",
+   "url": "https://manuellujanvilchez.onrender.com/fabric-starter/es/",
+   "url_en": "https://manuellujanvilchez.onrender.com/fabric-starter/"
+  },
+  {
+   "fecha": "2026-12-18",
+   "tipo": "video",
+   "donde_es": "YouTube",
+   "donde_en": "YouTube",
+   "titulo_es": "Vídeo: fabric-starter, qué es y cómo va un proyecto paso a paso",
+   "titulo_en": "Video: fabric-starter, what it is and how a project goes, step by step",
+   "url": "https://youtu.be/d8v23h_BSXk",
+   "url_en": "https://youtu.be/ljSnYqM11Oo"
+  },
+  {
+   "fecha": "2026-12-17",
+   "tipo": "respuesta",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "Detectar borrados en más de 18 millones de filas de NetSuite",
+   "titulo_en": "Optimize hard delete detection for 18+ million NetSuite rows",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/re-optimize-hard-delete-detection-for-18-million-netsuite/5467413/replies/5468995"
+  },
+  {
+   "fecha": "2026-12-16",
+   "tipo": "hilo",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "Comprueba que Fabric guardó lo que desplegaste: un script pequeño que lee las definiciones de vuelta",
+   "titulo_en": "Check that Fabric stored what you deployed: a small script that reads the definitions back",
+   "resultado_es": "115 visitas (24-12-2026)",
+   "resultado_en": "115 views (24 Dec 2026)",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/check-that-fabric-stored-what-you-deployed-a-small-script-that-reads-the-definit/5468580"
+  },
+  {
+   "fecha": "2026-12-16",
+   "tipo": "guia",
+   "donde_es": "Esta web",
+   "donde_en": "This site",
+   "titulo_es": "Claude Code para Microsoft Fabric en VS Code",
+   "titulo_en": "Claude Code for Microsoft Fabric in VS Code",
+   "resultado_es": "Guía en español e inglés, con vídeo",
+   "resultado_en": "Guide in Spanish and English, with a video",
+   "url": "https://manuellujanvilchez.onrender.com/claude-code-fabric/es/",
+   "url_en": "https://manuellujanvilchez.onrender.com/claude-code-fabric/"
+  },
+  {
+   "fecha": "2026-12-16",
+   "tipo": "video",
+   "donde_es": "YouTube",
+   "donde_en": "YouTube",
+   "titulo_es": "Vídeo: Claude Code para Microsoft Fabric, de instalar a revisar un cambio",
+   "titulo_en": "Video: Claude Code for Microsoft Fabric, from installing to reviewing a change",
+   "url": "https://youtu.be/5Cag3zm50Ak",
+   "url_en": "https://youtu.be/91yfvMRrja4"
+  },
+  {
+   "fecha": "2026-12-15",
+   "tipo": "respuesta",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "Falla el upsert de la actividad Copy data a una tabla del lakehouse",
+   "titulo_en": "Fail to upsert using the copy data activity",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/re-fail-to-upsert-using-the-copy-data-activity/5462043/replies/5467846"
+  },
+  {
+   "fecha": "2026-12-14",
+   "tipo": "respuesta",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "La vista previa de Parquet del lakehouse muestra negativos incorrectos en DECIMAL(38,0)",
+   "titulo_en": "Microsoft Fabric Lakehouse Parquet preview displays incorrect negative values for DECIMAL(38,0)",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/re-microsoft-fabric-lakehouse-parquet-preview-displays-incorrect-negative-values/5461310/replies/5467663"
+  },
+  {
+   "fecha": "2026-12-09",
+   "tipo": "hilo",
+   "donde_es": "Foro de Fabric · Pipelines",
+   "donde_en": "Fabric forum · Pipelines",
+   "titulo_es": "Las programaciones borradas en Dev siguen activas en Prod tras desplegar: un script de limpieza",
+   "titulo_en": "Schedules deleted in dev stay active in prod after a deployment: a cleanup script",
+   "resultado_es": "152 visitas (24-12-2026)",
+   "resultado_en": "152 views (24 Dec 2026)",
+   "url": "https://community.fabric.microsoft.com/discussions/df_pipelines/schedules-deleted-in-dev-stay-active-in-prod-after-a-deployment-a-cleanup-script/5463066"
+  },
+  {
+   "fecha": "2026-12-09",
+   "tipo": "codigo",
+   "donde_es": "GitHub · microsoft/fabric-cicd",
+   "donde_en": "GitHub · microsoft/fabric-cicd",
+   "titulo_es": "Un apaño probado en la incidencia de las programaciones que siguen activas tras desplegar",
+   "titulo_en": "A tested workaround on the issue about schedules that stay active after a deployment",
+   "url": "https://github.com/microsoft/fabric-cicd/issues/1201#issuecomment-7545825035"
+  },
+  {
+   "fecha": "2026-12-09",
+   "tipo": "respuesta",
+   "donde_es": "Foro de Fabric · Copy job",
+   "donde_en": "Fabric forum · Copy job",
+   "titulo_es": "dataIntegrationUnits se puede fijar por la API pero no en la interfaz de Fabric",
+   "titulo_en": "dataIntegrationUnits can be set through the API but not in the Fabric UI (the value is removed)",
+   "resultado_es": "Solución aceptada",
+   "resultado_en": "Accepted solution",
+   "url": "https://community.fabric.microsoft.com/discussions/db_copyjob/re-dataintegrationunits-can-be-set-through-the-api-but-not-in-the-fabric-ui-the-/5460365/replies/5463125"
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "respuesta",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "Alta simultaneidad para notebooks en un pipeline: ¿compensa de verdad la sesión compartida?",
+   "titulo_en": "High concurrency mode for notebooks in a pipeline: is the shared session worth it in practice?",
+   "resultado_es": "Solución aceptada",
+   "resultado_en": "Accepted solution",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/re-high-concurrency-mode-for-notebooks-in-a-pipeline-is-the-shared-session-worth/5458670/replies/5460531"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "publicacion",
+   "donde_es": "LinkedIn",
+   "donde_en": "LinkedIn",
+   "titulo_es": "La API dice «Succeeded» al actualizar un notebook y guarda otro código",
+   "titulo_en": "The API says Succeeded for a notebook update and stores different code",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533900416456040449/"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "respuesta",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "Compactación automática u OPTIMIZE programado para una tabla Delta con cargas cada hora",
+   "titulo_en": "Auto compaction vs scheduled OPTIMIZE for a lakehouse Delta table fed by hourly incremental loads",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/re-auto-compaction-vs-scheduled-optimize-for-a-lakehouse-delta-table-fed-by-hour/5440596/replies/5448544"
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "hilo",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "La API responde «Succeeded» al actualizar un notebook pero guarda otro código",
+   "titulo_en": "API returns Succeeded for a notebook update but stores different code (notebook-content.py)",
+   "resultado_es": "123 visitas (24-12-2026)",
+   "resultado_en": "123 views (24 Dec 2026)",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/api-returns-succeeded-for-a-notebook-update-but-stores-different-code-notebook-c/5445531"
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "idea",
+   "donde_es": "Fabric Ideas",
+   "donde_en": "Fabric Ideas",
+   "titulo_es": "Que la definición .py de un notebook rechace los ficheros mal formados en lugar de cambiarlos",
+   "titulo_en": "Notebook py definition: reject malformed files instead of changing them, and document the format",
+   "url": "https://community.fabric.microsoft.com/idea/fbc_ideas/notebook-py-definition-reject-malformed-files-instead-of-changing-them-and-docum/5445556"
+  },
+  {
+   "fecha": "2026-11-24",
+   "tipo": "respuesta",
+   "donde_es": "Foro de Fabric · Pipelines",
+   "donde_en": "Fabric forum · Pipelines",
+   "titulo_es": "Un pipeline falla con «Operation returned an invalid status code 'BadRequest'» después de ir bien",
+   "titulo_en": "Pipeline fails with \"Operation returned an invalid status code 'BadRequest'\" after a successful run",
+   "url": "https://community.fabric.microsoft.com/discussions/df_pipelines/re-pipeline-fails-with-operation-returned-an-invalid-status-code-badrequest-afte/5181635/replies/5436747"
+  },
+  {
+   "fecha": "2026-11-17",
+   "tipo": "idea",
+   "donde_es": "Fabric Ideas",
+   "donde_en": "Fabric Ideas",
+   "titulo_es": "Validar las definiciones de pipeline al crearlas o actualizarlas",
+   "titulo_en": "Validate pipeline definitions on Create Item and Update Item Definition",
+   "resultado_es": "61 visitas (24-12-2026)",
+   "resultado_en": "61 views (24 Dec 2026)",
+   "url": "https://community.fabric.microsoft.com/idea/fbc_ideas/validate-pipeline-definitions-on-create-item-and-update-item-definition/5424233"
+  },
+  {
+   "fecha": "2026-11-17",
+   "tipo": "respuesta",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "Recargar una partición Delta cuando el extracto de origen llega vacío",
+   "titulo_en": "Reloading a Delta partition when the source extract is empty",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/re-reloading-a-delta-partition-when-the-source-extract-is-empty/5419104/replies/5425298"
+  },
+  {
+   "fecha": "2026-11-16",
+   "tipo": "hilo",
+   "donde_es": "Foro de Fabric · Pipelines",
+   "donde_en": "Fabric forum · Pipelines",
+   "titulo_es": "La API acepta un nombre de actividad que el editor rechaza (más de 55 caracteres) y la ejecución falla",
+   "titulo_en": "API accepts an activity name the editor rejects (over 55 characters); the run fails with BadRequest",
+   "resultado_es": "117 visitas (24-12-2026)",
+   "resultado_en": "117 views (24 Dec 2026)",
+   "url": "https://community.fabric.microsoft.com/discussions/df_pipelines/api-accepts-an-activity-name-the-editor-rejects-over-55-characters-the-run-fails/5421685"
+  },
+  {
+   "fecha": "2026-11-16",
+   "tipo": "publicacion",
+   "donde_es": "LinkedIn",
+   "donde_en": "LinkedIn",
+   "titulo_es": "Cómo un nombre de actividad rompe un pipeline de Fabric",
+   "titulo_en": "How an activity name breaks a Fabric pipeline",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528036065861898240/"
+  },
+  {
+   "fecha": "2026-11-10",
+   "tipo": "hilo",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "Identidad estable del mismo elemento entre Dev, Test y Prod, legible en todo el tenant",
+   "titulo_en": "Stable identity for the same item across Dev, Test and Prod, readable at tenant scale?",
+   "resultado_es": "62 visitas (24-12-2026)",
+   "resultado_en": "62 views (24 Dec 2026)",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/stable-identity-for-the-same-item-across-dev-test-and-prod-readable-at-tenant-sc/5407241"
+  },
+  {
+   "fecha": "2026-11-10",
+   "tipo": "respuesta",
+   "donde_es": "Foro de Fabric · Data Engineering",
+   "donde_en": "Fabric forum · Data Engineering",
+   "titulo_es": "Cómo gestionar los cambios de esquema en los lakehouses de Fabric sin romper los informes",
+   "titulo_en": "How do you handle schema changes in Microsoft Fabric lakehouses without breaking reports?",
+   "url": "https://community.fabric.microsoft.com/discussions/ac_dataengineering/re-how-do-you-handle-schema-changes-in-microsoft-fabric-lakehouses-without-break/5395692/replies/5407166"
   }
  ],
  "formacion": [

@@ -22,10 +22,54 @@
     return;
   }
 
+  // Páginas por idioma (las genera herramientas/seo.py al publicar): «/» en castellano y «/en/» en inglés. Cada una
+  // lleva data-idioma (su idioma), data-raiz (cómo volver a la raíz de la web: "" o "../") y data-otra (la otra).
+  // Sin data-idioma (web/index.html abierto en local) se elige como antes: ?lang, lo guardado o el navegador.
+  const RAIZ_DOC = document.documentElement.dataset;
+  const RAIZ = RAIZ_DOC.raiz || "";
+  const FIJO = RAIZ_DOC.idioma === "es" || RAIZ_DOC.idioma === "en" ? RAIZ_DOC.idioma : "";
+  const relativa = (s) => typeof s === "string" && s && !/^([a-z][a-z0-9+.-]*:|#|\/)/i.test(s);
+  if (RAIZ) {
+    // las rutas de imágenes y guías del Excel son relativas a la raíz: en /en/ hay que anteponer «../»
+    const ajusta = (o) => {
+      if (Array.isArray(o)) o.forEach(ajusta);
+      else if (o && typeof o === "object") Object.keys(o).forEach((k) => {
+        if (["imagen", "guia_es", "guia_en"].includes(k) && relativa(o[k])) o[k] = RAIZ + o[k];
+        else if (o[k] && typeof o[k] === "object") ajusta(o[k]);
+      });
+    };
+    ajusta(P);
+  }
+  if (FIJO && irAlIdiomaGuardado()) return;
   let idioma = elegirIdioma();
   const estado = { categoria: "todos", area: "todas", busqueda: "", grupo: null, habilidad: null, cifrasVistas: false };
 
+  function guardado() {
+    try {
+      const g = localStorage.getItem("portfolio-idioma");
+      return g === "es" || g === "en" ? g : "";
+    } catch (_) { return ""; }
+  }
+  // Enlaces antiguos con ?lang=xx, o alguien que eligió el otro idioma antes y vuelve a la portada: a su página.
+  function irAlIdiomaGuardado() {
+    const u = new URLSearchParams(location.search).get("lang");
+    const quiere = (u === "es" || u === "en") ? u : (FIJO === "es" ? guardado() : "");
+    if (!quiere || quiere === FIJO || !RAIZ_DOC.otra) return false;
+    location.replace(RAIZ_DOC.otra + location.hash);
+    return true;
+  }
+  function prefiereIngles() {
+    const lista = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""]);
+    for (const l of lista) {
+      const base = String(l).toLowerCase().split("-")[0];
+      if (["es", "ca", "gl", "eu"].includes(base)) return false;
+      if (base === "en") return true;
+    }
+    return true;
+  }
+
   function elegirIdioma() {
+    if (FIJO) return FIJO;
     const u = new URLSearchParams(location.search).get("lang");
     if (u === "es" || u === "en") return u;
     try {
@@ -281,7 +325,7 @@
         <span class="nodo-anio">${g.ini.slice(0, 4)}${g.actual ? `–${esc(t("hoy"))}` : g.fin.slice(0, 4) !== g.ini.slice(0, 4) ? `–${g.fin.slice(2, 4)}` : ""}</span>
         <span class="nodo-empresa">${esc(g.empresa.split(" · ").slice(-1)[0])}</span>
         <span class="nodo-puesto">${esc(tx(g.cabeza, "puesto"))}</span>
-      </button>`).join("") + `<span class="mapa-marcador" aria-hidden="true"><img src="assets/retrato/marcador.webp" alt="" width="384" height="48" draggable="false"></span>`;
+      </button>`).join("") + `<span class="mapa-marcador" aria-hidden="true"><img src="${RAIZ}assets/retrato/marcador.webp" alt="" width="384" height="48" draggable="false"></span>`;
     seleccionaGrupo(estado.grupo, null);
     $("#todas").innerHTML = gs.slice().reverse().map((g) => `<section class="etapa marco">${etapaHtml(g, true)}</section>`).join("");
   }
@@ -575,6 +619,33 @@
         ${tx(c, "resumen") ? `<p>${esc(tx(c, "resumen"))}</p>` : ""}${pcMarca(c)}
       </li>`).join("");
   }
+  // Aportaciones: cifras por tipo y las más recientes; la lista entera está en su página (aportaciones/ y
+  // en/contributions/, que genera herramientas/seo.py sin JavaScript).
+  const ICONO_APORTE = { respuesta: "hilo", hilo: "fabric", idea: "idea", codigo: "github", guia: "libro", video: "play", publicacion: "linkedin" };
+  const VISIBLES_APORTES = 6;
+  const urlAporte = (a) => (idioma === "en" && a.url_en) || a.url;
+  function pintaAportaciones() {
+    const lista = P.aportaciones || [];
+    const sec = $("#aportaciones");
+    if (!sec) return;
+    sec.hidden = !lista.length;
+    const n = (tipo) => lista.filter((a) => a.tipo === tipo).length;
+    const soluciones = lista.filter((a) => /^(Solución aceptada|Accepted solution)/.test(a.resultado_es || "")).length;
+    const cuentas = [["respuesta", n("respuesta")], ["soluciones", soluciones], ["hilo", n("hilo")], ["idea", n("idea")],
+      ["codigo", n("codigo")], ["guia", n("guia")]].filter(([, v]) => v);
+    $("#aportes-cifras").innerHTML = cuentas.map(([k, v]) =>
+      `<li class="marco"><strong>${v}</strong> <span>${esc(t("aporteCuenta")[k](v))}</span></li>`).join("");
+    $("#lista-aportaciones").innerHTML = lista.slice(0, VISIBLES_APORTES).map((a) => `
+      <li class="aporte-comunidad marco">
+        <p class="comunidad-meta"><span class="tipo-c">${icono(ICONO_APORTE[a.tipo] || "hilo")}<span>${esc(t("aporteTipo")[a.tipo] || a.tipo)}</span></span>
+          <time datetime="${esc(a.fecha)}">${esc(fechaLarga(a.fecha))}</time></p>
+        <h3><a href="${esc(urlAporte(a))}"${externo(urlAporte(a))}>${esc(tx(a, "titulo"))}</a></h3>
+        <p>${esc(tx(a, "donde"))}${tx(a, "resultado") ? ` · <strong class="aporte-resultado">${esc(tx(a, "resultado"))}</strong>` : ""}</p>
+      </li>`).join("");
+    const ver = $("#ver-aportaciones");
+    ver.textContent = t("verAportaciones", lista.length);
+    ver.href = idioma === "en" ? (FIJO === "en" ? "" : RAIZ + "en/") + "contributions/" : RAIZ + "aportaciones/";
+  }
   function pintaFormacion() {
     $("#lista-formacion").innerHTML = P.formacion.map((f) => {
       const ico = f.tipo_es === "Estudios" ? "birrete" : "medalla";
@@ -611,7 +682,7 @@
         <div class="miniyo" data-miniyo="${m.img}" aria-hidden="true"
           style="--cuadros:${m.cuadros};--tam:${m.tam}px;--duracion:${(m.cuadros / (m.fps || 8)).toFixed(3)}s">
           <span class="miniyo-bocadillo"></span>
-          <span class="miniyo-marco"><img src="assets/miniyo/${m.img}-anim.webp" alt="" loading="lazy" decoding="async" draggable="false"></span>
+          <span class="miniyo-marco"><img src="${RAIZ}assets/miniyo/${m.img}-anim.webp" alt="" loading="lazy" decoding="async" draggable="false"></span>
         </div>`);
     });
   }
@@ -644,14 +715,16 @@
     pintaHabilidades();
     pintaMetodo();
     pintaComunidad();
+    pintaAportaciones();
     pintaFormacion();
     document.dispatchEvent(new CustomEvent("portfolio:idioma", { detail: idioma }));
   }
 
   function cambiaIdioma(nuevo) {
     if (nuevo === idioma) return;
+    try { localStorage.setItem("portfolio-idioma", nuevo); } catch (_) { /* nada */ }
+    if (FIJO && RAIZ_DOC.otra) { location.href = RAIZ_DOC.otra + location.hash; return; }  // cada idioma, su página
     idioma = nuevo;
-    try { localStorage.setItem("portfolio-idioma", idioma); } catch (_) { /* nada */ }
     try {
       const u = new URL(location.href);
       u.searchParams.set("lang", idioma);
@@ -782,8 +855,24 @@
   // Retrato
   pintaMiniyos();
   pintaTodo();
-  // Precarga las escenas de las etapas para que el cambio sea inmediato
-  Object.values(P.etapas || {}).forEach((e) => { const i = new Image(); i.src = e.imagen; });
+  // Precarga las escenas de las etapas (unos 500 KB) solo cuando el recorrido se acerca a la pantalla
+  const precarga = () => Object.values(P.etapas || {}).forEach((e) => { const i = new Image(); i.src = e.imagen; });
+  if ("IntersectionObserver" in window) {
+    const ve = new IntersectionObserver((e) => { if (e[0].isIntersecting) { precarga(); ve.disconnect(); } }, { rootMargin: "600px 0px" });
+    ve.observe($("#experiencia"));
+  } else {
+    precarga();
+  }
+  // Portada en castellano con un navegador en inglés: se ofrece la versión inglesa (sin redirigir: el buscador
+  // tiene que ver cada página tal cual). Si la cierra, se queda en castellano.
+  const avisoIdioma = $("#aviso-idioma");
+  if (avisoIdioma) {
+    $("#aviso-idioma-cerrar").addEventListener("click", () => {
+      avisoIdioma.hidden = true;
+      try { localStorage.setItem("portfolio-idioma", "es"); } catch (_) { /* nada */ }
+    });
+    if (FIJO === "es" && !guardado() && prefiereIngles()) avisoIdioma.hidden = false;
+  }
   const retrato = new window.Animador($("#retrato"));
   new window.Animador($("#asistente-cara"));
   const bocadillo = $("#bocadillo");

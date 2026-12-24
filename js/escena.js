@@ -67,7 +67,7 @@
     pinta(0);
     requestAnimationFrame(bucle);
   };
-  fondo.src = "assets/escena/escena_lakehouse.png";
+  fondo.src = (document.documentElement.dataset.raiz || "") + "assets/escena/escena_lakehouse.png";
   reducir.addEventListener?.("change", () => pinta(performance.now()));
   if ("IntersectionObserver" in window) {
     new IntersectionObserver((e) => { visible = e[0].isIntersecting; }).observe(canvas);

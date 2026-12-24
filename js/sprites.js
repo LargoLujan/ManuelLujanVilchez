@@ -2,8 +2,8 @@
 (function () {
   const reducir = window.matchMedia("(prefers-reduced-motion: reduce)");
   const HOJAS = {
-    reposo: { src: "assets/retrato/retrato-reposo.webp", fotogramas: 8, fps: 8 },
-    saludo: { src: "assets/retrato/retrato-saludo.webp", fotogramas: 10, fps: 9 },
+    reposo: { src: (document.documentElement.dataset.raiz || "") + "assets/retrato/retrato-reposo.webp", fotogramas: 8, fps: 8 },
+    saludo: { src: (document.documentElement.dataset.raiz || "") + "assets/retrato/retrato-saludo.webp", fotogramas: 10, fps: 9 },
   };
   const TAM = 192;
   const imagenes = {};
