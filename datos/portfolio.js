@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-24T12:37:44",
+ "generado": "2026-12-24T13:10:27",
  "borrador": false,
  "perfil": {
   "nombre": {
@@ -478,40 +478,6 @@ window.PORTFOLIO = {
    "guia_en": "fabric-starter/index.html"
   },
   {
-   "id": "lineageiq",
-   "nombre": "LineageIQ",
-   "subtitulo_es": "Linaje y gobierno para Microsoft Fabric",
-   "subtitulo_en": "Lineage and governance for Microsoft Fabric",
-   "descripcion_es": "Linaje a nivel de objeto (tablas, vistas, procedimientos) extraído de notebooks, pipelines y modelos semánticos de Fabric, con grafo interactivo 2D/3D, panel de gobierno, API REST y servidores MCP para asistentes de IA. Solo lectura. Trae un tenant de demostración sintético para probarlo sin acceso a Fabric.",
-   "descripcion_en": "Object-level lineage (tables, views, procedures) from Fabric notebooks, pipelines and semantic models, with an interactive 2D/3D graph, a governance panel, a REST API and MCP servers for AI assistants. Read-only. Ships with a synthetic demo tenant so you can try it without Fabric access.",
-   "categoria": "datos",
-   "tecnologias": [
-    "Python",
-    "PowerShell",
-    "JavaScript",
-    "Fabric REST API",
-    "MCP",
-    "Docker",
-    "pytest",
-    "Playwright"
-   ],
-   "imagen": "assets/proyectos/lineageiq-cover.webp",
-   "repo": "https://github.com/LargoLujan/lineageiq",
-   "docs": "https://github.com/LargoLujan/lineageiq/wiki",
-   "demo": "",
-   "demo_nota_es": "La demo en línea duerme si nadie la usa: el primer acceso puede tardar un minuto.",
-   "demo_nota_en": "The live demo sleeps when idle: the first visit can take a minute.",
-   "comando": "docker run --rm -p 8765:8765 ghcr.io/largolujan/lineageiq:latest",
-   "version": "v0.2.0",
-   "version_url": "https://github.com/LargoLujan/lineageiq/releases/tag/v0.2.0",
-   "cuaderno": "",
-   "kaggle": "",
-   "destacado": true,
-   "orden": 2.0,
-   "guia_es": "",
-   "guia_en": ""
-  },
-  {
    "id": "agent-studio",
    "nombre": "Agent Studio",
    "subtitulo_es": "IDE de escritorio que orquesta agentes de IA",
@@ -767,8 +733,7 @@ window.PORTFOLIO = {
    "area": "plataforma",
    "nivel": "Consolidado",
    "donde": [
-    "rd",
-    "lineageiq"
+    "rd"
    ]
   },
   {
@@ -871,7 +836,6 @@ window.PORTFOLIO = {
    "nivel": "Consolidado",
    "donde": [
     "rd",
-    "lineageiq",
     "invoke"
    ]
   },
@@ -900,9 +864,7 @@ window.PORTFOLIO = {
    "habilidad_en": "PowerShell",
    "area": "lenguajes",
    "nivel": "Con experiencia",
-   "donde": [
-    "lineageiq"
-   ]
+   "donde": []
   },
   {
    "habilidad_es": "C# / .NET",
@@ -919,9 +881,7 @@ window.PORTFOLIO = {
    "habilidad_en": "JavaScript",
    "area": "lenguajes",
    "nivel": "Con experiencia",
-   "donde": [
-    "lineageiq"
-   ]
+   "donde": []
   },
   {
    "habilidad_es": "Modelado dimensional (Kimball)",
@@ -979,8 +939,7 @@ window.PORTFOLIO = {
    "area": "ingenieria",
    "nivel": "Consolidado",
    "donde": [
-    "rd",
-    "lineageiq"
+    "rd"
    ]
   },
   {
@@ -997,9 +956,7 @@ window.PORTFOLIO = {
    "habilidad_en": "Docker",
    "area": "ingenieria",
    "nivel": "Con experiencia",
-   "donde": [
-    "lineageiq"
-   ]
+   "donde": []
   },
   {
    "habilidad_es": "APIs REST y GraphQL",
@@ -1007,8 +964,7 @@ window.PORTFOLIO = {
    "area": "ingenieria",
    "nivel": "Con experiencia",
    "donde": [
-    "rd",
-    "lineageiq"
+    "rd"
    ]
   },
   {
@@ -1027,7 +983,6 @@ window.PORTFOLIO = {
    "nivel": "Con experiencia",
    "donde": [
     "rd",
-    "lineageiq",
     "agent-studio",
     "frida-ai"
    ]
@@ -1065,8 +1020,7 @@ window.PORTFOLIO = {
    "area": "calidad",
    "nivel": "Consolidado",
    "donde": [
-    "rd",
-    "lineageiq"
+    "rd"
    ]
   },
   {
@@ -1084,8 +1038,7 @@ window.PORTFOLIO = {
    "area": "ia",
    "nivel": "Consolidado",
    "donde": [
-    "rd",
-    "lineageiq"
+    "rd"
    ]
   },
   {
@@ -1909,8 +1862,8 @@ window.PORTFOLIO = {
     "notebooks",
     "medallion"
    ],
-   "respuesta_es": "Trabaja con Fabric a diario: lakehouse medallion con cargas incrementales (marcas de agua y MERGE), pipelines de Data Factory y notebooks PySpark, Fabric Warehouse, la API REST y la CLI de Fabric para CI/CD. Además ha creado LineageIQ, un mapeador de linaje para Fabric, y ha reportado fallos reproducibles a la comunidad y al soporte de Microsoft.",
-   "respuesta_en": "He works with Fabric every day: medallion lakehouse with incremental loads (watermarks and MERGE), Data Factory pipelines and PySpark notebooks, Fabric Warehouse, and the Fabric REST API and CLI for CI/CD. He also built LineageIQ, a lineage mapper for Fabric, and has reported reproducible bugs to the community and Microsoft support.",
+   "respuesta_es": "Trabaja con Fabric a diario: lakehouse medallion con cargas incrementales (marcas de agua y MERGE), pipelines de Data Factory y notebooks PySpark, Fabric Warehouse, la API REST y la CLI de Fabric para CI/CD. Además ha publicado guías abiertas para empezar en Fabric (fabric-starter y una guía de Claude Code para Fabric) y ha reportado fallos reproducibles a la comunidad y al soporte de Microsoft.",
+   "respuesta_en": "He works with Fabric every day: medallion lakehouse with incremental loads (watermarks and MERGE), Data Factory pipelines and PySpark notebooks, Fabric Warehouse, and the Fabric REST API and CLI for CI/CD. He has also published open guides for getting started with Fabric (fabric-starter and a Claude Code guide for Fabric) and has reported reproducible bugs to the community and Microsoft support.",
    "enlace": "#proyectos"
   },
   {
@@ -1950,8 +1903,8 @@ window.PORTFOLIO = {
     "running",
     "notebook"
    ],
-   "respuesta_es": "LineageIQ se puede probar con un solo comando de Docker y trae datos de demostración ficticios. Los cuadernos de machine learning se abren ya renderizados en nbviewer, sin instalar nada, y dos de ellos están en Kaggle. Agent Studio y Frida.ai tienen versiones publicadas en GitHub.",
-   "respuesta_en": "LineageIQ runs with a single Docker command and ships fictional demo data. The machine-learning notebooks open already rendered on nbviewer, with nothing to install, and two of them are on Kaggle. Agent Studio and Frida.ai have published releases on GitHub.",
+   "respuesta_es": "Las guías de Fabric se leen en esta misma web. Los cuadernos de machine learning se abren ya renderizados en nbviewer, sin instalar nada, y dos de ellos están en Kaggle. Agent Studio y Frida.ai tienen versiones publicadas en GitHub.",
+   "respuesta_en": "The Fabric guides can be read on this same site. The machine-learning notebooks open already rendered on nbviewer, with nothing to install, and two of them are on Kaggle. Agent Studio and Frida.ai have published releases on GitHub.",
    "enlace": "#proyectos"
   },
   {
@@ -2059,8 +2012,8 @@ window.PORTFOLIO = {
     "copilot",
     "rag"
    ],
-   "respuesta_es": "Sí, como herramienta de ingeniería: ha creado skills, agentes especializados y servidores MCP que documentan, revisan código y generan notebooks. En abierto tiene Agent Studio (orquesta agentes con un juez independiente), Frida.ai (asistente con RAG para Teams) y los servidores MCP de LineageIQ.",
-   "respuesta_en": "Yes, as an engineering tool: he has built skills, specialised agents and MCP servers that write documentation, review code and scaffold notebooks. In the open he has Agent Studio (orchestrates agents with an independent judge), Frida.ai (a RAG assistant for Teams) and LineageIQ's MCP servers.",
+   "respuesta_es": "Sí, como herramienta de ingeniería: ha creado skills, agentes especializados y servidores MCP que documentan, revisan código y generan notebooks. En abierto tiene Agent Studio (orquesta agentes con un juez independiente), Frida.ai (asistente con RAG para Teams) y fabric-starter, un plugin de Claude Code que guía un primer proyecto en Fabric.",
+   "respuesta_en": "Yes, as an engineering tool: he has built skills, specialised agents and MCP servers that write documentation, review code and scaffold notebooks. In the open he has Agent Studio (orchestrates agents with an independent judge), Frida.ai (a RAG assistant for Teams) and fabric-starter, a Claude Code plugin that guides a first Fabric project.",
    "enlace": "#proyectos"
   },
   {
