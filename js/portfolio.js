@@ -644,7 +644,8 @@
       </li>`).join("");
     const ver = $("#ver-aportaciones");
     ver.textContent = t("verAportaciones", lista.length);
-    ver.href = idioma === "en" ? (FIJO === "en" ? "" : RAIZ + "en/") + "contributions/" : RAIZ + "aportaciones/";
+    // siempre desde la raíz («../en/...» en la página inglesa), para que valga también en «/en» sin barra final
+    ver.href = RAIZ + (idioma === "en" ? "en/contributions/" : "aportaciones/");
   }
   function pintaFormacion() {
     $("#lista-formacion").innerHTML = P.formacion.map((f) => {
