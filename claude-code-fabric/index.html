@@ -17,9 +17,9 @@
 <meta property="og:url" content="https://manuellujanvilchez.onrender.com/claude-code-fabric/">
 <meta property="og:image" content="https://manuellujanvilchez.onrender.com/claude-code-fabric/art/cover-en.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="art/icon.png" type="image/png">
-<link rel="preload" href="fonts/pixel.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="../claude-code-fabric/art/icon.png" type="image/png">
+<link rel="preload" href="../claude-code-fabric/fonts/pixel.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../claude-code-fabric/style.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -49,13 +49,13 @@
 </head>
 <body id="top" data-copy="Copy" data-copied="Copied">
 <div class="progress" aria-hidden="true"><span></span></div>
-<header class="bar"><a class="brand" href="https://manuellujanvilchez.onrender.com/en/" aria-label="Website of Manuel Luján Vílchez"><img src="art/icon.png" alt="" width="28" height="28">MLV</a>
+<header class="bar"><a class="brand" href="https://manuellujanvilchez.onrender.com/en/" aria-label="Website of Manuel Luján Vílchez"><img src="../claude-code-fabric/art/icon.png" alt="" width="28" height="28">MLV</a>
 <nav aria-label="Steps"><a href="#part-0">Before you start</a><a href="#step-1">1 · Install the tools</a><a href="#step-2">2 · Create your project</a><a href="#step-3">3 · Sign in and check everything</a><a href="#step-4">4 · Know your three locks</a><a href="#step-5">5 · First run for engineers</a><a href="#step-6">6 · First measure for analysts</a><a href="#step-7">7 · Your daily commands</a><a href="#step-8">8 · Mistakes Fabric does not warn you about</a><a href="#step-9">9 · Clean up and spend less</a><a href="#step-10">10 · Review and deploy</a><a href="#part-11">When something fails</a><a href="#part-12">What has been tested</a></nav>
-<div class="lang" role="group" aria-label="Language"><a lang="es" href="es/index.html">ES</a><a lang="en" href="#top" aria-current="true">EN</a></div></header>
+<div class="lang" role="group" aria-label="Language"><a lang="es" href="../claude-code-fabric/es/index.html">ES</a><a lang="en" href="#top" aria-current="true">EN</a></div></header>
 <div class="band hero"><canvas id="scene" width="480" height="270" aria-hidden="true"></canvas><div class="row">
 <div><h1>Claude Code for Microsoft Fabric, step by step</h1><p class="intro">Set up VS Code so Claude can build, test and clean up Fabric items in your development workspace, with production protected against accidents. For data engineers and data analysts.</p><p class="intro">New to Fabric? Build your first project first with <a href="https://manuellujanvilchez.onrender.com/fabric-starter/">Your first project in Microsoft Fabric</a>, and come back here after.</p>
 <p class="go"><a class="main" href="#step-1">Start with step 1</a><a href="https://github.com/LargoLujan/claude-code-for-fabric">See the code</a></p>
-<div class="desk" aria-hidden="true"><img src="art/desk.webp" alt=""></div></div>
+<div class="desk" aria-hidden="true"><img src="../claude-code-fabric/art/desk.webp" alt=""></div></div>
 <figure><svg viewBox="0 0 480 500" role="img" aria-label="Claude changes the development workspace, asking first. Three locks, rules, permissions and a guard, keep it out of production, which only changes after a person reviews the work.">
 <rect x="16" y="16" width="196" height="92" fill="#3ddc97"/><text x="34" y="56" class="b">Claude</text><text x="34" y="86" class="g">asks you first</text>
 <rect x="212" y="60" width="44" height="4" fill="#b8c3dc"/><rect x="256" y="49.5" width="5" height="5" fill="#b8c3dc"/><rect x="256" y="54.5" width="5" height="5" fill="#b8c3dc"/><rect x="261" y="54.5" width="5" height="5" fill="#b8c3dc"/><rect x="256" y="59.5" width="5" height="5" fill="#b8c3dc"/><rect x="261" y="59.5" width="5" height="5" fill="#b8c3dc"/><rect x="266" y="59.5" width="5" height="5" fill="#b8c3dc"/><rect x="256" y="64.5" width="5" height="5" fill="#b8c3dc"/><rect x="261" y="64.5" width="5" height="5" fill="#b8c3dc"/><rect x="256" y="69.5" width="5" height="5" fill="#b8c3dc"/><rect x="112" y="108" width="4" height="34" fill="#b8c3dc"/>
@@ -66,7 +66,7 @@
 <path d="M281 308H459V313H464V479H459V484H281V479H276V313H281Z" fill="#ffcc4d"/><path d="M283.5 310.5H456.5V315.5H461.5V476.5H456.5V481.5H283.5V476.5H278.5V315.5H283.5Z" fill="#141c33"/><text x="292" y="339">Production</text><rect x="292" y="406" width="156" height="4" fill="#4a5f96"/><rect x="296" y="366" width="12" height="40" fill="#3ddc97"/><rect x="311" y="372" width="17" height="34" fill="#ffcc4d"/><rect x="331" y="362" width="10" height="44" fill="#7cb8ff"/><rect x="344" y="376" width="14" height="30" fill="#3ddc97"/><rect x="361" y="368" width="20" height="38" fill="#ffcc4d"/><rect x="384" y="364" width="12" height="42" fill="#7cb8ff"/><rect x="399" y="366" width="17" height="40" fill="#3ddc97"/><rect x="419" y="372" width="10" height="34" fill="#ffcc4d"/><rect x="432" y="362" width="14" height="44" fill="#7cb8ff"/><rect x="292" y="466" width="156" height="4" fill="#4a5f96"/><rect x="296" y="426" width="12" height="40" fill="#3ddc97"/><rect x="311" y="432" width="17" height="34" fill="#ffcc4d"/><rect x="331" y="422" width="10" height="44" fill="#7cb8ff"/><rect x="344" y="436" width="14" height="30" fill="#3ddc97"/><rect x="361" y="428" width="20" height="38" fill="#ffcc4d"/><rect x="384" y="424" width="12" height="42" fill="#7cb8ff"/><rect x="399" y="426" width="17" height="40" fill="#3ddc97"/><rect x="419" y="432" width="10" height="34" fill="#ffcc4d"/><rect x="432" y="422" width="14" height="44" fill="#7cb8ff"/>
 </svg></figure></div></div>
 <div class="band video"><div class="row"><div><h2><span>Watch it first</span></h2><p>Three and a half minutes, from installing the tools to reviewing a change. The voice is mine, generated with AI.</p><p><a href="https://youtu.be/91yfvMRrja4">Watch it on YouTube</a></p></div>
-<video controls playsinline preload="none" width="1920" height="1080" poster="art/video-en.webp"><source src="../videos/claude-code-for-fabric-en.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="../videos/claude-code-for-fabric-en.vtt"></video></div></div>
+<video controls playsinline preload="none" width="1920" height="1080" poster="../claude-code-fabric/art/video-en.webp"><source src="../videos/claude-code-for-fabric-en.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="../videos/claude-code-for-fabric-en.vtt"></video></div></div>
 <main><section id="part-0" class="band"><div class="row"><h2><span>Before you start</span></h2><div class="text"><p>You need:</p>
 <ul>
 <li>A Fabric workspace <strong>for development</strong>, on a capacity, where you are Contributor or higher.</li>
@@ -348,8 +348,8 @@ python scripts/cleanup.py --delete
 <p>If something fails for you, open an issue with the command and the message, without company data.</p>
 <p>This is an independent project. It is not affiliated with Microsoft or Anthropic.</p></div></div></section></main>
 <footer class="band"><p>Made by <a href="https://manuellujanvilchez.onrender.com/en/">Manuel Luján Vílchez</a>. MIT license, except the pixel art and the pixel font. Not affiliated with Microsoft or Anthropic.</p></footer>
-<script src="art/scene-data.js"></script>
-<script src="art/scene.js"></script>
-<script src="guide.js"></script>
+<script src="../claude-code-fabric/art/scene-data.js"></script>
+<script src="../claude-code-fabric/art/scene.js"></script>
+<script src="../claude-code-fabric/guide.js"></script>
 </body>
 </html>

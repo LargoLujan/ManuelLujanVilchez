@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-25T18:11:07",
+ "generado": "2026-12-25T20:40:02",
  "borrador": false,
  "perfil": {
   "nombre": {
@@ -447,16 +447,20 @@ window.PORTFOLIO = {
   {
    "id": "fabric-starter",
    "nombre": "Fabric Starter",
-   "subtitulo_es": "Tu primer proyecto en Fabric, guiado paso a paso",
-   "subtitulo_en": "Your first project in Fabric, guided step by step",
-   "descripcion_es": "Plugin de Claude Code que monta contigo un proyecto pequeño en Microsoft Fabric: unas preguntas, un plan con todos los nombres y después bronze, silver, gold, modelo, informe y pipeline, cada paso con su comprobación y tu sí. Lee ficheros, webs, tablas de Fabric y conexiones, y nunca pide contraseñas. Para quien empieza con Fabric.",
-   "descripcion_en": "A Claude Code plugin that builds a small Microsoft Fabric project with you: a few questions, a plan with every name, then bronze, silver, gold, model, report and pipeline, each step with its own check and your yes. It reads files, web addresses, Fabric tables and connections, and never asks for passwords. For people starting with Fabric.",
+   "subtitulo_es": "Microsoft Fabric desde cero, paso a paso",
+   "subtitulo_en": "Microsoft Fabric from scratch, step by step",
+   "descripcion_es": "Guía y plugin de Claude Code para montar un proyecto de datos en Microsoft Fabric desde VS Code, sin saber programar. Ves un plan con todos los nombres y das el sí a cada paso: bronze, silver, gold, modelo, informe y pipeline, cada uno con su comprobación. Luego, tus propios datos, cargas que se hacen solas y datos en directo. Nunca pide contraseñas. Para quien empieza con Fabric.",
+   "descripcion_en": "A guide and a Claude Code plugin to build a data project in Microsoft Fabric from VS Code, no coding needed. You see a plan with every name and say yes to each step: bronze, silver, gold, model, report and pipeline, each one with its own check. Then your own data, loads that run by themselves and live data. It never asks for passwords. For people starting with Fabric.",
    "categoria": "datos",
    "tecnologias": [
     "Claude Code",
+    "VS Code",
     "Fabric CLI",
     "Python",
     "PySpark",
+    "Spark Streaming",
+    "Eventstream",
+    "Eventhouse",
     "Power Query",
     "Power BI",
     "GitHub Actions"
@@ -468,8 +472,8 @@ window.PORTFOLIO = {
    "demo_nota_es": "",
    "demo_nota_en": "",
    "comando": "",
-   "version": "v0.1.0",
-   "version_url": "https://github.com/LargoLujan/fabric-starter/releases/tag/v0.1.0",
+   "version": "v0.8.1",
+   "version_url": "",
    "cuaderno": "",
    "kaggle": "",
    "destacado": true,
