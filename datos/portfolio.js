@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-25T13:51:17",
+ "generado": "2026-12-25T18:11:07",
  "borrador": false,
  "perfil": {
   "nombre": {
