@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-28T16:43:41",
+ "generado": "2026-12-28T20:31:31",
  "borrador": false,
  "perfil": {
   "nombre": {
@@ -449,8 +449,8 @@ window.PORTFOLIO = {
    "nombre": "Fabric Starter",
    "subtitulo_es": "Microsoft Fabric desde cero, paso a paso",
    "subtitulo_en": "Microsoft Fabric from scratch, step by step",
-   "descripcion_es": "Guía y plugin de Claude Code para montar un proyecto de datos en Microsoft Fabric desde VS Code, sin saber programar. Ves un plan con todos los nombres y das el sí a cada paso: bronze, silver, gold, modelo, informe y pipeline, cada uno con su comprobación. Luego, tus propios datos, cargas que se hacen solas y datos en directo. Nunca pide contraseñas. Para quien empieza con Fabric.",
-   "descripcion_en": "A guide and a Claude Code plugin to build a data project in Microsoft Fabric from VS Code, no coding needed. You see a plan with every name and say yes to each step: bronze, silver, gold, model, report and pipeline, each one with its own check. Then your own data, loads that run by themselves and live data. It never asks for passwords. For people starting with Fabric.",
+   "descripcion_es": "Guía y plugin de Claude Code para montar un proyecto de datos en Microsoft Fabric desde VS Code, sin saber programar. Ves un plan con todos los nombres y das el sí a cada paso: bronze, silver, gold, modelo, informe y pipeline, cada uno con su comprobación. Luego, tus propios datos, cargas que se hacen solas y datos en directo. Y al final, quién ve qué, tus versiones con Git y el paso de pruebas a producción. Nunca pide contraseñas. Para quien empieza con Fabric.",
+   "descripcion_en": "A guide and a Claude Code plugin to build a data project in Microsoft Fabric from VS Code, no coding needed. You see a plan with every name and say yes to each step: bronze, silver, gold, model, report and pipeline, each one with its own check. Then your own data, loads that run by themselves and live data. And at the end, who sees what, your versions with Git, and the step from tests to production. It never asks for passwords. For people starting with Fabric.",
    "categoria": "datos",
    "tecnologias": [
     "Claude Code",
@@ -463,6 +463,7 @@ window.PORTFOLIO = {
     "Eventhouse",
     "Power Query",
     "Power BI",
+    "Git",
     "GitHub Actions"
    ],
    "imagen": "assets/proyectos/fabric-starter-cover.webp",
@@ -472,7 +473,7 @@ window.PORTFOLIO = {
    "demo_nota_es": "",
    "demo_nota_en": "",
    "comando": "",
-   "version": "v0.8.2",
+   "version": "v0.9.0",
    "version_url": "",
    "cuaderno": "",
    "kaggle": "",
