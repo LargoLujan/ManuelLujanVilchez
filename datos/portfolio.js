@@ -1,6 +1,6 @@
 /* Generado por herramientas/exportar.py desde portfolio.xlsx: no editar a mano. */
 window.PORTFOLIO = {
- "generado": "2026-12-29T15:03:40",
+ "generado": "2026-12-29T23:23:14",
  "borrador": false,
  "perfil": {
   "nombre": {
@@ -473,7 +473,7 @@ window.PORTFOLIO = {
    "demo_nota_es": "",
    "demo_nota_en": "",
    "comando": "",
-   "version": "v0.9.0",
+   "version": "v0.10.0",
    "version_url": "",
    "cuaderno": "",
    "kaggle": "",

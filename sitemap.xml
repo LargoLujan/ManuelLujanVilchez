@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://manuellujanvilchez.onrender.com/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/en/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/"/>
@@ -20,14 +20,14 @@
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/aportaciones/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/aportaciones/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/en/contributions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/aportaciones/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/en/contributions/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/aportaciones/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/en/contributions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/aportaciones/"/>
@@ -47,141 +47,253 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/claude-code-fabric/"/>
   </url>
   <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/pregunta/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/pregunta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/ask-your-data/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/ask-your-data/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/ask-your-data/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/pregunta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/ask-your-data/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/ask-your-data/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/modelo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/modelo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/better-model/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/better-model/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/better-model/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/modelo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/better-model/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/better-model/"/>
+  </url>
+  <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/primer-proyecto/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/primer-proyecto/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/first-project/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/first-project/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/first-project/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/primer-proyecto/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/first-project/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/first-project/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/ayuda/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/ayuda/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/help/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/help/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/ayuda/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/help/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/"/>
   </url>
   <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/crece/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/crece/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/it-grows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/it-grows/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/it-grows/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/crece/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/it-grows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/it-grows/"/>
+  </url>
+  <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/en-directo/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/en-directo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/live-data/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/live-data/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/live-data/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/en-directo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/live-data/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/live-data/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/cargas/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/cargas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/loads/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/loads/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/loads/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/cargas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/loads/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/loads/"/>
   </url>
   <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/sin-copiar/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/sin-copiar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/no-copies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/no-copies/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/no-copies/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/sin-copiar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/no-copies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/no-copies/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/una-sola-regla/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/una-sola-regla/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/one-rule/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/one-rule/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/one-rule/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/una-sola-regla/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/one-rule/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/one-rule/"/>
+  </url>
+  <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/orden/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/orden/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/order/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/order/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/order/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/orden/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/order/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/order/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/produccion/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/produccion/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/production/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/production/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/production/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/produccion/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/production/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/production/"/>
   </url>
   <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/repartir/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/repartir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/share/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/share/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/share/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/repartir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/share/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/share/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/estilo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/estilo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/style/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/style/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/style/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/estilo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/style/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/style/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/para-imprimir/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/para-imprimir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/to-print/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/to-print/"/>
+  </url>
+  <url>
+    <loc>https://manuellujanvilchez.onrender.com/fabric-starter/to-print/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/para-imprimir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/to-print/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/to-print/"/>
+  </url>
+  <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/versiones/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/versiones/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/versions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/versions/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/versions/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/versiones/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/versions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/versions/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/quien-ve-que/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/quien-ve-que/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/who-sees-what/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/who-sees-what/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/who-sees-what/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/quien-ve-que/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/who-sees-what/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/who-sees-what/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/es/tus-datos/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/tus-datos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/your-data/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/your-data/"/>
   </url>
   <url>
     <loc>https://manuellujanvilchez.onrender.com/fabric-starter/your-data/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://manuellujanvilchez.onrender.com/fabric-starter/es/tus-datos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manuellujanvilchez.onrender.com/fabric-starter/your-data/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manuellujanvilchez.onrender.com/fabric-starter/your-data/"/>
